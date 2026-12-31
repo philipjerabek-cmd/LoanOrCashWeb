@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Compare several loans and investment plans with paying cash. Free, 17 languages, nothing is stored.">
+<!-- The browser itself blocks this page from sending data anywhere -->
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+<title>Loan or Cash</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2312304f'/%3E%3Crect x='7' y='15' width='7' height='10' fill='%23fff'/%3E%3Crect x='18' y='7' width='7' height='18' fill='%23f47230'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css?v=2e219b08">
+</head>
+<body>
+<header><h1><button class="link" id="title" data-act="home">Loan or Cash</button></h1><nav><button id="bHome" data-act="home"></button><button id="bLearn" data-act="learn"></button><button id="bInv" data-act="inv"></button><button id="bHist" data-act="hist"></button></nav><span class="sp"></span><select id="lang"></select><button id="bOpen" data-act="load"></button><button id="bSave" data-act="save"></button><input type="file" id="file" accept=".json,application/json" hidden></header>
+<main id="app"><noscript>This page needs JavaScript.</noscript></main>
+<footer id="foot"></footer>
+<dialog id="dlg"><div id="dlgBody"></div><div class="next"><button class="main" id="dlgDone" data-act="done"></button></div></dialog>
+<dialog id="pop"><div id="popBody"></div></dialog>
+<dialog id="why"><div id="whyBody"></div><div class="next"><button class="main" id="whyClose" data-act="whyClose"></button></div></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="monthly.js?v=2e219b08"></script><script src="history.js?v=2e219b08"></script><script src="taxes.js?v=2e219b08"></script><script src="engine.js?v=2e219b08"></script><script src="lang.js?v=2e219b08"></script><script src="core.js?v=2e219b08"></script><script src="export.js?v=2e219b08"></script><script src="app.js?v=2e219b08"></script><script src="explain.js?v=2e219b08"></script><script src="learn.js?v=2e219b08"></script><script src="invest.js?v=2e219b08"></script><script src="results.js?v=2e219b08"></script><script src="home.js?v=2e219b08"></script><script>
+try { setLang(wanted()); } catch (e) { console.error(e); document.getElementById('app').innerHTML = '<p>The page did not load completely. <a href="">Reload ↻</a></p>'; }
+</script>
+</body>
+</html>

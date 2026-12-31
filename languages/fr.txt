@@ -1,0 +1,530 @@
+# general
+Crédit ou comptant
+Comparer des crédits avec un paiement comptant
+Langue
+Ouvrir un fichier
+Enregistrer dans un fichier
+Comparaisons
+Nouvelle comparaison
+Ouvrir
+Modifier
+Dupliquer
+Supprimer
+Terminé
+Suivant
+copie
+# home
+Découvrez s’il vaut mieux payer comptant ou prendre un crédit et investir votre argent.
+Le meilleur moyen de payer est en gras.
+Rien n’est enregistré ni envoyé. Vos chiffres disparaissent quand vous fermez la page. Enregistrez-les donc dans un fichier.
+Ce sont des estimations, pas un conseil financier. Vérifiez vous-même les règles fiscales et les offres de crédit.
+Crédits : {n}
+Plans : {n}
+tous les plans
+{a} plans sur {b}
+# tabs
+Achat
+Crédits
+Plans d’investissement
+Résultats
+Détails
+# purchase
+Ce que vous achetez
+Nom
+Devise
+Prix
+Remise pour paiement comptant
+Argent dont vous disposez
+Valeur du bien à la fin
+Durée de la comparaison
+années
+Règles
+Les mensualités sont payées avec
+Mon revenu mensuel
+Les placements (une partie est vendue chaque mois)
+Un gros versement final, un rachat en fin de location ou un remboursement anticipé est d’abord payé avec les placements.
+Impôt sur les gains des placements
+Gains exonérés d’impôt après (0 = jamais)
+Gains exonérés si les ventes annuelles ne dépassent pas (0 = pas de règle)
+Inflation par an
+Afficher les résultats aux prix d’aujourd’hui
+Les règles fiscales varient selon le pays. Saisissez celles qui vous concernent.
+# loans
+Ajouter un crédit
+Crédit
+Type de crédit
+Mensualités fixes
+Mensualités à 0 %
+Mensualités dégressives
+Crédit ballon (gros versement final)
+Intérêts seuls, capital à la fin
+Crédit immobilier
+Location longue durée
+premier mois
+Total payé
+TAEG
+TAEG avec la remise perdue
+Intérêt par an
+Durée
+Apport
+Versement final
+Taux fixe pendant
+Taux ensuite
+Déduire les intérêts des impôts
+Part des intérêts récupérée sur l’impôt
+Intérêts déductibles maximum par an (0 = sans limite)
+Prix avec ce crédit (0 = identique)
+Tout rembourser par anticipation après le mois numéro (0 = non)
+Frais de remboursement anticipé
+Frais de dossier
+Frais mensuels ou assurance
+Paiement mensuel
+Premier paiement
+Prix de rachat à la fin (0 = restitution)
+# plans
+Nouveau plan
+Plan
+ou partir d’un exemple
+Choisir
+attendu par an
+Placement
+Ajouter un placement
+Supprimer ce placement
+Part de l’argent
+Hausse du prix par an
+Dividende ou intérêt par an
+Impôt sur les dividendes et intérêts
+Que faire des dividendes et intérêts
+Réinvestir
+Garder en liquide
+Utiliser pour la mensualité du crédit
+Frais annuels du fonds
+Frais d’achat
+Variations annuelles (volatilité)
+Votre propre croissance pour chaque année, séparée par ;
+L’exonération fiscale de l’onglet Achat s’applique
+Le total des parts est de {n}.
+Il sera ramené à 100 %.
+Donnez à au moins un placement une part supérieure à 0 %.
+# examples
+Exemple : moto
+Crédit bancaire
+Concessionnaire 0 %
+Crédit ballon
+Épargne seule
+Équilibré
+Actions mondiales
+Dividendes
+ETF actions mondiales
+ETF dividendes
+Compte épargne
+# results
+Meilleur choix
+Si les mensualités économisées restent sur le compte
+Si vous investissez les mensualités économisées
+Qui paie comptant garde les mensualités sur le compte.
+Qui paie comptant investit le même montant chaque mois.
+Comptant
+Payer comptant
+{x} de mieux qu’au comptant
+{x} de mieux que le meilleur crédit
+Tous les crédits avec le plan : {p}
+Moyen de payer
+Placements à la fin
+Bien que vous possédez
+Payé avec le revenu
+Dette restante
+Reste après le coût du crédit
+Comptant, mensualités investies
+Crédit moins comptant
+Conclusion
+Le crédit gagne dans les deux cas
+Le comptant gagne dans les deux cas
+Crédit seulement si les mensualités économisées restent sur le compte
+Crédit seulement si vous investissez les mensualités économisées
+Le vert est meilleur que le comptant, le rouge moins bon. L’argent déjà pris sur votre épargne n’est pas soustrait une deuxième fois.
+Tout est aux prix d’aujourd’hui, sauf le total payé.
+Chaque crédit avec chaque plan
+Meilleur
+Ce sont des résultats attendus, pas garantis. Choisissez un nombre pour voir sa probabilité.
+Télécharger le PDF
+Télécharger Excel
+# breakdown
+Ce que chaque placement a rapporté
+Versé
+Retiré
+Gagné
+Valeur à la fin
+Dividendes et intérêts gardés en liquide
+Impôt à la vente de tous les placements
+Conversion aux prix d’aujourd’hui
+Total
+« Retiré » comprend les paiements du crédit, l’impôt annuel et les dividendes versés. Les frais sont déjà déduits dans « Gagné ».
+# warnings
+Il vous manque {x} pour payer comptant. La comparaison suppose que vous pourriez trouver cet argent pour chaque option.
+{n} : aucun placement n’a une part supérieure à 0 %, les résultats sont donc inutilisables.
+{n} : l’apport et les frais dépassent l’argent dont vous disposez.
+{n} : vous devez encore {x} à la fin. Cette somme est soustraite avec les frais de remboursement anticipé.
+{n} : la location dure plus longtemps que la comparaison, les paiements suivants ne sont donc pas comptés.
+# details
+Chance que le crédit batte le comptant
+Rendement nécessaire pour que le crédit gagne
+Rendement que vous attendez
+Incertain
+N’importe lequel
+Ne gagne jamais
+Dans le temps
+Bons et mauvais résultats
+Placements et dette
+Année par année
+Mensualités économisées sur le compte
+Mensualités économisées investies
+Au-dessus de la ligne pointillée, le crédit est en tête. Un saut soudain signifie que les gains sont devenus exonérés d’impôt.
+Si les mensualités économisées restent sur le compte. La zone colorée contient 8 résultats simulés sur 10. À la fin : mauvais {a}, moyen {b}, bon {c}.
+Résultat moyen
+8 résultats sur 10
+Comptant = 0
+Placements après impôt
+Dividendes et intérêts reçus : {a}. Impôt sur les gains : {b}. Intérêts du crédit : {c}.
+Mois
+Année
+Payé jusqu’ici
+Vos placements
+# how
+Comment c’est calculé
+La croissance est ajoutée chaque mois, après les frais du fonds. Les dividendes et intérêts sont versés chaque mois et imposés au taux que vous saisissez.
+Chaque achat a sa propre date pour l’exonération fiscale. Les placements les plus anciens sont vendus en premier.
+Les résultats simulés sont faits de rendements mensuels réels des actions mondiales depuis 1970 et comprennent donc des krachs. La moyenne à long terme change aussi, car personne ne la connaît exactement. Tous les placements montent et baissent ensemble. C’est un modèle, pas une prévision.
+Le rendement nécessaire au crédit est avant impôt et vaut pour la composition de ce plan.
+# messages
+Supprimer « {n} » ?
+Il doit en rester au moins un.
+La limite est de {n}.
+Comparaisons ajoutées : {n}
+Ce fichier n’a pas été enregistré par cette application.
+Saisissez un nombre entre {a} et {b}.
+Saisissez des nombres séparés par ;
+Le téléchargement a échoué. Réessayez.
+# learn
+Types de crédit
+Voyez comment chaque type de crédit est calculé et ce que contient chaque paiement.
+Tous les types de crédit
+Quel est ce type de crédit ?
+Calculateur
+Frais et remboursement anticipé
+P = montant emprunté, D = dette restante, n = nombre de mensualités restantes, i = intérêt mensuel, A = mensualité, B = versement final, S = épargne mensuelle, g = hausse annuelle, m = part de la dette remboursée
+Les contrats peuvent varier dans les détails. Comparez le résultat avec l’échéancier du prêteur.
+Fermer
+Utiliser ce crédit
+Utiliser dans une nouvelle comparaison
+Première mensualité
+Dernière mensualité
+Total des intérêts
+{x} d’intérêts de plus qu’avec des mensualités fixes.
+{x} d’intérêts de moins qu’avec des mensualités fixes.
+Au début, la mensualité ne couvre pas les intérêts, donc la dette augmente.
+Où va votre argent
+Ce que contient chaque paiement
+Chaque colonne représente un mois.
+Chaque colonne représente une année.
+Échéancier
+Par année
+Par mois
+Paiement
+Capital remboursé
+Intérêts
+Frais
+Épargne
+Loyer
+Taux de chaque année, séparés par ;
+Valeur résiduelle à la fin
+J’achèterai le bien à la fin
+Mois avec intérêts seuls
+Hausse de la mensualité par an
+Part de la dette remboursée chaque mois
+Paiement mensuel minimum
+Épargne mensuelle
+Intérêt de l’épargne
+Durée de la phase d’épargne
+Taux après la phase d’épargne
+# kinds
+Intérêts seuls au début
+Mensualités croissantes
+Taux variable
+Intérêts sur le montant initial
+Prêt épargne-logement
+Carte de crédit ou crédit renouvelable
+Crédit-bail ou LOA
+Vous payez le même montant chaque mois. La plupart des crédits à la consommation, auto et immobiliers fonctionnent ainsi.
+Les intérêts sont calculés sur la dette restante. Au début, la mensualité contient plus d’intérêts, ensuite plus de capital.
+Vous divisez le prix en parts égales sans intérêts. Les magasins et concessionnaires le proposent souvent.
+Le prix est divisé par le nombre de mois. Vérifiez les frais et demandez si vous perdez une remise au comptant.
+Vous remboursez la même part de capital chaque mois, donc les mensualités diminuent.
+Vous payez une part fixe de capital et les intérêts sur la dette restante. Le total des intérêts est plus faible, mais les premières mensualités sont les plus élevées.
+Vous payez de petites mensualités et un gros versement à la fin. C’est courant pour les voitures et les motos.
+Les mensualités ne remboursent pas le versement final, mais vous payez des intérêts dessus pendant toute la durée.
+Vous payez seulement les intérêts chaque mois et remboursez tout le crédit à la fin.
+Les intérêts sont identiques chaque mois, car la dette ne baisse pas. Il faut disposer de toute la somme le dernier jour.
+Les premiers mois, vous payez seulement les intérêts. Ensuite commencent les mensualités normales.
+Le crédit est alors remboursé en moins de mois, donc les mensualités suivantes sont plus élevées.
+Les mensualités commencent bas et augmentent chaque année. Cela convient à ceux qui attendent un revenu plus élevé.
+Chaque année, la mensualité augmente du pourcentage choisi. La dette baisse lentement au début, vous payez donc plus d’intérêts.
+Le taux suit le marché, votre mensualité peut donc monter ou baisser.
+Après chaque changement, la mensualité est recalculée selon la dette et les mois restants. Saisissez les taux que vous attendez.
+Les intérêts sont toujours calculés sur le montant initial, même si vous en avez déjà remboursé une partie.
+Le taux affiché semble bas, mais le coût réel est souvent presque le double. Comparez toujours le TAEG.
+Un crédit long garanti par un logement. Le taux est fixe quelques années, puis il est fixé à nouveau.
+Le calcul est celui des mensualités fixes. Après la période fixe, la mensualité est recalculée avec le nouveau taux.
+Connu surtout en Tchéquie, en Slovaquie, en Allemagne et en Autriche. Vous payez d’abord des intérêts et vous épargnez, puis l’épargne rembourse une partie du crédit.
+Pendant la phase d’épargne, les intérêts portent sur tout le crédit. Le reste est ensuite remboursé en mensualités fixes à un autre taux.
+Vous pouvez emprunter plusieurs fois jusqu’à une limite. Chaque mois, vous payez des intérêts et une petite part de la dette. Le découvert est similaire.
+Le paiement baisse avec la dette, le remboursement peut donc durer de nombreuses années. Un minimum plus élevé termine la dette plus tôt.
+Vous payez la perte de valeur et les intérêts. À la fin, vous achetez le bien à sa valeur résiduelle ou vous le rendez.
+Le calcul est celui d’un crédit ballon dont le versement final est la valeur résiduelle. Si vous rendez le bien, vous ne possédez rien.
+Vous louez le bien pour une durée fixe et vous le rendez en général. L’entretien ou l’assurance est souvent inclus.
+Le loueur fixe le loyer, il n’y a donc ni intérêts ni dette à calculer. À la fin, vous ne possédez rien, sauf si vous achetez le bien.
+# invest
+Types de placement
+Voyez comment chaque type de placement rapporte, ce qu’il coûte et à quel point il peut varier.
+La ligne est l’évolution attendue sur 10 ans. La zone colorée montre les bons et mauvais résultats, la ligne pointillée l’argent versé.
+Tous les types de placement
+Quel est ce type de placement ?
+Type de placement
+Montant au départ
+Ajouté chaque mois
+Intérêt par an
+Intérêt au-dessus de l’inflation
+Loyer par an après les coûts
+Hausse du prix par an (pertes avec un signe moins)
+Autres réglages
+Impôt et inflation
+Utiliser ce placement
+V = valeur à la fin, K = montant au départ, t = années, c = intérêt, j = impôt sur les intérêts et dividendes, g = hausse du prix, f = frais annuels, d = dividende, p = inflation, R = loyer
+Les premiers chiffres sont des estimations prudentes fondées sur l’histoire longue, pas une prévision. Remplacez-les par les vôtres.
+Rendement annuel après frais et impôt
+Valeur aux prix d’aujourd’hui
+Risque de finir avec moins que l’argent versé
+De quoi se compose la valeur
+Vos versements
+Hausse du prix
+Dividendes, intérêts ou loyer
+Où vont les gains
+Il vous reste
+Impôt
+Valeur année par année
+Perdu en frais jusqu’ici
+Perdu en impôt jusqu’ici
+La zone colorée contient 8 résultats simulés sur 10. À la fin : mauvais {a}, moyen {b}, bon {c}.
+Risque
+faible
+moyen
+élevé
+très élevé
+# invkinds
+Compte épargne
+Compte à terme
+Obligation d’État ou d’entreprise
+Obligation indexée sur l’inflation
+Fonds obligataire
+Fonds mixte
+ETF actions mondiales
+ETF dividendes
+Actions d’une seule entreprise
+Fonds immobilier
+Appartement à louer
+Or
+Cryptomonnaie
+Prêts entre particuliers (P2P)
+Votre argent reste à la banque et rapporte des intérêts. Vous pouvez en général le retirer à tout moment.
+Les intérêts sont ajoutés chaque mois et rapportent à leur tour. Le taux peut changer et reste souvent inférieur à l’inflation.
+Vous prêtez de l’argent à la banque pour une durée fixe à un taux fixe.
+Le calcul est celui d’un compte épargne à taux fixe. Un retrait anticipé vous coûte en général des intérêts.
+Vous prêtez de l’argent à un État ou à une entreprise. Vous recevez des intérêts, puis votre argent à la fin.
+Les intérêts vous sont versés, ils ne rapportent donc pas à leur tour. Si l’émetteur fait faillite, vous pouvez perdre de l’argent.
+Une obligation dont l’intérêt suit l’inflation, parfois avec un petit bonus.
+Chaque année, vous recevez l’inflation plus le bonus. Cela protège la valeur de votre argent, mais rapporte peu quand l’inflation est faible.
+Un fonds qui détient beaucoup d’obligations à la fois.
+Son prix baisse quand les taux montent, il peut donc perdre de la valeur un certain temps. Les frais annuels sont prélevés sur le prix.
+Un fonds qui combine pour vous des actions et des obligations.
+Il varie moins que les actions seules. Vérifiez les frais annuels, car ces fonds prennent souvent environ 1,5 %.
+Un seul fonds qui détient des actions de nombreuses entreprises du monde entier.
+Les dividendes restent dans le fonds et font monter son prix. Les actions ont rapporté plus que les obligations à long terme, mais peuvent perdre plus de la moitié de leur valeur.
+Un fonds d’entreprises qui vous versent régulièrement une part de leurs bénéfices.
+Vous gagnez sur le prix et sur les dividendes. Les dividendes sont en général imposés à chaque fois, ce qui freine la croissance.
+Vous choisissez une entreprise et en possédez une petite part.
+La plupart des actions individuelles ont rapporté moins que des bons d’État sûrs, car quelques grands gagnants font l’essentiel des gains.
+Un fonds qui possède des immeubles ou des parts de sociétés immobilières.
+Vous gagnez sur les loyers et sur l’évolution du prix. Certains fonds ne permettent de vendre que certains jours.
+Vous achetez un appartement et percevez un loyer.
+Saisissez le loyer après réparations, mois vides et frais. Ces coûts retirent souvent 1,5 à 2 points de pourcentage au rendement annuel.
+Un métal que les gens achètent pour protéger leur argent.
+L’or ne verse pas d’intérêts, vous gagnez donc seulement si son prix monte. Les vendeurs prennent une marge à l’achat et à la vente.
+Des monnaies numériques comme le bitcoin.
+Vous gagnez seulement si le prix monte. Le bitcoin a déjà perdu plus de 70 % en quelques années, n’investissez donc que ce que vous pouvez perdre.
+Vous prêtez de l’argent à des personnes ou à des entreprises par un site web.
+L’intérêt proposé semble élevé, mais certains prêts ne sont jamais remboursés. Saisissez les pertes attendues comme une hausse négative.
+# net
+Patrimoine net
+Patrimoine net à la fin
+Le patrimoine net, ce sont vos placements, votre épargne et la valeur du bien, moins la dette.
+Chaque option utilise le même argent chaque mois, la comparaison est donc équitable.
+Patrimoine net dans le temps
+L’argent que vous ne dépensez pas en mensualités
+reste sur le compte
+est investi
+{n} : vous aurez {x} de plus qu’en payant comptant.
+En payant comptant, vous aurez {x} de plus qu’avec le meilleur crédit.
+Avec l’autre choix ci-dessus, le gagnant est le même.
+Avec l’autre choix ci-dessus, le gagnant est : {n}.
+{n} bat le comptant dans environ {a} futurs simulés sur 100.
+Montrer les bons et mauvais résultats pour : {n}
+Choisissez un nom pour afficher ou masquer sa ligne. Vous pouvez en afficher 4.
+Afficher les détails
+# country
+Impôts
+Pays où vous payez vos impôts
+Autre pays ou règles personnelles
+Gains exonérés par an (0 = aucun)
+Les dividendes sont imposés à {a} et les intérêts à {b}. Vous pouvez le modifier pour chaque placement.
+Vérifié en décembre 2026. Les règles changent chaque année.
+Source
+Les vraies règles de ce pays sont plus complexes, par exemple des taux qui montent avec le revenu. Le résultat est approximatif.
+Aux Pays-Bas, l’impôt dépend de la valeur totale de votre patrimoine. Aucun impôt n’est rempli, car environ 60 000 € par personne sont exonérés. Au-delà, saisissez votre propre estimation.
+# history
+Placements connus
+Voyez comment des placements connus ont vraiment évolué, année par année.
+Le passé n’est pas une prévision. Les rendements sont en dollars, le résultat dans votre devise aurait donc été différent.
+Début en
+Évolution de 100
+Depuis
+Moyenne par an
+Meilleure année
+Pire année
+Années de perte
+Sources
+Placement connu qu’il suit dans l’histoire
+Choisir automatiquement
+Dans l’histoire réelle
+Le graphique montre chaque mois de départ. Au-dessus de zéro, le crédit aurait battu le paiement comptant.
+Le crédit aurait battu le paiement comptant dans environ {a} des mois de départ.
+Meilleur départ : {a} ({x}). Pire départ : {b} ({y}).
+Ce plan n’a aucun placement à l’histoire connue, ou la comparaison est trop longue.
+Grandes entreprises des pays développés
+500 grandes entreprises américaines
+100 grandes entreprises de la bourse américaine Nasdaq, sans dividendes
+Entreprises de pays comme la Chine, l’Inde et Taïwan
+Grandes entreprises d’Europe, du Japon et d’Australie
+Obligations d’État et d’entreprises américaines
+Dette américaine à court terme, proche de l’épargne
+Prix de l’or
+Prix des maisons aux États-Unis, sans loyer
+Prix du bitcoin, depuis 2014
+# front
+Réponse rapide
+On suppose que vous avez tout le prix en liquide. Le coût réel comprend les frais de dossier et la remise au comptant perdue.
+Ouvrir la comparaison complète
+Épargne sûre, intérêt par an
+Prenez le crédit
+Le crédit coûte en réalité {a} par an, mais une épargne sûre ne rapporte que {b} après impôt. En payant comptant, vous gagnez {x}, sans aucun pari.
+Le crédit ne coûte en réalité que {a} par an, et une épargne sûre rapporte {b} après impôt. Laissez votre argent sur l’épargne et vous gagnez {x}, sans aucun pari.
+Le crédit coûte en réalité {a} par an, et une épargne sûre rapporte {b} après impôt. C’est presque pareil, payer comptant est donc plus simple.
+Et avec des actions ?
+Vous pourriez gagner plus, mais vous parieriez avec de l’argent emprunté. Dans l’histoire réelle, cela a fini moins bien que le paiement comptant dans environ {a} des mois de départ. Le pire départ était {y} : {x}.
+Ce qui compte davantage
+Le bien lui-même perd {x} de valeur. C’est environ {n} fois plus que le choix entre crédit et comptant.
+Le bien lui-même perd {x} de valeur.
+Gardez de l’argent pour les urgences. Il faut payer les mensualités même si vous perdez votre revenu.
+Si les placements progressent comme vous l’avez saisi :
+# why
+Comment est-ce calculé ?
+Étape
+Calcul
+Résultat
+Montant emprunté
+Taux d’intérêt mensuel
+Mensualités
+Gros paiements
+Le coût annuel est le taux auquel tous les paiements, ramenés à leur valeur le jour de l’achat, égalent l’argent reçu.
+Prix au comptant
+Argent reçu
+Vérification
+Valeur le premier jour
+Les {n} paiements
+Les intérêts sont calculés chaque mois. Ce tableau les additionne pour chaque année.
+Différence
+Épargne sûre après impôt
+Les intérêts sont versés et imposés chaque mois. À partir de la valeur finale, nous trouvons la croissance régulière par an.
+Taux d’épargne qui égalise les options
+Nous essayons différents rendements jusqu’à ce que le crédit et le comptant donnent le même patrimoine net.
+Par rapport au choix entre crédit et comptant
+Vendu moins cher
+Comme saisi
+Vendu plus cher
+C’est le patrimoine net final avec le crédit, moins le patrimoine net en payant comptant.
+Investi au départ
+Mensualités économisées
+Chaque mois : le paiement le plus élevé de toutes les options moins celui de cette option
+Gagné sur les mensualités économisées
+y compris les frais de remboursement anticipé de {x}
+Placements
+Pour chaque plan d’investissement, vous voyez la meilleure façon de payer et le meilleur crédit moins le comptant.
+Le patrimoine net est la somme des placements et de l’épargne après la dette, plus le prix de vente du bien.
+Nous comptons mois par mois ce qui reste après les mensualités et les dépenses courantes.
+après une baisse des actions mondiales de {x}
+Au début
+Chaque placement ajoute sa part × (croissance + dividendes ou intérêts − frais).
+Nous avons créé {n} avenirs aléatoires à partir de rendements mensuels réels des actions mondiales depuis 1970, avec de vrais krachs. La moyenne à long terme est incertaine, donc chaque avenir a la sienne. Nous comptons ensuite combien de fois le crédit finit devant.
+Nous avons créé {n} avenirs aléatoires à partir de rendements mensuels réels des actions mondiales depuis 1970, avec de vrais krachs. La moyenne à long terme est incertaine, donc chaque avenir a la sienne. Nous comptons ensuite combien de fois vous finissez avec moins que vos versements.
+Le crédit finit devant
+Mauvais résultat (1 sur 10 est pire)
+Bon résultat (1 sur 10 est meilleur)
+Moins que vos versements
+Rendement
+Pour chaque mois de départ, nous refaisons tout le calcul avec les rendements qui ont réellement suivi.
+Mois de départ où le crédit a fini moins bien
+Périodes séparées sans chevauchement
+Année à partir de
+Rendement en dollars américains
+Dollar américain face à {c}
+Rendement en {c}
+Pire départ
+Meilleur départ
+Nous multiplions les rendements de toutes les années et trouvons la croissance annuelle régulière qui donne le même résultat.
+C’est la croissance annuelle régulière qui mène de vos versements à la même valeur finale.
+Gagné avant frais et impôt
+Les rendements des actions, de l’or et du bitcoin sont convertis de dollars américains en {c}. Pas ceux des obligations et des logements, car on les achète en général dans son pays.
+Le passé n’est pas une prévision.
+Saisissez le taux que votre banque verse sur la totalité du montant. Beaucoup de banques n’offrent le taux élevé que jusqu’à un plafond.
+Prenez le crédit seulement si votre épargne rapporte plus de {x} par an
+Le crédit coûte en réalité {a} par an. Le taux d’épargne ci-dessus tient déjà compte de l’impôt sur les intérêts. Saisissez votre propre taux pour obtenir une réponse claire.
+Le crédit serait avantageux si votre épargne rapportait plus de {x} par an avant impôt.
+Selon le prix de vente, cela peut aller de {a} à {b}.
+Périodes séparées de cette durée depuis {y} : seulement {n}. Prenez-le donc comme un repère approximatif.
+Vous n’avez pas saisi de taux d’épargne, donc {x} est utilisé. Vous pouvez le changer dans les plans d’investissement.
+mois
+Le prix de vente peut varier de
+Si le bien se vend moins cher ou plus cher
+Personne ne connaît exactement le prix futur. Vérifiez donc si la réponse reste valable.
+Le meilleur choix reste le même dans les trois cas.
+Le meilleur choix change avec le prix de vente, alors soyez prudent.
+Si vous perdez vos revenus
+Vous paieriez alors les mensualités et les dépenses courantes avec vos placements et les mensualités économisées. Combien de temps dureraient-ils ?
+Les revenus s’arrêtent au mois numéro
+Pendant combien de temps
+Juste avant, les actions mondiales baissent de
+Dépenses courantes par mois
+Argent disponible
+Reste
+Suffisant
+Suffit pour {a} mois sur {b}
+Chaque placement baisse selon sa volatilité et l’épargne ne baisse pas. L’impôt sur la vente est déjà déduit, mais pas la dette restante.
+Dépenses courantes
+Avec cette épargne, le crédit est avantageux si son taux est inférieur à {x} par an.
+Avec cette épargne, le crédit ne serait pas avantageux même à 0 %, à cause des frais ou de la remise perdue.
+À quel taux le crédit serait-il avantageux ?
+Sous ce taux, le crédit finit mieux que le paiement comptant avec le plan choisi ci-dessus.
+Taux actuel
+Avantageux sous
+Même pas à 0 %
+Si un crédit a plusieurs taux, un seul taux est calculé pour toute la durée. Les frais et la remise perdue sont compris. Si le plan contient des actions, le résultat dépend de leur croissance.
+Nous essayons différents taux jusqu’à ce que le crédit et le comptant donnent le même patrimoine net.

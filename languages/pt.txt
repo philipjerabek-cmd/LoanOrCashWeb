@@ -1,0 +1,530 @@
+# general
+Crédito ou pronto pagamento
+Compare créditos com o pronto pagamento
+Idioma
+Abrir um ficheiro
+Guardar num ficheiro
+Comparações
+Nova comparação
+Abrir
+Editar
+Duplicar
+Remover
+Concluído
+Seguinte
+cópia
+# home
+Descubra se compensa pagar a pronto ou pedir um crédito e investir o seu dinheiro.
+A negrito está a melhor forma de pagar.
+Nada é guardado nem enviado. Os seus números desaparecem ao fechar a página, por isso guarde-os num ficheiro.
+São estimativas, não aconselhamento financeiro. Verifique as regras fiscais e as ofertas de crédito.
+Créditos: {n}
+Planos: {n}
+todos os planos
+{a} de {b} planos
+# tabs
+Compra
+Créditos
+Planos de investimento
+Resultados
+Detalhes
+# purchase
+O que vai comprar
+Nome
+Moeda
+Preço
+Desconto por pagar a pronto
+Dinheiro que tem agora
+Valor do bem no final
+Duração da comparação
+anos
+Regras
+As prestações são pagas com
+O meu rendimento mensal
+Os investimentos (todos os meses vende-se uma parte)
+Uma prestação final elevada, a compra no fim do leasing ou o reembolso antecipado são pagos primeiro com os investimentos.
+Imposto sobre ganhos de investimento
+Ganhos isentos de imposto após (0 = nunca)
+Ganhos isentos se as vendas anuais não excederem (0 = sem esta regra)
+Inflação por ano
+Mostrar resultados a preços de hoje
+As regras fiscais variam de país para país. Introduza as que se aplicam a si.
+# loans
+Adicionar um crédito
+Crédito
+Tipo de crédito
+Prestações fixas
+Prestações a 0%
+Prestações decrescentes
+Crédito com prestação final elevada
+Só juros, capital no final
+Crédito à habitação
+Leasing operacional
+primeiro mês
+Total pago
+TAEG
+TAEG com o desconto perdido
+Juros por ano
+Duração
+Entrada
+Prestação final
+Taxa fixa durante
+Taxa depois disso
+Deduzir os juros no imposto
+Parte dos juros que recupera no imposto
+Máximo de juros dedutíveis por ano (0 = sem limite)
+Preço com este crédito (0 = igual)
+Reembolsar tudo antecipadamente após o mês número (0 = não)
+Comissão de reembolso antecipado
+Comissão de abertura
+Comissão mensal ou seguro
+Pagamento mensal
+Primeiro pagamento
+Preço de compra no final (0 = devolver)
+# plans
+Novo plano
+Plano
+ou começar com um exemplo
+Escolher
+esperado por ano
+Investimento
+Adicionar um investimento
+Remover este investimento
+Parte do dinheiro
+Crescimento do preço por ano
+Dividendo ou juros por ano
+Imposto sobre dividendos e juros
+O que acontece aos dividendos e juros
+Reinvestir
+Guardar em dinheiro
+Usar para a prestação do crédito
+Comissão anual do fundo
+Comissão de compra
+Oscilações anuais (volatilidade)
+O seu próprio crescimento para cada ano, separado por ;
+Aplica-se a isenção fiscal do separador Compra
+As partes somam {n}.
+Serão ajustadas para 100%.
+Dê a pelo menos um investimento uma parte superior a 0%.
+# examples
+Exemplo: mota
+Crédito bancário
+Concessionário 0%
+Crédito com prestação final
+Só poupança
+Equilibrado
+Ações mundiais
+Dividendos
+ETF de ações mundiais
+ETF de dividendos
+Conta poupança
+# results
+Melhor escolha
+Se as prestações poupadas ficarem na conta
+Se investir as prestações poupadas
+Quem paga a pronto deixa as prestações na conta.
+Quem paga a pronto investe o mesmo valor todos os meses.
+Pronto pagamento
+Pagar a pronto
+{x} melhor do que a pronto
+{x} melhor do que o melhor crédito
+Todos os créditos com o plano: {p}
+Forma de pagar
+Investimentos no final
+Bem que possui
+Pago com o rendimento
+Dívida restante
+Sobra após os custos do crédito
+A pronto, prestações investidas
+Crédito menos pronto pagamento
+Conclusão
+O crédito ganha nos dois casos
+O pronto pagamento ganha nos dois casos
+Crédito só se as prestações poupadas ficarem na conta
+Crédito só se investir as prestações poupadas
+Verde é melhor do que a pronto, vermelho é pior. O dinheiro já retirado das poupanças não é subtraído uma segunda vez.
+Tudo está a preços de hoje, exceto o total pago.
+Cada crédito com cada plano
+Melhor
+São resultados esperados, não garantidos. Selecione um número para ver a sua probabilidade.
+Transferir PDF
+Transferir Excel
+# breakdown
+Quanto rendeu cada investimento
+Aplicado
+Retirado
+Ganho
+Valor no final
+Dividendos e juros guardados em dinheiro
+Imposto ao vender tudo
+Ajuste a preços de hoje
+Total
+«Retirado» inclui pagamentos do crédito, imposto anual e dividendos recebidos. Em «Ganho» as comissões já estão descontadas.
+# warnings
+Faltam-lhe {x} para pagar a pronto. A comparação supõe que conseguiria este dinheiro em qualquer opção.
+{n}: nenhum investimento tem uma parte superior a 0%, por isso os resultados não podem ser usados.
+{n}: a entrada e as comissões são superiores ao dinheiro que tem.
+{n}: no final ainda deve {x}. O valor é subtraído com a comissão de reembolso antecipado.
+{n}: o leasing dura mais do que a comparação, por isso os pagamentos posteriores não são contados.
+# details
+Probabilidade de o crédito vencer o pronto pagamento
+Rendibilidade de que o crédito precisa para ganhar
+Rendibilidade que espera
+Pouco claro
+Qualquer
+Nunca ganha
+Ao longo do tempo
+Bons e maus resultados
+Investimentos e dívida
+Ano a ano
+Prestações poupadas na conta
+Prestações poupadas investidas
+Acima da linha tracejada, o crédito está à frente. Um salto súbito significa que os ganhos ficaram isentos de imposto.
+Se as prestações poupadas ficarem na conta. A área sombreada contém 8 em cada 10 resultados simulados. No final: mau {a}, médio {b}, bom {c}.
+Resultado médio
+8 em cada 10 resultados
+Pronto pagamento = 0
+Investimentos após impostos
+Dividendos e juros recebidos: {a}. Imposto sobre ganhos: {b}. Juros do crédito: {c}.
+Mês
+Ano
+Pago até agora
+Os seus investimentos
+# how
+Como é calculado
+O crescimento é somado todos os meses, após as comissões do fundo. Os dividendos e juros são pagos todos os meses e tributados à taxa que introduzir.
+Cada compra tem a sua própria data para a isenção fiscal. Os investimentos mais antigos são vendidos primeiro.
+Os resultados simulados são feitos de rentabilidades mensais reais das ações mundiais desde 1970, por isso incluem quedas fortes. A média de longo prazo também muda, porque ninguém a conhece ao certo. Todos os investimentos sobem e descem juntos. É um modelo, não uma previsão.
+A rendibilidade de que o crédito precisa é antes de impostos e aplica-se à composição deste plano.
+# messages
+Remover «{n}»?
+Tem de ficar pelo menos um.
+O limite é {n}.
+Comparações adicionadas: {n}
+Este ficheiro não foi guardado por esta aplicação.
+Introduza um número de {a} a {b}.
+Introduza números separados por ;
+A transferência não funcionou. Tente novamente.
+# learn
+Tipos de crédito
+Veja como cada tipo de crédito é calculado e o que contém cada pagamento.
+Todos os tipos de crédito
+Que tipo de crédito é este?
+Calculadora
+Comissões e reembolso antecipado
+P = montante emprestado, D = dívida restante, n = número de prestações restantes, i = juros mensais, A = prestação, B = prestação final, S = poupança mensal, g = aumento anual, m = parte da dívida reembolsada
+Os contratos podem diferir em pormenores. Compare o resultado com o plano de pagamentos do credor.
+Fechar
+Usar este crédito
+Usar numa nova comparação
+Primeira prestação
+Última prestação
+Total de juros
+Mais {x} de juros do que com prestações fixas.
+Menos {x} de juros do que com prestações fixas.
+No início a prestação não cobre os juros, por isso a dívida cresce.
+Para onde vai o seu dinheiro
+O que contém cada pagamento
+Cada coluna é um mês.
+Cada coluna é um ano.
+Plano de pagamentos
+Por ano
+Por mês
+Pagamento
+Capital reembolsado
+Juros
+Comissões
+Poupança
+Renda
+Juros de cada ano, separados por ;
+Valor residual no final
+Vou comprar o bem no final
+Meses só com juros
+Aumento da prestação por ano
+Parte da dívida reembolsada por mês
+Pagamento mensal mínimo
+Poupança mensal
+Juros da poupança
+Duração da fase de poupança
+Taxa após a fase de poupança
+# kinds
+Só juros no início
+Prestações crescentes
+Taxa variável
+Juros sobre o montante inicial
+Crédito poupança-habitação
+Cartão de crédito ou crédito revolving
+Leasing financeiro
+Paga o mesmo valor todos os meses. A maioria dos créditos ao consumo, automóvel e à habitação funciona assim.
+Os juros são calculados sobre a dívida restante. No início a prestação tem mais juros, depois mais capital.
+Divide o preço em partes iguais sem juros. Lojas e concessionários oferecem-no com frequência.
+O preço é dividido pelo número de meses. Verifique as comissões e pergunte se perde um desconto a pronto.
+Reembolsa a mesma parte do capital todos os meses, por isso as prestações diminuem.
+Paga uma parte fixa do capital mais os juros da dívida restante. O total de juros é menor, mas as primeiras prestações são as mais altas.
+Paga prestações pequenas e um valor elevado no final. É comum em carros e motas.
+As prestações mensais não reembolsam a prestação final, mas paga juros sobre ela durante todo o prazo.
+Paga só juros todos os meses e devolve todo o crédito no final.
+Os juros são iguais todos os meses, porque a dívida não desce. No último dia precisa do montante total.
+Nos primeiros meses paga só juros. Depois começam as prestações normais.
+O crédito é então reembolsado em menos meses, por isso as prestações seguintes são mais altas.
+As prestações começam baixas e sobem todos os anos. Serve a quem espera ter mais rendimentos.
+Todos os anos a prestação sobe a percentagem escolhida. A dívida desce devagar no início, por isso paga mais juros.
+A taxa segue o mercado, por isso a prestação pode subir ou descer.
+Após cada alteração, a prestação é recalculada com a dívida e os meses restantes. Introduza as taxas que espera.
+Os juros são sempre calculados sobre o montante inicial, mesmo depois de já ter reembolsado uma parte.
+A taxa anunciada parece baixa, mas o custo real é muitas vezes quase o dobro. Compare sempre a TAEG.
+Um crédito longo garantido por uma casa. A taxa é fixa durante alguns anos e depois é definida de novo.
+Calcula-se como as prestações fixas. Após o período fixo, a prestação é recalculada com a nova taxa.
+Conhecido sobretudo na Chéquia, Eslováquia, Alemanha e Áustria. Primeiro paga juros e poupa, depois a poupança reembolsa parte do crédito.
+Na fase de poupança os juros incidem sobre todo o crédito. O resto é depois reembolsado em prestações fixas a outra taxa.
+Pode pedir dinheiro várias vezes até um limite. Todos os meses paga juros e uma pequena parte da dívida. O descoberto bancário é semelhante.
+O pagamento desce com a dívida, por isso o reembolso pode levar muitos anos. Um mínimo mais alto termina a dívida mais cedo.
+Paga a perda de valor e os juros. No final compra o bem pelo valor residual ou devolve-o.
+Calcula-se como um crédito cuja prestação final é o valor residual. Se devolver o bem, não fica com nada.
+Aluga o bem por um prazo fixo e normalmente devolve-o. A manutenção ou o seguro estão muitas vezes incluídos.
+A empresa define a renda, por isso não há juros nem dívida a calcular. No final não fica com nada, a não ser que compre o bem.
+# invest
+Tipos de investimento
+Veja como cada tipo de investimento rende, quanto custa e quanto pode oscilar.
+A linha é a evolução esperada em 10 anos. A área sombreada mostra bons e maus resultados, e a linha tracejada o dinheiro aplicado.
+Todos os tipos de investimento
+Que tipo de investimento é este?
+Tipo de investimento
+Montante no início
+Acrescenta todos os meses
+Juros por ano
+Juros acima da inflação
+Renda por ano após custos
+Crescimento do preço por ano (perdas com sinal menos)
+Mais definições
+Imposto e inflação
+Usar este investimento
+V = valor no final, K = montante no início, t = anos, c = juros, j = imposto sobre juros e dividendos, g = crescimento do preço, f = comissão anual, d = dividendo, p = inflação, R = renda
+Os primeiros números são estimativas prudentes baseadas na história de longo prazo, não uma previsão. Substitua-os pelos seus.
+Rendibilidade anual após custos e imposto
+Valor a preços de hoje
+Probabilidade de acabar com menos do que aplicou
+De que é feito o valor
+Os seus depósitos
+Crescimento do preço
+Dividendos, juros ou renda
+Para onde vão os ganhos
+Fica para si
+Imposto
+Valor ano a ano
+Perdido em comissões até agora
+Perdido em imposto até agora
+A área sombreada contém 8 em cada 10 resultados simulados. No final: mau {a}, médio {b}, bom {c}.
+Risco
+baixo
+médio
+alto
+muito alto
+# invkinds
+Conta poupança
+Depósito a prazo
+Obrigação do Estado ou de empresa
+Obrigação indexada à inflação
+Fundo de obrigações
+Fundo misto
+ETF de ações mundiais
+ETF de dividendos
+Ações de uma só empresa
+Fundo imobiliário
+Apartamento para arrendar
+Ouro
+Criptomoeda
+Empréstimos entre pessoas (P2P)
+O seu dinheiro fica no banco e rende juros. Normalmente pode levantá-lo a qualquer momento.
+Os juros são somados todos os meses e rendem mais juros. A taxa pode mudar e fica muitas vezes abaixo da inflação.
+Empresta dinheiro ao banco por um prazo fixo a uma taxa fixa.
+Calcula-se como uma conta poupança com taxa fixa. Levantar o dinheiro antes costuma custar-lhe juros.
+Empresta dinheiro a um Estado ou a uma empresa. Recebe juros e, no final, o dinheiro de volta.
+Os juros são-lhe pagos, por isso não rendem mais juros sozinhos. Se o emitente falir, pode perder dinheiro.
+Uma obrigação cujos juros seguem a inflação, por vezes com um pequeno bónus.
+Todos os anos recebe a inflação mais o bónus. Protege o valor do dinheiro, mas rende pouco quando a inflação é baixa.
+Um fundo que tem muitas obrigações ao mesmo tempo.
+O preço desce quando as taxas de juro sobem, por isso pode perder valor durante algum tempo. A comissão anual é retirada do preço.
+Um fundo que combina ações e obrigações por si.
+Oscila menos do que só ações. Verifique a comissão anual, porque estes fundos cobram muitas vezes cerca de 1,5%.
+Um único fundo com ações de muitas empresas de todo o mundo.
+Os dividendos ficam no fundo e fazem subir o preço. As ações renderam mais do que as obrigações a longo prazo, mas podem perder mais de metade do valor.
+Um fundo de empresas que lhe pagam regularmente parte dos lucros.
+Ganha com o preço e com os dividendos. Os dividendos são normalmente tributados de cada vez, o que abranda o crescimento.
+Escolhe uma empresa e possui uma pequena parte dela.
+A maioria das ações individuais rendeu menos do que títulos seguros do Estado, porque poucas grandes vencedoras geram quase todo o dinheiro.
+Um fundo que possui edifícios ou partes de empresas imobiliárias.
+Ganha com as rendas e com a variação do preço. Alguns fundos só permitem vender em certos dias.
+Compra um apartamento e ganha com a renda.
+Introduza a renda após reparações, meses vazios e despesas. Estes custos retiram muitas vezes 1,5 a 2 pontos percentuais ao rendimento anual.
+Um metal que as pessoas compram para proteger o seu dinheiro.
+O ouro não paga juros, por isso só ganha se o preço subir. Os vendedores cobram uma margem na compra e na venda.
+Moedas digitais como a bitcoin.
+Só ganha se o preço subir. A bitcoin já perdeu mais de 70% em poucos anos, por isso invista só o que pode perder.
+Empresta dinheiro a pessoas ou empresas através de um site.
+Os juros oferecidos parecem altos, mas alguns empréstimos nunca são pagos. Introduza as perdas que espera como crescimento negativo.
+# net
+Património líquido
+Património líquido no final
+O património líquido são os seus investimentos, poupanças e o valor do bem, menos a dívida.
+Todas as opções usam o mesmo dinheiro por mês, por isso a comparação é justa.
+Património líquido ao longo do tempo
+O dinheiro que não gasta em prestações
+fica na conta
+é investido
+{n}: ficará com mais {x} do que a pronto.
+Pagando a pronto ficará com mais {x} do que com o melhor crédito.
+Com a outra escolha acima, o vencedor é o mesmo.
+Com a outra escolha acima, ganha: {n}.
+{n} vence o pronto pagamento em cerca de {a} de 100 futuros simulados.
+Mostrar bons e maus resultados para: {n}
+Selecione um nome para mostrar ou ocultar a sua linha. Pode mostrar até 4.
+Mostrar detalhes
+# country
+Impostos
+País onde paga impostos
+Outro país ou regras próprias
+Ganhos isentos por ano (0 = nenhum)
+Os dividendos são tributados a {a} e os juros a {b}. Pode alterar isto em cada investimento.
+Verificado em dezembro de 2026. As regras mudam todos os anos.
+Fonte
+As regras reais deste país são mais complexas, por exemplo com taxas que sobem com o rendimento. Considere o resultado aproximado.
+Nos Países Baixos o imposto depende do valor total do património. Não está preenchido nenhum imposto, porque cerca dos primeiros 60 000 € por pessoa estão isentos. Acima disso, introduza a sua estimativa.
+# history
+Investimentos conhecidos
+Veja como correram realmente os investimentos conhecidos, ano a ano.
+O passado não é uma previsão. As rendibilidades estão em dólares, por isso na sua moeda o resultado teria sido diferente.
+Início em
+Como cresceram 100
+Desde
+Média por ano
+Melhor ano
+Pior ano
+Anos com perdas
+Fontes
+Investimento conhecido que segue na história
+Escolher automaticamente
+Na história real
+O gráfico mostra cada mês de início. Acima de zero, o crédito teria superado o pronto pagamento.
+O crédito teria superado o pronto pagamento em cerca de {a} dos meses de início.
+Melhor início: {a} ({x}). Pior início: {b} ({y}).
+Este plano não tem investimentos com história conhecida ou a comparação é demasiado longa.
+Grandes empresas de países desenvolvidos
+500 grandes empresas dos EUA
+100 grandes empresas da bolsa Nasdaq dos EUA, sem dividendos
+Empresas de países como China, Índia e Taiwan
+Grandes empresas da Europa, Japão e Austrália
+Obrigações do Estado e de empresas dos EUA
+Dívida de curto prazo dos EUA, semelhante a poupança
+Preço do ouro
+Preços das casas nos EUA, sem renda
+Preço da bitcoin, desde 2014
+# front
+Resposta rápida
+Supõe-se que tem o preço total em dinheiro. O custo real inclui a comissão de abertura e o desconto perdido.
+Abrir a comparação completa
+Poupança segura, juros por ano
+Aceite o crédito
+O crédito custa na realidade {a} por ano, mas a poupança segura só rende {b} após impostos. Pagando a pronto fica com mais {x}, sem apostar nada.
+O crédito custa na realidade só {a} por ano, e a poupança segura rende {b} após impostos. Deixe o dinheiro na poupança e fica com mais {x}, sem apostar nada.
+O crédito custa na realidade {a} por ano, e a poupança segura rende {b} após impostos. É quase igual, por isso pagar a pronto é mais simples.
+E com ações?
+Pode ganhar mais, mas estaria a apostar com dinheiro emprestado. Na história real, isto acabou pior do que pagar a pronto em cerca de {a} dos meses de início. O pior início foi {y}: {x}.
+O que importa mais
+O próprio bem perde {x} de valor. É cerca de {n} vezes mais do que a escolha entre crédito e pronto pagamento.
+O próprio bem perde {x} de valor.
+Guarde dinheiro para emergências. As prestações têm de ser pagas mesmo que perca o rendimento.
+Se os investimentos crescerem como introduziu:
+# why
+Como foi calculado?
+Passo
+Cálculo
+Resultado
+Montante emprestado
+Taxa de juro mensal
+Prestações
+Pagamentos grandes
+O custo anual é a taxa com que todos os pagamentos, convertidos para o valor no dia da compra, igualam o dinheiro recebido.
+Preço a pronto
+Dinheiro recebido
+Verificação
+Valor no primeiro dia
+Todos os {n} pagamentos
+Os juros são calculados todos os meses. Esta tabela soma-os por ano.
+Diferença
+Poupança segura depois de impostos
+Os juros são creditados e tributados todos os meses. A partir do valor final encontramos o crescimento constante por ano.
+Taxa de poupança que iguala as opções
+Experimentamos várias rentabilidades até o crédito e o pronto pagamento acabarem com o mesmo património líquido.
+Em comparação com a escolha entre crédito e pronto pagamento
+Vendido por menos
+Como indicado
+Vendido por mais
+É o património líquido final com o crédito menos o património líquido ao pagar a pronto.
+Investido no início
+Prestações poupadas
+Em cada mês: o pagamento mais alto de todas as opções menos o pagamento desta
+Ganho nas prestações poupadas
+incluindo a comissão de reembolso antecipado de {x}
+Investimentos
+Para cada plano de investimento vê a melhor forma de pagar e o melhor crédito menos o pronto pagamento.
+O património líquido são os investimentos e poupanças depois da dívida, mais o preço de venda do bem.
+Contamos mês a mês o que sobra depois das prestações e das despesas de vida.
+após uma queda das ações mundiais de {x}
+No início
+Cada investimento acrescenta a sua parte × (crescimento + dividendos ou juros − comissão).
+Criámos {n} futuros aleatórios com rentabilidades mensais reais das ações mundiais desde 1970, por isso incluem quedas reais. A média de longo prazo é incerta, por isso cada futuro tem a sua. Depois contamos quantas vezes o crédito acaba à frente.
+Criámos {n} futuros aleatórios com rentabilidades mensais reais das ações mundiais desde 1970, por isso incluem quedas reais. A média de longo prazo é incerta, por isso cada futuro tem a sua. Depois contamos quantas vezes acaba com menos do que investiu.
+O crédito acaba à frente
+Mau resultado (1 em 10 é pior)
+Bom resultado (1 em 10 é melhor)
+Menos do que investiu
+Rentabilidade
+Para cada mês de início repetimos todo o cálculo com as rentabilidades que realmente se seguiram.
+Meses de início em que o crédito acabou pior
+Períodos separados que não se sobrepõem
+Ano desde
+Rentabilidade em dólares americanos
+Dólar americano face a {c}
+Rentabilidade em {c}
+Pior início
+Melhor início
+Multiplicamos as rentabilidades de todos os anos e encontramos o crescimento anual constante que dá o mesmo resultado.
+É o crescimento anual constante que leva dos seus depósitos ao mesmo valor final.
+Ganho antes de comissões e impostos
+As rentabilidades de ações, ouro e bitcoin estão convertidas de dólares americanos para {c}. As de obrigações e casas não, porque normalmente se compram no próprio país.
+O passado não é uma previsão.
+Indique a taxa que o seu banco paga sobre todo o montante. Muitos bancos pagam a taxa alta só até um limite.
+Peça o crédito só se as suas poupanças renderem mais de {x} por ano
+O crédito custa na realidade {a} por ano. A taxa de poupança acima já conta com o imposto sobre os juros. Indique a sua taxa para obter uma resposta clara.
+O crédito compensaria se as suas poupanças rendessem mais de {x} por ano antes de impostos.
+Conforme o preço de venda, pode ser de {a} a {b}.
+Períodos separados desta duração desde {y}: só {n}. Encare isto como uma indicação aproximada.
+Não indicou uma taxa de poupança, por isso usa-se {x}. Pode alterá-la nos planos de investimento.
+meses
+O preço de venda pode variar em
+Se o bem for vendido por menos ou por mais
+Ninguém sabe ao certo o preço futuro, por isso verifique se a resposta se mantém.
+A melhor escolha é a mesma nos três casos.
+A melhor escolha muda com o preço de venda, por isso tenha cuidado.
+Se perder o seu rendimento
+Nesse caso pagaria as prestações e as despesas de vida com os investimentos e as prestações poupadas. Quanto tempo durariam?
+O rendimento termina no mês número
+Durante quanto tempo
+Pouco antes, as ações mundiais caem
+Despesas de vida por mês
+Dinheiro disponível
+Resta
+Suficiente
+Chega para {a} de {b} meses
+Cada investimento cai conforme a sua volatilidade e as poupanças não caem. O imposto sobre a venda já está subtraído, mas a dívida restante não.
+Despesas de vida
+Com esta poupança, o crédito compensa se os juros forem inferiores a {x} por ano.
+Com esta poupança, o crédito não compensaria nem com juros de 0%, por causa da comissão ou do desconto perdido.
+Com que juros o crédito compensaria
+Abaixo desta taxa, o crédito acaba melhor do que pagar a pronto, com o plano escolhido acima.
+Juros atuais
+Compensa abaixo de
+Nem com 0%
+Se um crédito tiver várias taxas, calcula-se uma só taxa para todo o período. As comissões e o desconto perdido estão incluídos. Se o plano tiver ações, o resultado depende do crescimento delas.
+Experimentamos várias taxas de juro até o crédito e o pronto pagamento acabarem com o mesmo património líquido.

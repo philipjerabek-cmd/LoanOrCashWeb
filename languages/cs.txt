@@ -1,0 +1,530 @@
+# general
+Půjčka nebo hotovost
+Srovnání půjček s platbou hotově
+Jazyk
+Otevřít soubor
+Uložit do souboru
+Srovnání
+Nové srovnání
+Otevřít
+Upravit
+Kopírovat
+Odebrat
+Hotovo
+Dál
+kopie
+# home
+Zjistěte, jestli zaplatit hotově, nebo si půjčit a své peníze investovat.
+Tučně je nejvýhodnější způsob platby.
+Nic se nikam neukládá ani neposílá. Po zavření stránky vaše čísla zmizí, proto si je uložte do souboru.
+Jde o odhady, ne o finanční poradenství. Daňová pravidla a nabídky půjček si ověřte.
+Půjčky: {n}
+Plány: {n}
+všechny plány
+{a} z {b} plánů
+# tabs
+Nákup
+Půjčky
+Investiční plány
+Výsledky
+Podrobnosti
+# purchase
+Co kupujete
+Název
+Měna
+Cena
+Sleva při platbě hotově
+Kolik teď máte peněz
+Hodnota věci na konci
+Délka srovnání
+roky
+Pravidla
+Splátky platím
+Z měsíčního příjmu
+Z investic (každý měsíc se část prodá)
+Velká poslední splátka, odkup z leasingu nebo předčasné splacení se platí nejdřív z investic.
+Daň ze zisku investic
+Zisk je bez daně po (0 = nikdy)
+Zisk je bez daně při ročních prodejích nejvýše (0 = pravidlo neplatí)
+Inflace za rok
+Ukázat výsledky v dnešních cenách
+Daňová pravidla se v každé zemi liší. Zadejte ta, která platí pro vás.
+# loans
+Přidat půjčku
+Půjčka
+Druh půjčky
+Stejné splátky
+Splátky s 0 %
+Klesající splátky
+Balonový úvěr (velká poslední splátka)
+Jen úroky, jistina na konci
+Hypotéka
+Operativní leasing
+první měsíc
+Celkem zaplatíte
+RPSN
+RPSN včetně ztracené slevy
+Úrok za rok
+Délka
+Akontace
+Poslední splátka
+Fixace úrokové sazby
+Úroková sazba po fixaci
+Odečíst úroky z daní
+Část úroků, kterou dostanete zpět na dani
+Nejvyšší odečet úroků za rok (0 = bez limitu)
+Cena s touto půjčkou (0 = stejná)
+Vše splatit předčasně po měsíci číslo (0 = ne)
+Poplatek za předčasné splacení
+Poplatek za sjednání
+Měsíční poplatek nebo pojištění
+Měsíční platba
+První platba
+Cena odkupu na konci (0 = vrátit)
+# plans
+Nový plán
+Plán
+nebo začít z příkladu
+Vyberte
+očekávaně za rok
+Investice
+Přidat investici
+Odebrat tuto investici
+Podíl peněz
+Růst ceny za rok
+Dividenda nebo úrok za rok
+Daň z dividend a úroků
+Co s dividendami a úroky
+Znovu investovat
+Nechat v hotovosti
+Použít na splátku půjčky
+Roční poplatek fondu
+Poplatek za nákup
+Roční výkyvy (volatilita)
+Vlastní růst pro každý rok, oddělený ;
+Platí osvobození od daně ze záložky Nákup
+Součet podílů je {n}.
+Přepočítá se na 100 %.
+Nastavte aspoň u jedné investice podíl nad 0 %.
+# examples
+Příklad: motorka
+Bankovní úvěr
+Prodejce 0 %
+Balonový úvěr
+Jen spoření
+Vyvážený
+Světové akcie
+Dividendy
+Světové akcie (ETF)
+Dividendové ETF
+Spořicí účet
+# results
+Nejlepší volba
+Když ušetřené splátky zůstanou na účtu
+Když ušetřené splátky investujete
+Kdo platí hotově, nechává splátky na účtu.
+Kdo platí hotově, investuje každý měsíc stejnou částku.
+Hotově
+Zaplatit hotově
+o {x} lepší než hotovost
+o {x} lepší než nejlepší půjčka
+Všechny půjčky s plánem: {p}
+Způsob platby
+Investice na konci
+Věc, kterou vlastníte
+Zaplaceno z příjmu
+Zbývající dluh
+Zbude po odečtení půjčky
+Hotově, splátky investovány
+Půjčka minus hotovost
+Závěr
+Půjčka vyhrává v obou případech
+Hotovost vyhrává v obou případech
+Půjčka, jen když ušetřené splátky zůstanou na účtu
+Půjčka, jen když ušetřené splátky investujete
+Zelená je lepší než hotovost, červená horší. Peníze, které už ubyly z úspor, se neodečítají podruhé.
+Vše kromě celkem zaplacené částky je v dnešních cenách.
+Každá půjčka s každým plánem
+Nejlepší
+Jsou to očekávané výsledky, ne zaručené. Kliknutím na číslo zjistíte, jak je pravděpodobné.
+Stáhnout PDF
+Stáhnout Excel
+# breakdown
+Kolik vydělala každá investice
+Vloženo
+Vybráno
+Vyděláno
+Hodnota na konci
+Dividendy a úroky ponechané v hotovosti
+Daň při prodeji všeho
+Přepočet na dnešní ceny
+Celkem
+„Vybráno“ zahrnuje platby půjčky, roční daň a vyplacené dividendy. Od částky „Vyděláno“ jsou už odečtené poplatky.
+# warnings
+Na platbu hotově vám chybí {x}. Srovnání předpokládá, že byste tyto peníze sehnali u každé možnosti.
+{n}: žádná investice nemá podíl nad 0 %, výsledky proto nejdou použít.
+{n}: akontace a poplatky jsou vyšší než peníze, které máte.
+{n}: na konci ještě dlužíte {x}. Dluh se odečítá i s poplatkem za předčasné splacení.
+{n}: leasing trvá déle než srovnání, pozdější platby se nepočítají.
+# details
+Šance, že půjčka porazí hotovost
+Výnos, který půjčka potřebuje k výhře
+Výnos, který čekáte
+Nelze určit
+Jakýkoli
+Nikdy nevyhraje
+Vývoj v čase
+Dobrý a špatný vývoj
+Investice a dluh
+Rok po roce
+Ušetřené splátky na účtu
+Ušetřené splátky investované
+Nad přerušovanou čarou vede půjčka. Náhlý skok znamená, že zisk z investic už se nedaní.
+Když ušetřené splátky zůstanou na účtu. Vybarvená plocha obsahuje 8 z 10 simulovaných výsledků. Na konci: špatný {a}, prostřední {b}, dobrý {c}.
+Prostřední výsledek
+8 z 10 výsledků
+Hotově = 0
+Investice po zdanění
+Přijaté dividendy a úroky: {a}. Daň ze zisku: {b}. Úroky z půjčky: {c}.
+Měsíc
+Rok
+Zatím zaplaceno
+Vaše investice
+# how
+Jak se to počítá
+Růst se připisuje měsíčně po odečtení poplatků fondu. Dividendy a úroky se vyplácejí měsíčně a daní se sazbou, kterou zadáte.
+Každý nákup má pro osvobození od daně vlastní datum. Nejdřív se prodávají nejstarší investice.
+Simulované výsledky jsou složené ze skutečných měsíčních výnosů světových akcií od roku 1970, takže obsahují i propady. Mění se i dlouhodobý průměr, protože ho nikdo nezná přesně. Všechny investice rostou a klesají společně. Je to model, ne předpověď.
+Výnos, který půjčka potřebuje, je před zdaněním a platí pro složení tohoto plánu.
+# messages
+Odebrat „{n}“?
+Aspoň jedna položka musí zůstat.
+Nejvyšší počet je {n}.
+Přidaná srovnání: {n}
+Tento soubor nebyl uložen touto aplikací.
+Zadejte číslo od {a} do {b}.
+Zadejte čísla oddělená ;
+Stažení se nepovedlo. Zkuste to znovu.
+# learn
+Druhy půjček
+Podívejte se, jak se každý druh půjčky počítá a co obsahuje každá platba.
+Všechny druhy půjček
+Co je to za půjčku?
+Kalkulačka
+Poplatky a předčasné splacení
+P = půjčená částka, D = zbývající dluh, n = počet zbývajících splátek, i = měsíční úrok, A = splátka, B = poslední splátka, S = měsíční spoření, g = roční růst, m = splácená část dluhu
+Smlouvy se mohou v detailech lišit. Porovnejte výsledek se splátkovým kalendářem od věřitele.
+Zavřít
+Použít tuto půjčku
+Použít v novém srovnání
+První splátka
+Poslední splátka
+Úroky celkem
+O {x} vyšší úroky než u stejných splátek.
+O {x} nižší úroky než u stejných splátek.
+Splátka zpočátku nepokryje úrok, takže dluh roste.
+Kam jdou vaše peníze
+Co obsahuje každá platba
+Každý sloupec je jeden měsíc.
+Každý sloupec je jeden rok.
+Splátkový kalendář
+Po letech
+Po měsících
+Platba
+Splacená jistina
+Úrok
+Poplatky
+Spoření
+Nájemné
+Úrok pro každý rok, oddělený ;
+Zůstatková hodnota na konci
+Na konci si věc koupím
+Měsíce, kdy platím jen úrok
+Růst splátky za rok
+Část dluhu splácená každý měsíc
+Nejnižší měsíční platba
+Měsíční spoření
+Úrok ze spoření
+Délka fáze spoření
+Úrok po fázi spoření
+# kinds
+Zpočátku jen úroky
+Rostoucí splátky
+Proměnlivý úrok
+Úrok z původní částky
+Úvěr ze stavebního spoření
+Kreditní karta nebo revolving
+Finanční leasing
+Každý měsíc platíte stejnou částku. Takto funguje většina spotřebitelských úvěrů, úvěrů na auto a hypoték.
+Úrok se počítá ze zbývajícího dluhu. Zpočátku je ve splátce víc úroku, později víc jistiny.
+Cenu rozdělíte na stejné díly bez úroku. Často to nabízejí obchody a prodejci.
+Cena se vydělí počtem měsíců. Zkontrolujte poplatky a zeptejte se, jestli nepřijdete o slevu za hotovost.
+Každý měsíc splácíte stejnou část jistiny, takže se splátky snižují.
+Platíte pevnou část jistiny a úrok ze zbývajícího dluhu. Úroky jsou celkem nižší, ale první splátky jsou nejvyšší.
+Platíte malé splátky a na konci jednu velkou. Časté u aut a motorek.
+Měsíční splátky nesplácejí poslední velkou splátku, ale úrok z ní platíte po celou dobu.
+Každý měsíc platíte jen úrok a na konci vrátíte celou půjčku.
+Úrok je každý měsíc stejný, protože dluh neklesá. V poslední den musíte mít připravenou celou částku.
+První měsíce platíte jen úrok. Potom začnou běžné splátky.
+Půjčka se pak splácí za méně měsíců, takže pozdější splátky jsou vyšší.
+Splátky začínají nízko a každý rok rostou. Hodí se pro ty, kdo čekají vyšší příjem.
+Splátka každý rok vzroste o zvolené procento. Dluh zpočátku klesá pomalu, takže zaplatíte víc na úrocích.
+Úrok se řídí trhem, takže splátka může růst i klesat.
+Po každé změně se splátka znovu spočítá ze zbývajícího dluhu a zbývajících měsíců. Zadejte sazby, které čekáte.
+Úrok se celou dobu počítá z původní částky, i když už jste část splatili.
+Nabízená sazba vypadá nízko, ale skutečná cena je často skoro dvojnásobná. Vždy porovnávejte RPSN.
+Dlouhý úvěr zajištěný bydlením. Úrok je pár let pevný a pak se nastaví znovu.
+Počítá se jako stejné splátky. Po konci fixace se splátka přepočítá s novou sazbou.
+Známý hlavně v Česku, na Slovensku, v Německu a Rakousku. Nejdřív platíte úrok a spoříte, potom úspory splatí část úvěru.
+Ve fázi spoření se úrok počítá z celého úvěru. Zbytek se pak splácí stejnými splátkami s jinou sazbou.
+Do limitu si můžete půjčovat opakovaně. Každý měsíc platíte úrok a malou část dluhu. Podobně funguje kontokorent.
+Platba klesá spolu s dluhem, takže splácení může trvat mnoho let. Vyšší nejnižší platba dluh ukončí dřív.
+Platíte pokles hodnoty a úrok. Na konci věc koupíte za zůstatkovou hodnotu, nebo ji vrátíte.
+Počítá se jako balonový úvěr, kde je poslední splátkou zůstatková hodnota. Když věc vrátíte, nic nevlastníte.
+Věc máte na pevnou dobu pronajatou a obvykle ji vrátíte. V ceně často bývá servis nebo pojištění.
+Nájemné určuje poskytovatel, takže se nepočítá úrok ani dluh. Na konci nic nevlastníte, pokud si věc nekoupíte.
+# invest
+Druhy investic
+Podívejte se, jak každý druh investice vydělává, co stojí a jak moc může kolísat.
+Čára je očekávaný vývoj za 10 let. Vybarvená plocha ukazuje dobré a špatné výsledky, přerušovaná čára vložené peníze.
+Všechny druhy investic
+Co je to za investici?
+Druh investice
+Částka na začátku
+Přidáte každý měsíc
+Úrok za rok
+Úrok nad inflaci
+Nájem za rok po nákladech
+Růst ceny za rok (ztráty zadejte s minusem)
+Další nastavení
+Daň a inflace
+Použít tuto investici
+V = hodnota na konci, K = částka na začátku, t = roky, c = úrok, j = daň z úroků a dividend, g = růst ceny, f = roční poplatek, d = dividenda, p = inflace, R = nájem
+První čísla jsou opatrné odhady podle dlouhodobé historie, ne předpověď. Nahraďte je vlastními.
+Výnos za rok po nákladech a dani
+Hodnota v dnešních cenách
+Šance, že skončíte s méně, než jste vložili
+Z čeho se hodnota skládá
+Vaše vklady
+Růst ceny
+Dividendy, úroky nebo nájem
+Kam jde výdělek
+Zůstane vám
+Daň
+Hodnota rok po roce
+Zatím ztraceno na poplatcích
+Zatím ztraceno na dani
+Vybarvená plocha obsahuje 8 z 10 simulovaných výsledků. Na konci: špatný {a}, prostřední {b}, dobrý {c}.
+Riziko
+nízké
+střední
+vysoké
+velmi vysoké
+# invkinds
+Spořicí účet
+Termínovaný vklad
+Státní nebo firemní dluhopis
+Protiinflační dluhopis
+Dluhopisový fond
+Smíšený fond
+Světové akcie (ETF)
+Dividendové ETF
+Akcie jedné firmy
+Nemovitostní fond
+Byt na pronájem
+Zlato
+Kryptoměna
+Půjčky mezi lidmi (P2P)
+Peníze leží v bance a vydělávají úrok. Obvykle je můžete kdykoli vybrat.
+Úrok se připisuje každý měsíc a sám dál vydělává. Sazba se může změnit a často je nižší než inflace.
+Půjčíte bance peníze na pevnou dobu za pevný úrok.
+Počítá se jako spořicí účet s pevnou sazbou. Dřívější výběr vás obvykle stojí úrok.
+Půjčíte peníze státu nebo firmě. Platí vám úrok a na konci peníze vrátí.
+Úrok se vám vyplácí, takže sám dál nevydělává. Když vydavatel zkrachuje, můžete o peníze přijít.
+Dluhopis, jehož úrok sleduje inflaci, někdy s malým bonusem.
+Každý rok dostanete inflaci a bonus. Chrání hodnotu peněz, ale při nízké inflaci vydělá málo.
+Fond, který drží mnoho dluhopisů najednou.
+Když úrokové sazby rostou, jeho cena klesá, takže může na čas ztrácet. Roční poplatek se strhává z ceny.
+Fond, který za vás kombinuje akcie a dluhopisy.
+Kolísá méně než samotné akcie. Zkontrolujte roční poplatek, tyto fondy si často berou kolem 1,5 %.
+Jeden fond, který drží akcie mnoha firem z celého světa.
+Dividendy zůstávají ve fondu a zvyšují jeho cenu. Akcie dlouhodobě vydělaly víc než dluhopisy, ale mohou ztratit přes polovinu hodnoty.
+Fond firem, které vám pravidelně vyplácejí část zisku.
+Vyděláváte na ceně i na dividendách. Dividendy se obvykle pokaždé daní, což růst zpomaluje.
+Vyberete si jednu firmu a vlastníte její malou část.
+Většina jednotlivých akcií vydělala méně než bezpečné státní pokladniční poukázky, protože většinu zisku přinese pár velkých vítězů.
+Fond, který vlastní budovy nebo podíly v realitních firmách.
+Vyděláváte na nájmech a na změně ceny. Některé fondy dovolí prodat jen v určité dny.
+Koupíte byt a vyděláváte na nájmu.
+Zadejte nájem po opravách, prázdných měsících a poplatcích. Tyto náklady často uberou 1,5 až 2 procentní body ročního výnosu.
+Kov, který lidé kupují, aby ochránili své peníze.
+Zlato neplatí úrok, takže vyděláte, jen když jeho cena roste. Prodejci si účtují marži při nákupu i prodeji.
+Digitální mince, například bitcoin.
+Vyděláte, jen když cena roste. Bitcoin už během pár let ztratil přes 70 %, proto investujte jen to, co si můžete dovolit ztratit.
+Přes web půjčujete peníze lidem nebo firmám.
+Nabízený úrok vypadá vysoko, ale některé půjčky se nikdy nesplatí. Očekávané ztráty zadejte jako záporný růst.
+# net
+Čisté jmění
+Čisté jmění na konci
+Čisté jmění jsou vaše investice, úspory a hodnota věci minus dluh.
+Každá možnost počítá se stejnými penězi každý měsíc, takže je srovnání férové.
+Vývoj čistého jmění
+Peníze, které nedáte na splátky
+zůstanou na účtu
+se investují
+{n}: vyjdete o {x} lépe než při platbě hotově.
+Při platbě hotově vyjdete o {x} lépe než s nejlepší půjčkou.
+Při druhé volbě nahoře vyhrává totéž.
+Při druhé volbě nahoře vyhrává {n}.
+{n} porazí hotovost asi ve {a} ze 100 simulovaných vývojů.
+Ukázat dobrý a špatný vývoj pro: {n}
+Kliknutím na název čáru ukážete nebo skryjete. Najednou mohou být 4.
+Ukázat podrobnosti
+# country
+Daně
+Země, kde platíte daně
+Jiná země nebo vlastní pravidla
+Zisk bez daně za rok (0 = žádný)
+Dividendy se daní {a} a úroky {b}. U každé investice to můžete změnit.
+Ověřeno v prosinci 2026. Pravidla se každý rok mění.
+Zdroj
+Skutečná pravidla v této zemi jsou složitější, například sazby rostou s příjmem. Berte výsledek jako přibližný.
+V Nizozemsku závisí daň na celkové hodnotě majetku. Žádná daň není vyplněná, protože přibližně prvních 60 000 € na osobu je osvobozeno. Nad tuto částku zadejte vlastní odhad.
+# history
+Známé investice
+Podívejte se, jak si známé investice skutečně vedly rok po roce.
+Minulost není předpověď. Výnosy jsou v amerických dolarech, takže ve vaší měně by výsledek byl jiný.
+Začátek v roce
+Jak rostlo 100
+Od roku
+Průměr za rok
+Nejlepší rok
+Nejhorší rok
+Roky se ztrátou
+Zdroje
+Známá investice, kterou v historii sleduje
+Vybrat automaticky
+Ve skutečné historii
+Graf ukazuje každý měsíc začátku. Nad nulou by půjčka porazila hotovost.
+Půjčka by porazila hotovost asi v {a} měsíců začátku.
+Nejlepší začátek: {a} ({x}). Nejhorší začátek: {b} ({y}).
+V tomto plánu není investice se známou historií, nebo je srovnání příliš dlouhé.
+Velké firmy z vyspělých zemí
+500 velkých amerických firem
+100 velkých firem z americké burzy Nasdaq, bez dividend
+Firmy ze zemí jako Čína, Indie a Tchaj-wan
+Velké firmy z Evropy, Japonska a Austrálie
+Americké státní a firemní dluhopisy
+Krátkodobý dluh americké vlády, podobný spoření
+Cena zlata
+Ceny domů v USA, bez nájmu
+Cena bitcoinu, od roku 2014
+# front
+Rychlá odpověď
+Počítá s tím, že máte celou cenu v hotovosti. Skutečná cena půjčky zahrnuje poplatek za sjednání i ztracenou slevu za hotovost.
+Otevřít celé srovnání
+Bezpečné spoření, úrok za rok
+Vezměte si půjčku
+Půjčka vás ve skutečnosti stojí {a} ročně, ale bezpečné spoření dá po zdanění jen {b}. Při platbě hotově na tom budete o {x} lépe, bez jakékoli sázky.
+Půjčka vás ve skutečnosti stojí jen {a} ročně a bezpečné spoření dá po zdanění {b}. Nechte peníze na spoření a budete na tom o {x} lépe, bez jakékoli sázky.
+Půjčka vás ve skutečnosti stojí {a} ročně a bezpečné spoření dá po zdanění {b}. To je skoro stejné, takže platba hotově je jednodušší.
+A co akcie?
+Můžete vydělat víc, ale sázíte s půjčenými penězi. Ve skutečné historii to dopadlo hůř než placení hotově asi v {a} měsíců začátku. Nejhorší začátek byl {y}: {x}.
+Na čem záleží víc
+Samotná věc ztratí na hodnotě {x}. To je asi {n}× víc než rozdíl mezi půjčkou a hotovostí.
+Samotná věc ztratí na hodnotě {x}.
+Nechte si peníze stranou na horší časy. Splátky musíte platit, i když přijdete o příjem.
+Pokud investice porostou tak, jak jste zadali:
+# why
+Jak se to spočítalo?
+Krok
+Výpočet
+Výsledek
+Půjčená částka
+Měsíční úroková sazba
+Splátky
+Velké platby
+Roční náklad je sazba, při které se všechny platby přepočtené na hodnotu v den nákupu rovnají penězům, které jste dostali.
+Cena při placení hotově
+Peníze, které jste dostali
+Kontrola
+Hodnota v první den
+Všechny platby ({n})
+Úrok se počítá každý měsíc. Tabulka ho sčítá za každý rok.
+Rozdíl
+Bezpečné spoření po zdanění
+Úrok se připisuje a daní každý měsíc. Z konečné hodnoty pak zjistíme stálý růst za rok.
+Sazba spoření, při které se to vyrovná
+Zkoušíme různé výnosy, dokud půjčka a hotovost neskončí se stejným čistým jměním.
+V porovnání s volbou mezi půjčkou a hotovostí
+Prodá se levněji
+Podle zadání
+Prodá se dráž
+Je to čisté jmění na konci s půjčkou minus čisté jmění při placení hotově.
+Investováno na začátku
+Ušetřené splátky
+Každý měsíc: nejvyšší platba ze všech možností minus platba této možnosti
+Výdělek z ušetřených splátek
+včetně poplatku za předčasné splacení {x}
+Investice
+U každého investičního plánu vidíte nejlepší způsob placení a rozdíl nejlepší půjčky proti hotovosti.
+Čisté jmění jsou investice a úspory po odečtení dluhu plus prodejní cena věci.
+Měsíc po měsíci počítáme, co zbude po zaplacení splátek a životních nákladů.
+po poklesu světových akcií o {x}
+Na začátku
+Každá investice přidá svůj podíl × (růst + dividendy nebo úrok − poplatek).
+Vytvořili jsme náhodné budoucnosti ({n}) ze skutečných měsíčních výnosů světových akcií od roku 1970, takže obsahují i skutečné propady. Dlouhodobý průměr je nejistý, proto má každá budoucnost svůj. Pak počítáme, jak často skončí půjčka lépe.
+Vytvořili jsme náhodné budoucnosti ({n}) ze skutečných měsíčních výnosů světových akcií od roku 1970, takže obsahují i skutečné propady. Dlouhodobý průměr je nejistý, proto má každá budoucnost svůj. Pak počítáme, jak často skončíte s méně penězi, než jste vložili.
+Půjčka skončí lépe
+Špatný výsledek (1 z 10 je horší)
+Dobrý výsledek (1 z 10 je lepší)
+Méně, než jste vložili
+Výnos
+Pro každý měsíc začátku zopakujeme celý výpočet s výnosy, které pak opravdu následovaly.
+Měsíce začátku, kdy půjčka dopadla hůř
+Samostatná období, která se nepřekrývají
+Rok od
+Výnos v amerických dolarech
+Americký dolar vůči {c}
+Výnos v {c}
+Nejhorší začátek
+Nejlepší začátek
+Vynásobíme výnosy všech let a najdeme stálý roční růst, který dá stejný výsledek.
+Je to stálý roční růst, který vede od vašich vkladů ke stejné konečné hodnotě.
+Výdělek před poplatky a daní
+Výnosy akcií, zlata a bitcoinu jsou přepočtené z amerických dolarů na {c}. Dluhopisy a nemovitosti ne, protože ty lidé obvykle kupují doma.
+Minulost není předpověď.
+Zadejte sazbu, kterou vaše banka platí z celé částky. Mnoho bank dává vysokou sazbu jen do určitého limitu.
+Půjčku si vezměte, jen když vaše spoření vynáší víc než {x} ročně
+Půjčka ve skutečnosti stojí {a} ročně. Uvedená sazba spoření už počítá s daní z úroku. Zadejte svou sazbu a dostanete jasnou odpověď.
+Půjčka by se vyplatila, kdyby vaše spoření vynášelo víc než {x} ročně před zdaněním.
+Podle prodejní ceny to může být {a} až {b}.
+Samostatná období této délky od {y}: jen {n}. Berte to proto jen jako hrubé vodítko.
+Nezadali jste sazbu spoření, proto se počítá s {x}. Změníte ji v investičních plánech.
+měsíců
+Prodejní cena se může lišit o
+Když se věc prodá levněji nebo dráž
+Budoucí cenu nikdo přesně nezná, proto si ověřte, jestli odpověď pořád platí.
+Nejlepší volba je ve všech třech případech stejná.
+Nejlepší volba se mění podle prodejní ceny, proto buďte opatrní.
+Když přijdete o příjem
+Splátky a životní náklady byste pak platili z investic a ušetřených splátek. Na jak dlouho by vystačily?
+Příjem skončí v měsíci číslo
+Na jak dlouho
+Světové akcie těsně předtím klesnou o
+Životní náklady za měsíc
+Dostupné peníze
+Zbývá
+Stačí
+Vystačí na {a} z {b} měsíců
+Každá investice klesne podle své kolísavosti, spoření neklesá. Daň z prodeje už je odečtená, zbývající dluh ne.
+Životní náklady
+S tímto spořením se půjčka vyplatí, když bude mít úrok pod {x} ročně.
+S tímto spořením by se půjčka nevyplatila ani s nulovým úrokem, a to kvůli poplatku nebo ztracené slevě.
+S jakým úrokem by se půjčka vyplatila
+Pod touto úrokovou sazbou dopadne půjčka lépe než platba hotově, a to s plánem vybraným nahoře.
+Úrok teď
+Vyplatí se pod
+Ani s 0 %
+Má-li půjčka více sazeb, počítá se jedna sazba na celou dobu. Poplatky a ztracená sleva jsou započítané. Pokud plán obsahuje akcie, výsledek závisí na jejich růstu.
+Zkoušíme různé úrokové sazby, dokud půjčka a hotovost neskončí se stejným čistým jměním.

@@ -1,0 +1,530 @@
+# general
+Kredit oder Barzahlung
+Kredite mit Barzahlung vergleichen
+Sprache
+Datei öffnen
+In Datei speichern
+Vergleiche
+Neuer Vergleich
+Öffnen
+Bearbeiten
+Duplizieren
+Entfernen
+Fertig
+Weiter
+Kopie
+# home
+Finden Sie heraus, ob Sie bar zahlen oder einen Kredit aufnehmen und Ihr Geld anlegen sollten.
+Fett steht die günstigste Zahlungsart.
+Es wird nichts gespeichert oder gesendet. Beim Schließen der Seite verschwinden Ihre Zahlen. Speichern Sie sie deshalb in einer Datei.
+Dies sind Schätzungen, keine Finanzberatung. Prüfen Sie Steuerregeln und Kreditangebote selbst.
+Kredite: {n}
+Pläne: {n}
+alle Pläne
+{a} von {b} Plänen
+# tabs
+Kauf
+Kredite
+Anlagepläne
+Ergebnisse
+Details
+# purchase
+Was Sie kaufen
+Name
+Währung
+Preis
+Rabatt bei Barzahlung
+Geld, das Sie jetzt haben
+Wert der Sache am Ende
+Dauer des Vergleichs
+Jahre
+Regeln
+Die Raten werden bezahlt aus
+Meinem Monatseinkommen
+Den Anlagen (jeden Monat wird ein Teil verkauft)
+Eine hohe Schlussrate, ein Leasing-Kauf oder eine vorzeitige Rückzahlung wird zuerst aus den Anlagen bezahlt.
+Steuer auf Anlagegewinne
+Gewinne sind steuerfrei nach (0 = nie)
+Gewinne sind steuerfrei bei Verkäufen pro Jahr bis (0 = keine solche Regel)
+Inflation pro Jahr
+Ergebnisse in heutigen Preisen zeigen
+Steuerregeln sind in jedem Land anders. Geben Sie die ein, die für Sie gelten.
+# loans
+Kredit hinzufügen
+Kredit
+Art des Kredits
+Gleichbleibende Raten
+Raten mit 0 %
+Sinkende Raten
+Ballonkredit (hohe Schlussrate)
+Nur Zinsen, Tilgung am Ende
+Hypothek
+Operatives Leasing
+erster Monat
+Insgesamt bezahlt
+Effektivzins
+Effektivzins mit entgangenem Rabatt
+Zinsen pro Jahr
+Laufzeit
+Anzahlung
+Schlussrate
+Zinsbindung
+Zinssatz danach
+Zinsen von der Steuer absetzen
+Anteil der Zinsen, den Sie über die Steuer zurückbekommen
+Höchster Zinsabzug pro Jahr (0 = keine Grenze)
+Preis mit diesem Kredit (0 = gleich)
+Alles vorzeitig zurückzahlen nach Monat Nummer (0 = nein)
+Gebühr für vorzeitige Rückzahlung
+Abschlussgebühr
+Monatliche Gebühr oder Versicherung
+Monatliche Zahlung
+Erste Zahlung
+Kaufpreis am Ende (0 = zurückgeben)
+# plans
+Neuer Plan
+Plan
+oder mit einem Beispiel beginnen
+Auswählen
+erwartet pro Jahr
+Anlage
+Anlage hinzufügen
+Diese Anlage entfernen
+Anteil am Geld
+Kurswachstum pro Jahr
+Dividende oder Zinsen pro Jahr
+Steuer auf Dividenden und Zinsen
+Was mit Dividenden und Zinsen geschieht
+Wieder anlegen
+Als Bargeld behalten
+Für die Kreditrate verwenden
+Jährliche Fondsgebühr
+Kaufgebühr
+Jährliche Schwankungen (Volatilität)
+Eigenes Wachstum für jedes Jahr, getrennt durch ;
+Die Steuerbefreiung vom Reiter „Kauf“ gilt
+Die Anteile ergeben zusammen {n}.
+Sie werden auf 100 % umgerechnet.
+Geben Sie mindestens einer Anlage einen Anteil über 0 %.
+# examples
+Beispiel: Motorrad
+Bankkredit
+Händler 0 %
+Ballonkredit
+Nur Sparen
+Ausgewogen
+Weltaktien
+Dividenden
+Weltaktien-ETF
+Dividenden-ETF
+Sparkonto
+# results
+Beste Wahl
+Wenn die gesparten Raten auf dem Konto bleiben
+Wenn Sie die gesparten Raten anlegen
+Wer bar zahlt, lässt die Raten auf dem Konto.
+Wer bar zahlt, legt jeden Monat denselben Betrag an.
+Barzahlung
+Bar zahlen
+{x} besser als Barzahlung
+{x} besser als der beste Kredit
+Alle Kredite mit dem Plan: {p}
+Zahlungsart
+Anlagen am Ende
+Sache in Ihrem Besitz
+Aus dem Einkommen bezahlt
+Restschuld
+Übrig nach Kreditkosten
+Barzahlung, Raten angelegt
+Kredit minus Barzahlung
+Fazit
+Kredit gewinnt in beiden Fällen
+Barzahlung gewinnt in beiden Fällen
+Kredit nur, wenn die gesparten Raten auf dem Konto bleiben
+Kredit nur, wenn Sie die gesparten Raten anlegen
+Grün ist besser als Barzahlung, Rot ist schlechter. Geld, das bereits aus Ihren Ersparnissen entnommen wurde, wird nicht noch einmal abgezogen.
+Alles außer dem insgesamt bezahlten Betrag ist in heutigen Preisen.
+Jeder Kredit mit jedem Plan
+Am besten
+Das sind erwartete Ergebnisse, keine garantierten. Wählen Sie eine Zahl, um zu sehen, wie wahrscheinlich sie ist.
+PDF herunterladen
+Excel herunterladen
+# breakdown
+Was jede Anlage eingebracht hat
+Eingezahlt
+Entnommen
+Ertrag
+Wert am Ende
+Als Bargeld behaltene Dividenden und Zinsen
+Steuer beim Verkauf aller Anlagen
+Umrechnung in heutige Preise
+Summe
+„Entnommen“ umfasst Kreditzahlungen, jährliche Steuern und ausgezahlte Dividenden. Beim „Ertrag“ sind Gebühren bereits abgezogen.
+# warnings
+Für die Barzahlung fehlen Ihnen {x}. Der Vergleich nimmt an, dass Sie dieses Geld bei jeder Möglichkeit auftreiben könnten.
+{n}: Keine Anlage hat einen Anteil über 0 %. Die Ergebnisse sind deshalb nicht brauchbar.
+{n}: Anzahlung und Gebühren sind höher als das Geld, das Sie haben.
+{n}: Am Ende schulden Sie noch {x}. Der Betrag wird samt Gebühr für vorzeitige Rückzahlung abgezogen.
+{n}: Das Leasing dauert länger als der Vergleich. Spätere Zahlungen werden nicht gezählt.
+# details
+Chance, dass der Kredit die Barzahlung schlägt
+Rendite, die der Kredit zum Gewinnen braucht
+Rendite, die Sie erwarten
+Unklar
+Jede
+Gewinnt nie
+Im Zeitverlauf
+Gute und schlechte Verläufe
+Anlagen und Schulden
+Jahr für Jahr
+Gesparte Raten auf dem Konto
+Gesparte Raten angelegt
+Über der gestrichelten Linie liegt der Kredit vorn. Ein plötzlicher Sprung bedeutet, dass Anlagegewinne steuerfrei wurden.
+Wenn die gesparten Raten auf dem Konto bleiben. Die Fläche enthält 8 von 10 simulierten Ergebnissen. Am Ende: schlecht {a}, mittel {b}, gut {c}.
+Mittleres Ergebnis
+8 von 10 Ergebnissen
+Barzahlung = 0
+Anlagen nach Steuern
+Erhaltene Dividenden und Zinsen: {a}. Steuer auf Gewinne: {b}. Kreditzinsen: {c}.
+Monat
+Jahr
+Bisher bezahlt
+Ihre Anlagen
+# how
+So wird gerechnet
+Das Wachstum wird monatlich nach Abzug der Fondsgebühren gutgeschrieben. Dividenden und Zinsen werden monatlich gezahlt und mit Ihrem Steuersatz versteuert.
+Für die Steuerbefreiung hat jeder Kauf sein eigenes Datum. Die ältesten Anlagen werden zuerst verkauft.
+Die simulierten Ergebnisse bestehen aus echten Monatsrenditen von Weltaktien seit 1970, also auch aus Abstürzen. Auch der langfristige Durchschnitt ändert sich, weil ihn niemand genau kennt. Alle Anlagen steigen und fallen gemeinsam. Es ist ein Modell, keine Prognose.
+Die Rendite, die der Kredit braucht, gilt vor Steuern und für die Mischung in diesem Plan.
+# messages
+„{n}“ entfernen?
+Mindestens ein Eintrag muss bleiben.
+Es sind höchstens {n} möglich.
+Hinzugefügte Vergleiche: {n}
+Diese Datei wurde nicht mit dieser App gespeichert.
+Geben Sie eine Zahl von {a} bis {b} ein.
+Geben Sie Zahlen ein, getrennt durch ;
+Der Download hat nicht geklappt. Versuchen Sie es noch einmal.
+# learn
+Kreditarten erklärt
+Sehen Sie, wie jede Kreditart berechnet wird und was jede Zahlung enthält.
+Alle Kreditarten
+Was ist das für ein Kredit?
+Rechner
+Gebühren und vorzeitige Rückzahlung
+P = Kreditbetrag, D = Restschuld, n = Zahl der restlichen Raten, i = Monatszins, A = Rate, B = Schlussrate, S = monatliches Sparen, g = jährliche Steigerung, m = getilgter Anteil der Schuld
+Verträge können in Einzelheiten abweichen. Vergleichen Sie das Ergebnis mit dem Tilgungsplan des Kreditgebers.
+Schließen
+Diesen Kredit verwenden
+In neuem Vergleich verwenden
+Erste Rate
+Letzte Rate
+Zinsen insgesamt
+{x} mehr Zinsen als bei gleichbleibenden Raten.
+{x} weniger Zinsen als bei gleichbleibenden Raten.
+Anfangs deckt die Rate die Zinsen nicht, deshalb wächst die Schuld.
+Wohin Ihr Geld geht
+Was jede Zahlung enthält
+Jede Säule ist ein Monat.
+Jede Säule ist ein Jahr.
+Tilgungsplan
+Nach Jahren
+Nach Monaten
+Zahlung
+Tilgung
+Zinsen
+Gebühren
+Sparen
+Miete
+Zinssatz für jedes Jahr, getrennt durch ;
+Restwert am Ende
+Ich kaufe die Sache am Ende
+Monate nur mit Zinsen
+Steigerung der Rate pro Jahr
+Anteil der Schuld, der monatlich getilgt wird
+Niedrigste Monatszahlung
+Monatliches Sparen
+Zinsen auf das Guthaben
+Dauer der Sparphase
+Zinssatz nach der Sparphase
+# kinds
+Anfangs nur Zinsen
+Steigende Raten
+Variabler Zinssatz
+Zinsen auf den Anfangsbetrag
+Bausparkredit
+Kreditkarte oder Rahmenkredit
+Finanzierungsleasing
+Sie zahlen jeden Monat denselben Betrag. So funktionieren die meisten Konsum-, Auto- und Immobilienkredite.
+Die Zinsen werden von der Restschuld berechnet. Anfangs besteht die Rate mehr aus Zinsen, später mehr aus Tilgung.
+Sie teilen den Preis in gleiche Teile ohne Zinsen. Geschäfte und Händler bieten das oft an.
+Der Preis wird durch die Zahl der Monate geteilt. Prüfen Sie die Gebühren und fragen Sie, ob Ihnen ein Barzahlungsrabatt entgeht.
+Sie tilgen jeden Monat denselben Teil des Kredits, deshalb werden die Raten kleiner.
+Sie zahlen einen festen Tilgungsteil und Zinsen auf die Restschuld. Insgesamt fallen weniger Zinsen an, aber die ersten Raten sind am höchsten.
+Sie zahlen kleine Raten und am Ende einen großen Betrag. Das ist bei Autos und Motorrädern üblich.
+Die Monatsraten tilgen die Schlussrate nicht, aber Sie zahlen die ganze Zeit Zinsen darauf.
+Sie zahlen monatlich nur Zinsen und am Ende den ganzen Kredit zurück.
+Die Zinsen sind jeden Monat gleich, weil die Schuld nicht sinkt. Am letzten Tag brauchen Sie den vollen Betrag.
+In den ersten Monaten zahlen Sie nur Zinsen. Danach beginnen die normalen Raten.
+Der Kredit wird dann in weniger Monaten getilgt, deshalb sind die späteren Raten höher.
+Die Raten beginnen niedrig und steigen jedes Jahr. Das passt, wenn Sie ein höheres Einkommen erwarten.
+Die Rate steigt jedes Jahr um den gewählten Prozentsatz. Die Schuld sinkt anfangs langsam, deshalb zahlen Sie mehr Zinsen.
+Der Zinssatz folgt dem Markt, deshalb kann Ihre Rate steigen oder sinken.
+Nach jeder Änderung wird die Rate aus der Restschuld und den restlichen Monaten neu berechnet. Geben Sie die Zinssätze ein, die Sie erwarten.
+Die Zinsen werden die ganze Zeit vom Anfangsbetrag berechnet, auch wenn Sie schon einen Teil getilgt haben.
+Der beworbene Zinssatz wirkt niedrig, aber die wahren Kosten sind oft fast doppelt so hoch. Vergleichen Sie immer den Effektivzins.
+Ein langer Kredit, der durch eine Immobilie gesichert ist. Der Zinssatz ist einige Jahre fest und wird dann neu festgelegt.
+Die Berechnung ist wie bei gleichbleibenden Raten. Nach der Zinsbindung wird die Rate mit dem neuen Zinssatz neu berechnet.
+Vor allem in Tschechien, der Slowakei, Deutschland und Österreich bekannt. Zuerst zahlen Sie Zinsen und sparen, dann tilgt das Guthaben einen Teil des Kredits.
+In der Sparphase werden Zinsen vom ganzen Kredit berechnet. Der Rest wird danach in gleichen Raten zu einem anderen Zinssatz getilgt.
+Sie können bis zu einem Limit immer wieder Geld leihen. Jeden Monat zahlen Sie Zinsen und einen kleinen Teil der Schuld. Ein Dispokredit ist ähnlich.
+Die Zahlung sinkt mit der Schuld, deshalb kann die Rückzahlung viele Jahre dauern. Eine höhere Mindestzahlung beendet die Schuld früher.
+Sie zahlen den Wertverlust und Zinsen. Am Ende kaufen Sie die Sache zum Restwert oder geben sie zurück.
+Die Berechnung ist wie beim Ballonkredit, die Schlussrate ist der Restwert. Wenn Sie die Sache zurückgeben, besitzen Sie nichts.
+Sie mieten die Sache für eine feste Zeit und geben sie meist zurück. Wartung oder Versicherung ist oft enthalten.
+Der Anbieter legt die Miete fest, deshalb gibt es keine Zinsen oder Schulden zu berechnen. Am Ende besitzen Sie nichts, außer Sie kaufen die Sache.
+# invest
+Anlagearten erklärt
+Sehen Sie, wie jede Anlageart Geld verdient, was sie kostet und wie stark sie schwanken kann.
+Die Linie ist der erwartete Verlauf über 10 Jahre. Die Fläche zeigt gute und schlechte Ergebnisse, die gestrichelte Linie das eingezahlte Geld.
+Alle Anlagearten
+Was ist das für eine Anlage?
+Art der Anlage
+Betrag am Anfang
+Monatliche Einzahlung
+Zinsen pro Jahr
+Zinsen über der Inflation
+Miete pro Jahr nach Kosten
+Kurswachstum pro Jahr (Verluste mit Minus eingeben)
+Weitere Einstellungen
+Steuer und Inflation
+Diese Anlage verwenden
+V = Wert am Ende, K = Betrag am Anfang, t = Jahre, c = Zinsen, j = Steuer auf Zinsen und Dividenden, g = Kurswachstum, f = jährliche Gebühr, d = Dividende, p = Inflation, R = Miete
+Die ersten Zahlen sind vorsichtige Schätzungen nach langfristiger Geschichte, keine Vorhersage. Ersetzen Sie sie durch eigene.
+Rendite pro Jahr nach Kosten und Steuer
+Wert in heutigen Preisen
+Chance, am Ende weniger zu haben als eingezahlt
+Woraus der Wert besteht
+Ihre Einzahlungen
+Kurswachstum
+Dividenden, Zinsen oder Miete
+Wohin der Ertrag geht
+Ihnen bleibt
+Steuer
+Wert Jahr für Jahr
+Bisher durch Gebühren verloren
+Bisher durch Steuern verloren
+Die Fläche enthält 8 von 10 simulierten Ergebnissen. Am Ende: schlecht {a}, mittel {b}, gut {c}.
+Risiko
+niedrig
+mittel
+hoch
+sehr hoch
+# invkinds
+Sparkonto
+Festgeld
+Staats- oder Firmenanleihe
+Inflationsgeschützte Anleihe
+Anleihenfonds
+Mischfonds
+Weltaktien-ETF
+Dividenden-ETF
+Aktien eines Unternehmens
+Immobilienfonds
+Vermietete Wohnung
+Gold
+Kryptowährung
+Kredite zwischen Privatpersonen (P2P)
+Ihr Geld liegt bei der Bank und bringt Zinsen. Meist können Sie es jederzeit abheben.
+Zinsen werden monatlich gutgeschrieben und bringen dann selbst Zinsen. Der Zinssatz kann sich ändern und liegt oft unter der Inflation.
+Sie leihen der Bank Geld für eine feste Zeit zu einem festen Zinssatz.
+Die Berechnung ist wie beim Sparkonto mit festem Zinssatz. Eine frühere Auszahlung kostet Sie meist Zinsen.
+Sie leihen einem Staat oder Unternehmen Geld. Dafür bekommen Sie Zinsen und am Ende das Geld zurück.
+Die Zinsen werden ausgezahlt und bringen deshalb nicht selbst Zinsen. Wenn der Herausgeber pleitegeht, können Sie Geld verlieren.
+Eine Anleihe, deren Zinsen der Inflation folgen, manchmal mit kleinem Bonus.
+Jedes Jahr erhalten Sie die Inflation plus Bonus. Das schützt den Wert Ihres Geldes, bringt bei niedriger Inflation aber wenig.
+Ein Fonds, der viele Anleihen gleichzeitig hält.
+Sein Kurs fällt, wenn die Zinsen steigen, deshalb kann er zeitweise an Wert verlieren. Die jährliche Gebühr wird vom Kurs abgezogen.
+Ein Fonds, der Aktien und Anleihen für Sie kombiniert.
+Er schwankt weniger als Aktien allein. Prüfen Sie die jährliche Gebühr, solche Fonds verlangen oft rund 1,5 %.
+Ein Fonds, der Aktien vieler Unternehmen aus aller Welt hält.
+Dividenden bleiben im Fonds und erhöhen den Kurs. Aktien haben langfristig mehr gebracht als Anleihen, können aber mehr als die Hälfte an Wert verlieren.
+Ein Fonds mit Unternehmen, die Ihnen regelmäßig einen Teil des Gewinns auszahlen.
+Sie verdienen am Kurs und an Dividenden. Dividenden werden meist jedes Mal versteuert, was das Wachstum bremst.
+Sie wählen ein Unternehmen und besitzen einen kleinen Teil davon.
+Die meisten einzelnen Aktien haben weniger gebracht als sichere Staatspapiere, weil wenige große Gewinner das meiste Geld verdienen.
+Ein Fonds, der Gebäude oder Anteile an Immobilienfirmen besitzt.
+Sie verdienen an Mieten und an Kursänderungen. Bei manchen Fonds können Sie nur an bestimmten Tagen verkaufen.
+Sie kaufen eine Wohnung und verdienen an der Miete.
+Geben Sie die Miete nach Reparaturen, Leerstand und Gebühren ein. Diese Kosten nehmen oft 1,5 bis 2 Prozentpunkte der Jahresrendite.
+Ein Metall, das Menschen kaufen, um ihr Geld zu schützen.
+Gold bringt keine Zinsen, deshalb verdienen Sie nur, wenn der Preis steigt. Händler verlangen beim Kauf und Verkauf einen Aufschlag.
+Digitale Münzen wie Bitcoin.
+Sie verdienen nur, wenn der Preis steigt. Bitcoin hat schon innerhalb weniger Jahre über 70 % verloren. Legen Sie nur an, was Sie verlieren können.
+Sie leihen über eine Website Geld an Menschen oder Unternehmen.
+Die angebotenen Zinsen wirken hoch, aber manche Kredite werden nie zurückgezahlt. Geben Sie erwartete Verluste als negatives Wachstum ein.
+# net
+Nettovermögen
+Nettovermögen am Ende
+Das Nettovermögen sind Ihre Anlagen, Ersparnisse und der Wert der Sache abzüglich Schulden.
+Jede Möglichkeit rechnet mit demselben Geld pro Monat, deshalb ist der Vergleich fair.
+Nettovermögen im Zeitverlauf
+Geld, das Sie nicht für Raten ausgeben,
+bleibt auf dem Konto
+wird angelegt
+{n}: Sie stehen um {x} besser da als bei Barzahlung.
+Mit Barzahlung stehen Sie um {x} besser da als mit dem besten Kredit.
+Bei der anderen Auswahl oben gewinnt dasselbe.
+Bei der anderen Auswahl oben gewinnt: {n}.
+{n} schlägt die Barzahlung in etwa {a} von 100 simulierten Verläufen.
+Gute und schlechte Verläufe zeigen für: {n}
+Wählen Sie einen Namen, um seine Linie zu zeigen oder auszublenden. Bis zu 4 sind möglich.
+Details zeigen
+# country
+Steuern
+Land, in dem Sie Steuern zahlen
+Anderes Land oder eigene Regeln
+Steuerfreie Gewinne pro Jahr (0 = keine)
+Dividenden werden mit {a} und Zinsen mit {b} besteuert. Sie können das bei jeder Anlage ändern.
+Geprüft im Dezember 2026. Die Regeln ändern sich jedes Jahr.
+Quelle
+Die echten Regeln in diesem Land sind komplizierter, zum Beispiel steigen Sätze mit dem Einkommen. Das Ergebnis ist nur ungefähr.
+In den Niederlanden hängt die Steuer vom Gesamtwert Ihres Vermögens ab. Es ist keine Steuer eingetragen, weil etwa die ersten 60.000 € pro Person frei sind. Geben Sie darüber eine eigene Schätzung ein.
+# history
+Bekannte Anlagen
+Sehen Sie, wie sich bekannte Anlagen Jahr für Jahr wirklich entwickelt haben.
+Die Vergangenheit ist keine Vorhersage. Die Renditen sind in US-Dollar, in Ihrer Währung wäre das Ergebnis anders.
+Beginn im Jahr
+So wuchsen 100
+Ab
+Durchschnitt pro Jahr
+Bestes Jahr
+Schlechtestes Jahr
+Jahre mit Verlust
+Quellen
+Bekannte Anlage, der sie in der Geschichte folgt
+Automatisch wählen
+In der echten Geschichte
+Das Diagramm zeigt alle Startmonate. Über null hätte der Kredit die Barzahlung geschlagen.
+Der Kredit hätte die Barzahlung in etwa {a} der Startmonate geschlagen.
+Bester Start: {a} ({x}). Schlechtester Start: {b} ({y}).
+Dieser Plan hat keine Anlage mit bekannter Geschichte, oder der Vergleich ist zu lang.
+Große Unternehmen in Industrieländern
+500 große US-Unternehmen
+100 große Unternehmen an der US-Börse Nasdaq, ohne Dividenden
+Unternehmen in Ländern wie China, Indien und Taiwan
+Große Unternehmen in Europa, Japan und Australien
+US-Staats- und Firmenanleihen
+Kurzfristige US-Staatsschulden, ähnlich wie Sparen
+Goldpreis
+US-Hauspreise, ohne Miete
+Bitcoin-Preis, ab 2014
+# front
+Schnelle Antwort
+Angenommen, Sie haben den ganzen Preis in bar. Die wahren Kosten enthalten die Abschlussgebühr und den entgangenen Barzahlungsrabatt.
+Ganzen Vergleich öffnen
+Sicheres Sparen, Zinsen pro Jahr
+Nehmen Sie den Kredit
+Der Kredit kostet Sie in Wahrheit {a} pro Jahr, sicheres Sparen bringt nach Steuern aber nur {b}. Mit Barzahlung stehen Sie um {x} besser da, ganz ohne Wette.
+Der Kredit kostet Sie in Wahrheit nur {a} pro Jahr, und sicheres Sparen bringt nach Steuern {b}. Lassen Sie Ihr Geld auf dem Sparkonto, dann stehen Sie um {x} besser da, ganz ohne Wette.
+Der Kredit kostet Sie in Wahrheit {a} pro Jahr, und sicheres Sparen bringt nach Steuern {b}. Das ist fast gleich, deshalb ist Barzahlung einfacher.
+Und mit Aktien?
+Sie könnten mehr verdienen, würden aber mit geliehenem Geld wetten. In der echten Geschichte endete das in etwa {a} der Startmonate schlechter als Barzahlung. Der schlechteste Start war {y}: {x}.
+Was mehr zählt
+Die Sache selbst verliert {x} an Wert. Das ist etwa {n}-mal so viel wie der Unterschied zwischen Kredit und Barzahlung.
+Die Sache selbst verliert {x} an Wert.
+Behalten Sie Geld für Notfälle zurück. Die Raten müssen Sie auch zahlen, wenn Sie Ihr Einkommen verlieren.
+Wenn die Anlagen so wachsen wie eingegeben:
+# why
+Wie wurde das berechnet?
+Schritt
+Rechnung
+Ergebnis
+Kreditbetrag
+Monatlicher Zinssatz
+Raten
+Große Zahlungen
+Die jährlichen Kosten sind der Zinssatz, bei dem alle Zahlungen, umgerechnet auf ihren Wert am Kauftag, dem erhaltenen Geld entsprechen.
+Preis bei Barzahlung
+Erhaltenes Geld
+Kontrolle
+Wert am ersten Tag
+Alle {n} Zahlungen
+Zinsen werden jeden Monat berechnet. Die Tabelle zählt sie für jedes Jahr zusammen.
+Unterschied
+Sicheres Sparen nach Steuern
+Zinsen werden jeden Monat gutgeschrieben und besteuert. Aus dem Endwert ermitteln wir das gleichmäßige Wachstum pro Jahr.
+Sparzins, bei dem beides gleich ist
+Wir probieren verschiedene Renditen, bis Kredit und Barzahlung mit demselben Nettovermögen enden.
+Verglichen mit der Wahl zwischen Kredit und Barzahlung
+Verkauf für weniger
+Wie eingegeben
+Verkauf für mehr
+Das ist das Nettovermögen am Ende mit Kredit minus das Nettovermögen bei Barzahlung.
+Am Anfang angelegt
+Gesparte Raten
+Jeden Monat: die höchste Zahlung aller Möglichkeiten minus die Zahlung dieser Möglichkeit
+Ertrag der gesparten Raten
+einschließlich der Gebühr für vorzeitige Rückzahlung von {x}
+Anlagen
+Für jeden Anlageplan sehen Sie die beste Zahlungsart und den besten Kredit minus Barzahlung.
+Das Nettovermögen sind Anlagen und Erspartes nach Abzug der Schulden plus der Verkaufspreis der Sache.
+Wir zählen Monat für Monat, was nach Raten und Lebenshaltungskosten übrig bleibt.
+nachdem Weltaktien um {x} gefallen sind
+Am Anfang
+Jede Anlage trägt ihren Anteil × (Wachstum + Dividenden oder Zinsen − Gebühr) bei.
+Wir haben {n} zufällige Zukünfte aus echten Monatsrenditen von Weltaktien seit 1970 gebildet, also auch mit echten Abstürzen. Der langfristige Durchschnitt ist unsicher, deshalb hat jede Zukunft ihren eigenen. Dann zählen wir, wie oft der Kredit am Ende vorn liegt.
+Wir haben {n} zufällige Zukünfte aus echten Monatsrenditen von Weltaktien seit 1970 gebildet, also auch mit echten Abstürzen. Der langfristige Durchschnitt ist unsicher, deshalb hat jede Zukunft ihren eigenen. Dann zählen wir, wie oft Sie am Ende weniger haben, als Sie eingezahlt haben.
+Kredit liegt vorn
+Schlechtes Ergebnis (1 von 10 ist schlechter)
+Gutes Ergebnis (1 von 10 ist besser)
+Weniger als eingezahlt
+Rendite
+Für jeden Startmonat wiederholen wir die ganze Rechnung mit den Renditen, die wirklich folgten.
+Startmonate, in denen der Kredit schlechter endete
+Getrennte Zeiträume ohne Überschneidung
+Jahr ab
+Rendite in US-Dollar
+US-Dollar gegenüber {c}
+Rendite in {c}
+Schlechtester Start
+Bester Start
+Wir multiplizieren die Renditen aller Jahre und ermitteln das gleichmäßige jährliche Wachstum mit demselben Ergebnis.
+Das ist das gleichmäßige jährliche Wachstum, das von Ihren Einzahlungen zum selben Endwert führt.
+Ertrag vor Gebühren und Steuern
+Die Renditen von Aktien, Gold und Bitcoin sind von US-Dollar in {c} umgerechnet. Anleihen und Immobilien nicht, weil man sie meist im eigenen Land kauft.
+Die Vergangenheit ist keine Prognose.
+Geben Sie den Zinssatz ein, den Ihre Bank auf den ganzen Betrag zahlt. Viele Banken zahlen den hohen Satz nur bis zu einer Grenze.
+Nehmen Sie den Kredit nur, wenn Ihr Erspartes mehr als {x} pro Jahr bringt
+Der Kredit kostet in Wirklichkeit {a} pro Jahr. Der Sparzins oben berücksichtigt bereits die Steuer auf Zinsen. Geben Sie Ihren eigenen Zinssatz ein, um eine klare Antwort zu bekommen.
+Der Kredit würde sich lohnen, wenn Ihr Erspartes mehr als {x} pro Jahr vor Steuern brächte.
+Je nach Verkaufspreis können es {a} bis {b} sein.
+Getrennte Zeiträume dieser Länge seit {y}: nur {n}. Betrachten Sie das deshalb nur als grobe Orientierung.
+Sie haben keinen Sparzins eingegeben, deshalb wird mit {x} gerechnet. Sie können ihn in den Anlageplänen ändern.
+Monate
+Der Verkaufspreis kann abweichen um
+Wenn die Sache weniger oder mehr bringt
+Niemand kennt den künftigen Preis genau. Prüfen Sie deshalb, ob die Antwort trotzdem gilt.
+Die beste Wahl bleibt in allen drei Fällen gleich.
+Die beste Wahl ändert sich mit dem Verkaufspreis. Seien Sie also vorsichtig.
+Wenn Sie Ihr Einkommen verlieren
+Dann würden Sie Raten und Lebenshaltungskosten aus Ihren Anlagen und gesparten Raten zahlen. Wie lange würden sie reichen?
+Das Einkommen endet in Monat Nummer
+Für wie lange
+Weltaktien fallen kurz davor um
+Lebenshaltungskosten pro Monat
+Verfügbares Geld
+Übrig
+Reicht
+Reicht für {a} von {b} Monaten
+Jede Anlage fällt entsprechend ihrer Schwankung, Erspartes fällt nicht. Die Steuer auf den Verkauf ist schon abgezogen, die restlichen Schulden nicht.
+Lebenshaltungskosten
+Mit diesem Sparzins lohnt sich der Kredit, wenn er weniger als {x} Zinsen pro Jahr kostet.
+Mit diesem Sparzins würde sich der Kredit nicht einmal bei 0 % Zinsen lohnen, wegen der Gebühr oder des entgangenen Rabatts.
+Bei welchem Zins sich der Kredit lohnen würde
+Unter diesem Zinssatz endet der Kredit mit dem oben gewählten Plan besser als Barzahlung.
+Zins jetzt
+Lohnt sich unter
+Nicht einmal bei 0 %
+Hat ein Kredit mehrere Zinssätze, wird ein einziger Satz für die ganze Zeit berechnet. Gebühren und der entgangene Rabatt sind enthalten. Enthält der Plan Aktien, hängt das Ergebnis von ihrem Wachstum ab.
+Wir probieren verschiedene Zinssätze, bis Kredit und Barzahlung mit demselben Nettovermögen enden.

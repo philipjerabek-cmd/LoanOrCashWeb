@@ -1,0 +1,530 @@
+# general
+Lenen of contant betalen
+Leningen vergelijken met contant betalen
+Taal
+Bestand openen
+Opslaan in bestand
+Vergelijkingen
+Nieuwe vergelijking
+Openen
+Bewerken
+Dupliceren
+Verwijderen
+Klaar
+Volgende
+kopie
+# home
+Ontdek of u beter contant kunt betalen of een lening kunt nemen en uw geld kunt beleggen.
+De vetgedrukte naam is de voordeligste manier van betalen.
+Er wordt niets opgeslagen of verstuurd. Uw cijfers verdwijnen als u deze pagina sluit, dus sla ze op in een bestand.
+Dit zijn schattingen, geen financieel advies. Controleer belastingregels en leningaanbiedingen zelf.
+Leningen: {n}
+Plannen: {n}
+alle plannen
+{a} van {b} plannen
+# tabs
+Aankoop
+Leningen
+Beleggingsplannen
+Resultaten
+Details
+# purchase
+Wat u koopt
+Naam
+Valuta
+Prijs
+Korting bij contante betaling
+Geld dat u nu hebt
+Waarde van het product aan het eind
+Duur van de vergelijking
+jaar
+Regels
+De termijnen worden betaald uit
+Mijn maandinkomen
+De beleggingen (elke maand wordt een deel verkocht)
+Een grote slottermijn, koop na lease of vervroegde aflossing wordt eerst uit de beleggingen betaald.
+Belasting op beleggingswinst
+Winst is belastingvrij na (0 = nooit)
+Winst is belastingvrij als de jaarlijkse verkoop hoogstens is (0 = geen regel)
+Inflatie per jaar
+Resultaten in prijzen van vandaag tonen
+Belastingregels verschillen per land. Vul de regels in die voor u gelden.
+# loans
+Lening toevoegen
+Lening
+Soort lening
+Vaste termijnen
+Termijnen met 0%
+Dalende termijnen
+Ballonlening (grote slottermijn)
+Alleen rente, aflossing aan het eind
+Hypotheek
+Operationele lease
+eerste maand
+Totaal betaald
+JKP
+JKP inclusief gemiste korting
+Rente per jaar
+Looptijd
+Aanbetaling
+Slottermijn
+Rente vast gedurende
+Rente daarna
+Rente aftrekken van de belasting
+Deel van de rente dat u via de belasting terugkrijgt
+Hoogste aftrekbare rente per jaar (0 = geen limiet)
+Prijs met deze lening (0 = gelijk)
+Alles vervroegd aflossen na maand nummer (0 = nee)
+Kosten voor vervroegde aflossing
+Afsluitkosten
+Maandelijkse kosten of verzekering
+Maandbedrag
+Eerste betaling
+Koopprijs aan het eind (0 = teruggeven)
+# plans
+Nieuw plan
+Plan
+of begin met een voorbeeld
+Kies
+verwacht per jaar
+Belegging
+Belegging toevoegen
+Deze belegging verwijderen
+Deel van het geld
+Koersgroei per jaar
+Dividend of rente per jaar
+Belasting op dividend en rente
+Wat er met dividend en rente gebeurt
+Herbeleggen
+Contant bewaren
+Gebruiken voor de termijn van de lening
+Jaarlijkse fondskosten
+Aankoopkosten
+Jaarlijkse schommelingen (volatiliteit)
+Eigen groei voor elk jaar, gescheiden door ;
+De belastingvrijstelling van het tabblad Aankoop geldt
+De delen zijn samen {n}.
+Ze worden omgerekend naar 100%.
+Geef minstens één belegging een deel boven 0%.
+# examples
+Voorbeeld: motorfiets
+Banklening
+Dealer 0%
+Ballonlening
+Alleen sparen
+Gebalanceerd
+Wereldwijde aandelen
+Dividend
+ETF wereldwijde aandelen
+Dividend-ETF
+Spaarrekening
+# results
+Beste keuze
+Als de bespaarde termijnen op de rekening blijven
+Als u de bespaarde termijnen belegt
+Wie contant betaalt, laat de termijnen op de rekening staan.
+Wie contant betaalt, belegt elke maand hetzelfde bedrag.
+Contant
+Contant betalen
+{x} beter dan contant
+{x} beter dan de beste lening
+Alle leningen met het plan: {p}
+Manier van betalen
+Beleggingen aan het eind
+Product in uw bezit
+Betaald uit inkomen
+Resterende schuld
+Over na kosten van de lening
+Contant, termijnen belegd
+Lening min contant
+Conclusie
+Lening wint in beide gevallen
+Contant wint in beide gevallen
+Lening alleen als de bespaarde termijnen op de rekening blijven
+Lening alleen als u de bespaarde termijnen belegt
+Groen is beter dan contant, rood is slechter. Geld dat al uit uw spaargeld is gehaald, wordt niet nog een keer afgetrokken.
+Alles behalve het totaal betaalde bedrag is in prijzen van vandaag.
+Elke lening met elk plan
+Beste
+Dit zijn verwachte resultaten, geen gegarandeerde. Kies een getal om te zien hoe waarschijnlijk het is.
+PDF downloaden
+Excel downloaden
+# breakdown
+Wat elke belegging heeft opgebracht
+Ingelegd
+Opgenomen
+Verdiend
+Waarde aan het eind
+Dividend en rente contant bewaard
+Belasting bij verkoop van alles
+Omrekening naar prijzen van vandaag
+Totaal
+“Opgenomen” omvat betalingen voor de lening, jaarlijkse belasting en uitbetaald dividend. Bij “Verdiend” zijn de kosten al afgetrokken.
+# warnings
+U komt {x} tekort voor de contante prijs. De vergelijking gaat ervan uit dat u dit geld bij elke optie kunt krijgen.
+{n}: geen enkele belegging heeft een deel boven 0%, dus de resultaten zijn niet bruikbaar.
+{n}: de aanbetaling en kosten zijn hoger dan het geld dat u hebt.
+{n}: aan het eind bent u nog {x} schuldig. Dit wordt afgetrokken, inclusief de kosten voor vervroegde aflossing.
+{n}: de lease duurt langer dan de vergelijking, dus latere betalingen tellen niet mee.
+# details
+Kans dat de lening beter is dan contant
+Rendement dat de lening nodig heeft om te winnen
+Rendement dat u verwacht
+Onduidelijk
+Elk rendement
+Wint nooit
+Door de tijd
+Goede en slechte uitkomsten
+Beleggingen en schuld
+Jaar voor jaar
+Bespaarde termijnen op de rekening
+Bespaarde termijnen belegd
+Boven de stippellijn staat de lening voor. Een plotselinge sprong betekent dat beleggingswinst belastingvrij werd.
+Als de bespaarde termijnen op de rekening blijven. Het gekleurde vlak bevat 8 van de 10 gesimuleerde uitkomsten. Aan het eind: slecht {a}, midden {b}, goed {c}.
+Middelste uitkomst
+8 van de 10 uitkomsten
+Contant = 0
+Beleggingen na belasting
+Ontvangen dividend en rente: {a}. Belasting op winst: {b}. Rente op de lening: {c}.
+Maand
+Jaar
+Tot nu toe betaald
+Uw beleggingen
+# how
+Hoe het wordt berekend
+Groei wordt maandelijks bijgeschreven, na fondskosten. Dividend en rente worden maandelijks betaald en belast tegen het tarief dat u invult.
+Elke aankoop heeft een eigen datum voor de belastingvrijstelling. De oudste beleggingen worden eerst verkocht.
+De gesimuleerde uitkomsten bestaan uit echte maandrendementen van wereldaandelen sinds 1970, dus ook uit crashes. Ook het langetermijngemiddelde verandert, omdat niemand het precies kent. Alle beleggingen stijgen en dalen samen. Het is een model, geen voorspelling.
+Het rendement dat de lening nodig heeft, is vóór belasting en geldt voor de verdeling in dit plan.
+# messages
+“{n}” verwijderen?
+Er moet er minstens één blijven.
+Het maximum is {n}.
+Toegevoegde vergelijkingen: {n}
+Dit bestand is niet met deze app opgeslagen.
+Vul een getal in van {a} tot {b}.
+Vul getallen in, gescheiden door ;
+Het downloaden is niet gelukt. Probeer het opnieuw.
+# learn
+Soorten leningen
+Bekijk hoe elke soort lening wordt berekend en wat elke betaling bevat.
+Alle soorten leningen
+Wat voor lening is dit?
+Rekenhulp
+Kosten en vervroegde aflossing
+P = geleend bedrag, D = resterende schuld, n = aantal resterende termijnen, i = maandrente, A = termijn, B = slottermijn, S = maandelijks sparen, g = jaarlijkse stijging, m = afgelost deel van de schuld
+Contracten kunnen in details verschillen. Vergelijk het resultaat met het aflossingsschema van de kredietverstrekker.
+Sluiten
+Deze lening gebruiken
+In een nieuwe vergelijking gebruiken
+Eerste termijn
+Laatste termijn
+Rente in totaal
+{x} meer rente dan met vaste termijnen.
+{x} minder rente dan met vaste termijnen.
+In het begin dekt de termijn de rente niet, dus de schuld groeit.
+Waar uw geld naartoe gaat
+Wat elke betaling bevat
+Elke kolom is één maand.
+Elke kolom is één jaar.
+Aflossingsschema
+Per jaar
+Per maand
+Betaling
+Aflossing
+Rente
+Kosten
+Sparen
+Huur
+Rente voor elk jaar, gescheiden door ;
+Restwaarde aan het eind
+Ik koop het product aan het eind
+Maanden met alleen rente
+Stijging van de termijn per jaar
+Deel van de schuld dat u per maand aflost
+Laagste maandbedrag
+Maandelijks sparen
+Rente op het spaargeld
+Duur van de spaarfase
+Rente na de spaarfase
+# kinds
+Eerst alleen rente
+Stijgende termijnen
+Variabele rente
+Rente over het beginbedrag
+Bouwspaarlening
+Creditcard of doorlopend krediet
+Financiële lease
+U betaalt elke maand hetzelfde bedrag. Zo werken de meeste consumptieve leningen, autoleningen en hypotheken.
+Rente wordt berekend over de resterende schuld. Eerst bestaat de termijn meer uit rente, later meer uit aflossing.
+U verdeelt de prijs in gelijke delen zonder rente. Winkels en dealers bieden dit vaak aan.
+De prijs wordt gedeeld door het aantal maanden. Controleer de kosten en vraag of u een contante korting misloopt.
+U lost elke maand hetzelfde deel af, dus de termijnen worden lager.
+U betaalt een vast deel aflossing plus rente over de resterende schuld. In totaal betaalt u minder rente, maar de eerste termijnen zijn het hoogst.
+U betaalt kleine termijnen en aan het eind één groot bedrag. Dit komt veel voor bij auto's en motoren.
+De maandtermijnen lossen de slottermijn niet af, maar u betaalt er de hele tijd rente over.
+U betaalt elke maand alleen rente en aan het eind de hele lening terug.
+De rente is elke maand gelijk, omdat de schuld niet daalt. Op de laatste dag hebt u het volledige bedrag nodig.
+De eerste maanden betaalt u alleen rente. Daarna beginnen de normale termijnen.
+De lening wordt daarna in minder maanden afgelost, dus de latere termijnen zijn hoger.
+De termijnen beginnen laag en stijgen elk jaar. Dit past bij mensen die een hoger inkomen verwachten.
+Elk jaar stijgt de termijn met het gekozen percentage. De schuld daalt eerst langzaam, dus u betaalt meer rente.
+De rente volgt de markt, dus uw termijn kan stijgen of dalen.
+Na elke wijziging wordt de termijn opnieuw berekend uit de resterende schuld en maanden. Vul de rentes in die u verwacht.
+Rente wordt de hele tijd berekend over het beginbedrag, ook als u al een deel hebt afgelost.
+De geadverteerde rente lijkt laag, maar de echte kosten zijn vaak bijna dubbel zo hoog. Vergelijk altijd het JKP.
+Een lange lening met een woning als onderpand. De rente staat enkele jaren vast en wordt daarna opnieuw bepaald.
+De berekening is gelijk aan vaste termijnen. Na de rentevaste periode wordt de termijn opnieuw berekend met de nieuwe rente.
+Vooral bekend in Tsjechië, Slowakije, Duitsland en Oostenrijk. Eerst betaalt u rente en spaart u, daarna lost het spaargeld een deel van de lening af.
+In de spaarfase wordt rente berekend over de hele lening. De rest wordt daarna in vaste termijnen tegen een andere rente afgelost.
+U kunt tot een limiet steeds opnieuw lenen. Elke maand betaalt u rente en een klein deel van de schuld. Rood staan werkt ongeveer hetzelfde.
+De betaling daalt samen met de schuld, dus aflossen kan vele jaren duren. Met een hoger laagste maandbedrag bent u eerder klaar.
+U betaalt het waardeverlies en de rente. Aan het eind koopt u het product voor de restwaarde of geeft u het terug.
+De berekening is gelijk aan een ballonlening met de restwaarde als slottermijn. Als u het product teruggeeft, bezit u niets.
+U huurt het product voor een vaste tijd en geeft het meestal terug. Onderhoud of verzekering is vaak inbegrepen.
+De aanbieder bepaalt de huur, dus er is geen rente of schuld te berekenen. Aan het eind bezit u niets, tenzij u het product koopt.
+# invest
+Soorten beleggingen
+Bekijk hoe elke soort belegging geld verdient, wat het kost en hoe sterk het kan schommelen.
+De lijn is het verwachte verloop over 10 jaar. Het gekleurde vlak toont goede en slechte uitkomsten, de stippellijn het ingelegde geld.
+Alle soorten beleggingen
+Wat voor belegging is dit?
+Soort belegging
+Bedrag aan het begin
+Elke maand erbij
+Rente per jaar
+Rente boven inflatie
+Huur per jaar na kosten
+Koersgroei per jaar (verlies met een minteken)
+Meer instellingen
+Belasting en inflatie
+Deze belegging gebruiken
+V = waarde aan het eind, K = bedrag aan het begin, t = jaren, c = rente, j = belasting op rente en dividend, g = koersgroei, f = jaarlijkse kosten, d = dividend, p = inflatie, R = huur
+De eerste getallen zijn voorzichtige schattingen op basis van een lange geschiedenis, geen voorspelling. Vervang ze door uw eigen getallen.
+Rendement per jaar na kosten en belasting
+Waarde in prijzen van vandaag
+Kans dat u minder overhoudt dan u inlegde
+Waaruit de waarde bestaat
+Uw inleg
+Koersgroei
+Dividend, rente of huur
+Waar de opbrengst naartoe gaat
+U houdt over
+Belasting
+Waarde jaar voor jaar
+Tot nu toe verloren aan kosten
+Tot nu toe verloren aan belasting
+Het gekleurde vlak bevat 8 van de 10 gesimuleerde uitkomsten. Aan het eind: slecht {a}, midden {b}, goed {c}.
+Risico
+laag
+gemiddeld
+hoog
+zeer hoog
+# invkinds
+Spaarrekening
+Termijndeposito
+Staats- of bedrijfsobligatie
+Inflatiegekoppelde obligatie
+Obligatiefonds
+Gemengd fonds
+ETF wereldwijde aandelen
+Dividend-ETF
+Aandelen van één bedrijf
+Vastgoedfonds
+Appartement om te verhuren
+Goud
+Cryptomunt
+Leningen tussen mensen (P2P)
+Uw geld staat bij de bank en levert rente op. Meestal kunt u het altijd opnemen.
+Rente wordt elke maand bijgeschreven en levert zelf weer rente op. De rente kan veranderen en ligt vaak onder de inflatie.
+U leent de bank geld voor een vaste tijd tegen een vaste rente.
+De berekening is gelijk aan een spaarrekening met vaste rente. Eerder opnemen kost u meestal rente.
+U leent geld aan een staat of bedrijf. U krijgt rente en aan het eind uw geld terug.
+De rente wordt aan u uitbetaald en levert dus zelf geen rente op. Als de uitgever failliet gaat, kunt u geld verliezen.
+Een obligatie waarvan de rente de inflatie volgt, soms met een kleine bonus.
+Elk jaar krijgt u de inflatie plus de bonus. Dit beschermt de waarde van uw geld, maar levert weinig op bij lage inflatie.
+Een fonds dat veel obligaties tegelijk bezit.
+De koers daalt als de rente stijgt, dus het fonds kan een tijd waarde verliezen. De jaarlijkse kosten gaan van de koers af.
+Een fonds dat voor u aandelen en obligaties combineert.
+Het schommelt minder dan alleen aandelen. Controleer de jaarlijkse kosten, want zulke fondsen rekenen vaak rond 1,5%.
+Eén fonds met aandelen van veel bedrijven over de hele wereld.
+Dividend blijft in het fonds en verhoogt de koers. Aandelen leverden op lange termijn meer op dan obligaties, maar kunnen meer dan de helft van hun waarde verliezen.
+Een fonds van bedrijven die u regelmatig een deel van hun winst betalen.
+U verdient aan de koers en aan dividend. Dividend wordt meestal elke keer belast, wat de groei vertraagt.
+U kiest één bedrijf en bezit daar een klein deel van.
+De meeste losse aandelen leverden minder op dan veilig staatspapier, omdat enkele grote winnaars het meeste geld verdienen.
+Een fonds dat gebouwen of delen van vastgoedbedrijven bezit.
+U verdient aan huur en aan koersveranderingen. Bij sommige fondsen kunt u alleen op bepaalde dagen verkopen.
+U koopt een appartement en verdient aan de huur.
+Vul de huur in na reparaties, lege maanden en kosten. Deze kosten nemen vaak 1,5 tot 2 procentpunt van het jaarrendement weg.
+Een metaal dat mensen kopen om hun geld te beschermen.
+Goud levert geen rente op, dus u verdient alleen als de prijs stijgt. Verkopers rekenen een marge bij koop en verkoop.
+Digitale munten zoals bitcoin.
+U verdient alleen als de prijs stijgt. Bitcoin verloor al eens meer dan 70% in enkele jaren, dus beleg alleen wat u kunt missen.
+U leent via een website geld aan mensen of bedrijven.
+De aangeboden rente lijkt hoog, maar sommige leningen worden nooit terugbetaald. Vul het verwachte verlies in als negatieve groei.
+# net
+Nettovermogen
+Nettovermogen aan het eind
+Het nettovermogen is uw beleggingen, spaargeld en de waarde van het product, min schuld.
+Elke optie gebruikt elke maand hetzelfde geld, dus de vergelijking is eerlijk.
+Nettovermogen door de tijd
+Geld dat u niet aan termijnen uitgeeft,
+blijft op de rekening
+wordt belegd
+{n}: u houdt {x} meer over dan met contant betalen.
+Met contant betalen houdt u {x} meer over dan met de beste lening.
+Bij de andere keuze hierboven wint hetzelfde.
+Bij de andere keuze hierboven wint: {n}.
+{n} is beter dan contant in ongeveer {a} van de 100 gesimuleerde uitkomsten.
+Goede en slechte uitkomsten tonen voor: {n}
+Kies een naam om de lijn te tonen of te verbergen. U kunt er maximaal 4 tonen.
+Details tonen
+# country
+Belasting
+Land waar u belasting betaalt
+Ander land of eigen regels
+Belastingvrije winst per jaar (0 = geen)
+Dividend wordt belast met {a} en rente met {b}. U kunt dit per belegging wijzigen.
+Gecontroleerd in december 2026. De regels veranderen elk jaar.
+Bron
+De echte regels in dit land zijn ingewikkelder, bijvoorbeeld tarieven die stijgen met het inkomen. Zie het resultaat als een schatting.
+In Nederland hangt de belasting af van de totale waarde van uw vermogen. Er is geen belasting ingevuld, omdat ongeveer de eerste € 60.000 per persoon is vrijgesteld. Vul daarboven uw eigen schatting in.
+# history
+Bekende beleggingen
+Bekijk hoe bekende beleggingen het echt deden, jaar voor jaar.
+Het verleden is geen voorspelling. De rendementen zijn in Amerikaanse dollars, dus in uw valuta was het resultaat anders geweest.
+Begin in
+Hoe 100 groeide
+Vanaf
+Gemiddeld per jaar
+Beste jaar
+Slechtste jaar
+Jaren met verlies
+Bronnen
+Bekende belegging die hij in de geschiedenis volgt
+Automatisch kiezen
+In de echte geschiedenis
+De grafiek toont elke startmaand. Boven nul zou de lening het van contant hebben gewonnen.
+De lening zou in ongeveer {a} van de startmaanden van contant hebben gewonnen.
+Beste begin: {a} ({x}). Slechtste begin: {b} ({y}).
+Dit plan heeft geen belegging met een bekende geschiedenis, of de vergelijking is te lang.
+Grote bedrijven in ontwikkelde landen
+500 grote Amerikaanse bedrijven
+100 grote bedrijven op de Amerikaanse beurs Nasdaq, zonder dividend
+Bedrijven in landen zoals China, India en Taiwan
+Grote bedrijven in Europa, Japan en Australië
+Amerikaanse staats- en bedrijfsobligaties
+Kortlopende Amerikaanse staatsschuld, vergelijkbaar met sparen
+Goudprijs
+Amerikaanse huizenprijzen, zonder huur
+Prijs van bitcoin, vanaf 2014
+# front
+Snel antwoord
+We gaan ervan uit dat u de hele prijs contant hebt. De echte kosten zijn inclusief afsluitkosten en de gemiste contante korting.
+Volledige vergelijking openen
+Veilig sparen, rente per jaar
+Neem de lening
+De lening kost u in werkelijkheid {a} per jaar, maar veilig sparen levert na belasting maar {b} op. Met contant betalen houdt u {x} meer over, zonder te gokken.
+De lening kost u in werkelijkheid maar {a} per jaar, en veilig sparen levert na belasting {b} op. Laat uw geld op de spaarrekening staan en u houdt {x} meer over, zonder te gokken.
+De lening kost u in werkelijkheid {a} per jaar, en veilig sparen levert na belasting {b} op. Dat is bijna gelijk, dus contant betalen is eenvoudiger.
+En met aandelen?
+U kunt meer verdienen, maar u gokt dan met geleend geld. In de echte geschiedenis liep dit in ongeveer {a} van de startmaanden slechter af dan contant betalen. De slechtste start was {y}: {x}.
+Wat meer uitmaakt
+Het product zelf verliest {x} aan waarde. Dat is ongeveer {n} keer zoveel als de keuze tussen lenen en contant betalen.
+Het product zelf verliest {x} aan waarde.
+Houd geld achter de hand voor noodgevallen. U moet de termijnen ook betalen als u uw inkomen verliest.
+Als de beleggingen groeien zoals u hebt ingevuld:
+# why
+Hoe is dit berekend?
+Stap
+Berekening
+Resultaat
+Geleend bedrag
+Maandelijkse rente
+Termijnen
+Grote betalingen
+De jaarlijkse kosten zijn het percentage waarbij alle betalingen, omgerekend naar hun waarde op de koopdag, gelijk zijn aan het ontvangen geld.
+Prijs bij contant betalen
+Ontvangen geld
+Controle
+Waarde op de eerste dag
+Alle {n} betalingen
+Rente wordt elke maand berekend. Deze tabel telt de rente per jaar op.
+Verschil
+Veilig sparen na belasting
+Rente wordt elke maand bijgeschreven en belast. Uit de eindwaarde bepalen we de gelijkmatige groei per jaar.
+Spaarrente waarbij het gelijk is
+We proberen verschillende rendementen tot lening en contant op hetzelfde nettovermogen uitkomen.
+Vergeleken met de keuze tussen lening en contant
+Verkoop voor minder
+Zoals ingevuld
+Verkoop voor meer
+Dit is het nettovermogen aan het einde met de lening, min het nettovermogen bij contant betalen.
+Belegd aan het begin
+Bespaarde termijnen
+Elke maand: de hoogste betaling van alle opties min de betaling van deze optie
+Verdiend op de bespaarde termijnen
+inclusief de kosten voor vervroegd aflossen van {x}
+Beleggingen
+Voor elk beleggingsplan ziet u de beste manier van betalen en de beste lening min contant.
+Het nettovermogen is beleggingen en spaargeld na aftrek van schuld, plus de verkoopprijs van het product.
+We tellen maand voor maand wat er overblijft na termijnen en kosten van levensonderhoud.
+nadat wereldaandelen {x} zijn gedaald
+Aan het begin
+Elke belegging voegt haar aandeel × (groei + dividend of rente − kosten) toe.
+We maakten {n} willekeurige toekomsten uit echte maandrendementen van wereldaandelen sinds 1970, dus met echte crashes. Het langetermijngemiddelde is onzeker, daarom heeft elke toekomst een eigen gemiddelde. Daarna tellen we hoe vaak de lening beter eindigt.
+We maakten {n} willekeurige toekomsten uit echte maandrendementen van wereldaandelen sinds 1970, dus met echte crashes. Het langetermijngemiddelde is onzeker, daarom heeft elke toekomst een eigen gemiddelde. Daarna tellen we hoe vaak u eindigt met minder dan u hebt ingelegd.
+Lening eindigt beter
+Slechte uitkomst (1 op de 10 is slechter)
+Goede uitkomst (1 op de 10 is beter)
+Minder dan ingelegd
+Rendement
+Voor elke startmaand herhalen we de hele berekening met de rendementen die er echt op volgden.
+Startmaanden waarin de lening slechter eindigde
+Losse periodes die elkaar niet overlappen
+Jaar vanaf
+Rendement in Amerikaanse dollars
+Amerikaanse dollar tegenover {c}
+Rendement in {c}
+Slechtste start
+Beste start
+We vermenigvuldigen de rendementen van alle jaren en bepalen de gelijkmatige jaarlijkse groei met hetzelfde resultaat.
+Dit is de gelijkmatige jaarlijkse groei die van uw inleg naar dezelfde eindwaarde leidt.
+Verdiend vóór kosten en belasting
+Rendementen van aandelen, goud en bitcoin zijn omgerekend van Amerikaanse dollars naar {c}. Die van obligaties en woningen niet, omdat mensen die meestal in eigen land kopen.
+Het verleden is geen voorspelling.
+Vul de rente in die uw bank over het hele bedrag betaalt. Veel banken betalen de hoge rente alleen tot een grens.
+Neem de lening alleen als uw spaargeld meer dan {x} per jaar oplevert
+De lening kost in werkelijkheid {a} per jaar. De spaarrente hierboven houdt al rekening met belasting op de rente. Vul uw eigen rente in voor een duidelijk antwoord.
+De lening zou lonen als uw spaargeld meer dan {x} per jaar vóór belasting opleverde.
+Afhankelijk van de verkoopprijs kan dit {a} tot {b} zijn.
+Losse periodes van deze lengte sinds {y}: maar {n}. Zie dit dus als een ruwe richtlijn.
+U hebt geen spaarrente ingevuld, dus wordt {x} gebruikt. U kunt dit wijzigen bij de beleggingsplannen.
+maanden
+De verkoopprijs kan afwijken met
+Als het product minder of meer opbrengt
+Niemand kent de toekomstige prijs precies, dus controleer of het antwoord blijft gelden.
+De beste keuze blijft in alle drie de gevallen gelijk.
+De beste keuze verandert met de verkoopprijs, dus wees voorzichtig.
+Als u uw inkomen verliest
+U betaalt de termijnen en het levensonderhoud dan uit uw beleggingen en bespaarde termijnen. Hoe lang zouden die meegaan?
+Inkomen stopt in maand nummer
+Voor hoe lang
+Wereldaandelen dalen vlak daarvoor met
+Levensonderhoud per maand
+Beschikbaar geld
+Over
+Genoeg
+Genoeg voor {a} van {b} maanden
+Elke belegging daalt volgens haar beweeglijkheid en spaargeld daalt niet. Belasting op de verkoop is al afgetrokken, de resterende schuld niet.
+Levensonderhoud
+Met dit spaargeld loont de lening als de rente lager is dan {x} per jaar.
+Met dit spaargeld zou de lening zelfs bij 0% rente niet lonen, door de kosten of de gemiste korting.
+Bij welke rente de lening zou lonen
+Onder deze rente eindigt de lening beter dan contant betalen, met het plan dat u hierboven koos.
+Rente nu
+Loont onder
+Zelfs niet bij 0%
+Heeft een lening meerdere rentes, dan wordt één rente voor de hele looptijd berekend. Kosten en de gemiste korting zijn meegeteld. Bevat het plan aandelen, dan hangt het resultaat af van hun groei.
+We proberen verschillende rentes tot lening en contant op hetzelfde nettovermogen uitkomen.

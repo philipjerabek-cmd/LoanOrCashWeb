@@ -1,0 +1,530 @@
+# general
+Kredit ili gotovina
+Usporedba kredita s plaćanjem gotovinom
+Jezik
+Otvori datoteku
+Spremi u datoteku
+Usporedbe
+Nova usporedba
+Otvori
+Uredi
+Kopiraj
+Ukloni
+Gotovo
+Dalje
+kopija
+# home
+Saznajte je li bolje platiti gotovinom ili uzeti kredit i uložiti svoj novac.
+Podebljano je najpovoljniji način plaćanja.
+Ništa se ne sprema niti šalje. Vaši brojevi nestaju kad zatvorite stranicu, zato ih spremite u datoteku.
+Ovo su procjene, a ne financijski savjet. Sami provjerite porezna pravila i ponude kredita.
+Krediti: {n}
+Planovi: {n}
+svi planovi
+{a} od {b} planova
+# tabs
+Kupnja
+Krediti
+Planovi ulaganja
+Rezultati
+Pojedinosti
+# purchase
+Što kupujete
+Naziv
+Valuta
+Cijena
+Popust za plaćanje gotovinom
+Novac koji sada imate
+Vrijednost predmeta na kraju
+Trajanje usporedbe
+godine
+Pravila
+Rate se plaćaju iz
+Mjesečnih prihoda
+Ulaganja (svaki mjesec prodaje se dio)
+Velika zadnja rata, otkup iz leasinga ili prijevremena otplata najprije se plaća iz ulaganja.
+Porez na dobit od ulaganja
+Dobit je bez poreza nakon (0 = nikad)
+Dobit je bez poreza ako godišnja prodaja nije veća od (0 = nema tog pravila)
+Godišnja inflacija
+Prikaži rezultate u današnjim cijenama
+Porezna pravila razlikuju se od zemlje do zemlje. Unesite ona koja vrijede za vas.
+# loans
+Dodaj kredit
+Kredit
+Vrsta kredita
+Jednake rate
+Rate uz 0 %
+Padajuće rate
+Balon kredit (velika zadnja rata)
+Samo kamate, glavnica na kraju
+Stambeni kredit
+Operativni leasing
+prvi mjesec
+Ukupno plaćeno
+EKS
+EKS s izgubljenim popustom
+Godišnja kamata
+Trajanje
+Učešće
+Zadnja rata
+Fiksna kamata tijekom
+Kamata nakon toga
+Odbij kamate od poreza
+Dio kamata koji vam se vraća kroz porez
+Najviše kamata za odbitak godišnje (0 = bez ograničenja)
+Cijena s ovim kreditom (0 = ista)
+Otplati sve prijevremeno nakon mjeseca broj (0 = ne)
+Naknada za prijevremenu otplatu
+Naknada za obradu
+Mjesečna naknada ili osiguranje
+Mjesečno plaćanje
+Prvo plaćanje
+Cijena otkupa na kraju (0 = povrat)
+# plans
+Novi plan
+Plan
+ili počnite od primjera
+Odaberite
+očekivano godišnje
+Ulaganje
+Dodaj ulaganje
+Ukloni ovo ulaganje
+Udio novca
+Rast cijene godišnje
+Dividenda ili kamata godišnje
+Porez na dividende i kamate
+Što s dividendama i kamatama
+Ponovno uloži
+Zadrži u gotovini
+Upotrijebi za ratu kredita
+Godišnja naknada fonda
+Naknada za kupnju
+Godišnja kolebanja (volatilnost)
+Vlastiti rast za svaku godinu, odvojen s ;
+Vrijedi oslobođenje od poreza s kartice Kupnja
+Zbroj udjela je {n}.
+Preračunat će se na 100 %.
+Postavite barem jednom ulaganju udio veći od 0 %.
+# examples
+Primjer: motocikl
+Bankovni kredit
+Trgovac 0 %
+Balon kredit
+Samo štednja
+Uravnotežen
+Svjetske dionice
+Dividende
+ETF svjetskih dionica
+Dividendni ETF
+Štedni račun
+# results
+Najbolji izbor
+Ako ušteđene rate ostanu na računu
+Ako ušteđene rate uložite
+Tko plaća gotovinom, ostavlja rate na računu.
+Tko plaća gotovinom, svaki mjesec ulaže isti iznos.
+Gotovina
+Platiti gotovinom
+{x} bolje od gotovine
+{x} bolje od najboljeg kredita
+Svi krediti s planom: {p}
+Način plaćanja
+Ulaganja na kraju
+Predmet u vašem vlasništvu
+Plaćeno iz prihoda
+Preostali dug
+Ostaje nakon troškova kredita
+Gotovina, rate uložene
+Kredit minus gotovina
+Zaključak
+Kredit pobjeđuje u oba slučaja
+Gotovina pobjeđuje u oba slučaja
+Kredit samo ako ušteđene rate ostanu na računu
+Kredit samo ako ušteđene rate uložite
+Zeleno je bolje od gotovine, crveno je lošije. Novac već uzet iz ušteđevine ne oduzima se drugi put.
+Sve osim ukupno plaćenog iznosa je u današnjim cijenama.
+Svaki kredit sa svakim planom
+Najbolje
+Ovo su očekivani rezultati, a ne zajamčeni. Odaberite broj da vidite koliko je vjerojatan.
+Preuzmi PDF
+Preuzmi Excel
+# breakdown
+Koliko je zaradilo svako ulaganje
+Uloženo
+Povučeno
+Zarađeno
+Vrijednost na kraju
+Dividende i kamate zadržane u gotovini
+Porez pri prodaji svega
+Preračun u današnje cijene
+Ukupno
+„Povučeno” obuhvaća plaćanja kredita, godišnji porez i isplaćene dividende. U iznosu „Zarađeno” naknade su već oduzete.
+# warnings
+Za plaćanje gotovinom nedostaje vam {x}. Usporedba pretpostavlja da biste taj novac mogli nabaviti kod svake mogućnosti.
+{n}: nijedno ulaganje nema udio veći od 0 %, pa se rezultati ne mogu koristiti.
+{n}: učešće i naknade veći su od novca koji imate.
+{n}: na kraju još dugujete {x}. Iznos se oduzima zajedno s naknadom za prijevremenu otplatu.
+{n}: leasing traje dulje od usporedbe, pa se kasnija plaćanja ne računaju.
+# details
+Vjerojatnost da kredit pobijedi gotovinu
+Prinos koji kredit treba za pobjedu
+Prinos koji očekujete
+Nije jasno
+Bilo koji
+Nikad ne pobjeđuje
+Kroz vrijeme
+Dobri i loši ishodi
+Ulaganja i dug
+Godinu po godinu
+Ušteđene rate na računu
+Ušteđene rate uložene
+Iznad isprekidane crte vodi kredit. Nagli skok znači da dobit od ulaganja više nije oporeziva.
+Ako ušteđene rate ostanu na računu. Osjenčano područje obuhvaća 8 od 10 simuliranih ishoda. Na kraju: loš {a}, srednji {b}, dobar {c}.
+Srednji ishod
+8 od 10 ishoda
+Gotovina = 0
+Ulaganja nakon poreza
+Primljene dividende i kamate: {a}. Porez na dobit: {b}. Kamate na kredit: {c}.
+Mjesec
+Godina
+Dosad plaćeno
+Vaša ulaganja
+# how
+Kako se računa
+Rast se dodaje mjesečno, nakon naknada fonda. Dividende i kamate isplaćuju se mjesečno i oporezuju po stopi koju unesete.
+Svaka kupnja ima vlastiti datum za oslobođenje od poreza. Najstarija ulaganja prodaju se prva.
+Simulirani ishodi sastavljeni su od stvarnih mjesečnih prinosa svjetskih dionica od 1970., pa sadrže i padove. Mijenja se i dugoročni prosjek, jer ga nitko ne zna točno. Sva ulaganja rastu i padaju zajedno. To je model, a ne prognoza.
+Prinos koji kredit treba je prije poreza i vrijedi za sastav ovog plana.
+# messages
+Ukloniti „{n}”?
+Barem jedna stavka mora ostati.
+Ograničenje je {n}.
+Dodane usporedbe: {n}
+Ova datoteka nije spremljena ovom aplikacijom.
+Unesite broj od {a} do {b}.
+Unesite brojeve odvojene s ;
+Preuzimanje nije uspjelo. Pokušajte ponovno.
+# learn
+Vrste kredita
+Pogledajte kako se računa svaka vrsta kredita i što sadrži svako plaćanje.
+Sve vrste kredita
+Kakav je ovo kredit?
+Kalkulator
+Naknade i prijevremena otplata
+P = posuđeni iznos, D = preostali dug, n = broj preostalih rata, i = mjesečna kamata, A = rata, B = zadnja rata, S = mjesečna štednja, g = godišnji rast, m = dio duga koji se otplaćuje
+Ugovori se mogu razlikovati u pojedinostima. Usporedite rezultat s planom otplate zajmodavca.
+Zatvori
+Upotrijebi ovaj kredit
+Upotrijebi u novoj usporedbi
+Prva rata
+Zadnja rata
+Ukupne kamate
+{x} više kamata nego uz jednake rate.
+{x} manje kamata nego uz jednake rate.
+Rata u početku ne pokriva kamate, pa dug raste.
+Kamo ide vaš novac
+Što sadrži svako plaćanje
+Svaki stupac je jedan mjesec.
+Svaki stupac je jedna godina.
+Plan otplate
+Po godinama
+Po mjesecima
+Plaćanje
+Otplaćena glavnica
+Kamate
+Naknade
+Štednja
+Najam
+Kamata za svaku godinu, odvojena s ;
+Preostala vrijednost na kraju
+Na kraju ću kupiti predmet
+Mjeseci samo s kamatama
+Rast rate godišnje
+Dio duga koji se otplaćuje mjesečno
+Najmanje mjesečno plaćanje
+Mjesečna štednja
+Kamata na štednju
+Trajanje faze štednje
+Kamata nakon faze štednje
+# kinds
+U početku samo kamate
+Rastuće rate
+Promjenjiva kamata
+Kamata na početni iznos
+Kredit stambene štednje
+Kreditna kartica ili revolving kredit
+Financijski leasing
+Svaki mjesec plaćate isti iznos. Tako radi većina potrošačkih, auto i stambenih kredita.
+Kamata se računa na preostali dug. U početku je u rati više kamata, a kasnije više glavnice.
+Cijenu podijelite na jednake dijelove bez kamata. To često nude trgovine i prodavači.
+Cijena se dijeli s brojem mjeseci. Provjerite naknade i pitajte gubite li popust za gotovinu.
+Svaki mjesec otplaćujete isti dio glavnice, pa se rate smanjuju.
+Plaćate stalni dio glavnice i kamate na preostali dug. Ukupne kamate su manje, ali prve su rate najveće.
+Plaćate male rate i jedan veliki iznos na kraju. Često je kod automobila i motocikala.
+Mjesečne rate ne otplaćuju zadnju ratu, ali na nju cijelo vrijeme plaćate kamate.
+Svaki mjesec plaćate samo kamate, a na kraju vraćate cijeli kredit.
+Kamate su svaki mjesec iste jer se dug ne smanjuje. Zadnji dan trebate imati cijeli iznos.
+Prvih mjeseci plaćate samo kamate. Zatim počinju obične rate.
+Kredit se tada otplaćuje u manje mjeseci, pa su kasnije rate veće.
+Rate počinju nisko i rastu svake godine. Odgovara onima koji očekuju veće prihode.
+Rata svake godine raste za odabrani postotak. Dug se u početku sporo smanjuje, pa plaćate više kamata.
+Kamata prati tržište, pa rata može rasti ili padati.
+Nakon svake promjene rata se ponovno računa iz preostalog duga i preostalih mjeseci. Unesite stope koje očekujete.
+Kamata se cijelo vrijeme računa na početni iznos, čak i kad ste dio već otplatili.
+Oglašena stopa izgleda nisko, ali stvarni trošak često je gotovo dvostruk. Uvijek usporedite EKS.
+Dugačak kredit osiguran nekretninom. Kamata je fiksna nekoliko godina, a zatim se ponovno određuje.
+Računa se kao jednake rate. Nakon fiksnog razdoblja rata se ponovno računa s novom stopom.
+Poznat najviše u Češkoj, Slovačkoj, Njemačkoj i Austriji. Najprije plaćate kamate i štedite, a zatim štednja otplati dio kredita.
+U fazi štednje kamata se računa na cijeli kredit. Ostatak se zatim otplaćuje u jednakim ratama uz drugu stopu.
+Možete posuđivati više puta do ograničenja. Svaki mjesec plaćate kamate i mali dio duga. Slično je i dopušteno prekoračenje.
+Plaćanje se smanjuje zajedno s dugom, pa otplata može trajati mnogo godina. Veće najmanje plaćanje prije završava dug.
+Plaćate gubitak vrijednosti i kamate. Na kraju kupite predmet po preostaloj vrijednosti ili ga vratite.
+Računa se kao balon kredit čija je zadnja rata preostala vrijednost. Ako vratite predmet, ne posjedujete ništa.
+Predmet unajmljujete na određeno vrijeme i obično ga vraćate. Servis ili osiguranje često su uključeni.
+Najam određuje davatelj, pa nema kamata ni duga za računanje. Na kraju ne posjedujete ništa, osim ako kupite predmet.
+# invest
+Vrste ulaganja
+Pogledajte kako zarađuje svaka vrsta ulaganja, koliko košta i koliko se može kolebati.
+Crta je očekivani razvoj kroz 10 godina. Osjenčano područje pokazuje dobre i loše ishode, a isprekidana crta uloženi novac.
+Sve vrste ulaganja
+Kakvo je ovo ulaganje?
+Vrsta ulaganja
+Iznos na početku
+Dodajete svaki mjesec
+Kamata godišnje
+Kamata iznad inflacije
+Godišnji najam nakon troškova
+Rast cijene godišnje (gubitke unesite s minusom)
+Više postavki
+Porez i inflacija
+Upotrijebi ovo ulaganje
+V = vrijednost na kraju, K = iznos na početku, t = godine, c = kamata, j = porez na kamate i dividende, g = rast cijene, f = godišnja naknada, d = dividenda, p = inflacija, R = najam
+Prvi brojevi su oprezne procjene na temelju duge povijesti, a ne prognoza. Zamijenite ih svojima.
+Godišnji prinos nakon troškova i poreza
+Vrijednost u današnjim cijenama
+Vjerojatnost da završite s manje nego što ste uložili
+Od čega se sastoji vrijednost
+Vaše uplate
+Rast cijene
+Dividende, kamate ili najam
+Kamo ide zarada
+Ostaje vama
+Porez
+Vrijednost godinu po godinu
+Dosad izgubljeno na naknade
+Dosad izgubljeno na porez
+Osjenčano područje obuhvaća 8 od 10 simuliranih ishoda. Na kraju: loš {a}, srednji {b}, dobar {c}.
+Rizik
+nizak
+srednji
+visok
+vrlo visok
+# invkinds
+Štedni račun
+Oročena štednja
+Državna ili korporativna obveznica
+Obveznica vezana uz inflaciju
+Obveznički fond
+Mješoviti fond
+ETF svjetskih dionica
+Dividendni ETF
+Dionice jedne tvrtke
+Fond nekretnina
+Stan za najam
+Zlato
+Kriptovaluta
+Zajmovi među ljudima (P2P)
+Novac je u banci i donosi kamate. Obično ga možete podići u bilo kojem trenutku.
+Kamate se dodaju svaki mjesec i same donose kamate. Stopa se može promijeniti i često je niža od inflacije.
+Posuđujete banci novac na određeno vrijeme uz fiksnu kamatu.
+Računa se kao štedni račun s fiksnom stopom. Raniji povrat novca obično vas stoji kamata.
+Posuđujete novac državi ili tvrtki. Dobivate kamate, a na kraju i svoj novac.
+Kamate vam se isplaćuju, pa same ne donose nove kamate. Ako izdavatelj propadne, možete izgubiti novac.
+Obveznica čija kamata prati inflaciju, ponekad s malim dodatkom.
+Svake godine dobivate inflaciju i dodatak. Štiti vrijednost novca, ali zarađuje malo kad je inflacija niska.
+Fond koji istodobno drži mnogo obveznica.
+Cijena mu pada kad kamatne stope rastu, pa može neko vrijeme gubiti vrijednost. Godišnja naknada uzima se iz cijene.
+Fond koji za vas kombinira dionice i obveznice.
+Koleba se manje od samih dionica. Provjerite godišnju naknadu jer takvi fondovi često uzimaju oko 1,5 %.
+Jedan fond s dionicama mnogih tvrtki iz cijelog svijeta.
+Dividende ostaju u fondu i podižu mu cijenu. Dionice su dugoročno zaradile više od obveznica, ali mogu izgubiti više od pola vrijednosti.
+Fond tvrtki koje vam redovito isplaćuju dio dobiti.
+Zarađujete na cijeni i na dividendama. Dividende se obično svaki put oporezuju, što usporava rast.
+Odaberete jednu tvrtku i posjedujete njezin mali dio.
+Većina pojedinačnih dionica zaradila je manje od sigurnih državnih zapisa jer nekoliko velikih pobjednika donosi većinu zarade.
+Fond koji posjeduje zgrade ili udjele u tvrtkama za nekretnine.
+Zarađujete na najmu i na promjeni cijene. Neki fondovi dopuštaju prodaju samo određenim danima.
+Kupite stan i zarađujete na najmu.
+Unesite najam nakon popravaka, praznih mjeseci i naknada. Ti troškovi često oduzmu 1,5 do 2 postotna boda godišnjeg prinosa.
+Metal koji ljudi kupuju da zaštite svoj novac.
+Zlato ne donosi kamate, pa zarađujete samo ako mu cijena raste. Trgovci uzimaju maržu pri kupnji i prodaji.
+Digitalne kovanice poput bitcoina.
+Zarađujete samo ako cijena raste. Bitcoin je već izgubio više od 70 % u nekoliko godina, zato uložite samo ono što možete izgubiti.
+Preko web-stranice posuđujete novac ljudima ili tvrtkama.
+Ponuđena kamata izgleda visoko, ali neki se zajmovi nikad ne vrate. Očekivane gubitke unesite kao negativan rast.
+# net
+Neto imovina
+Neto imovina na kraju
+Neto imovina su vaša ulaganja, štednja i vrijednost predmeta umanjeni za dug.
+Svaka mogućnost računa s istim novcem svaki mjesec, pa je usporedba poštena.
+Neto imovina kroz vrijeme
+Novac koji ne potrošite na rate
+ostaje na računu
+ulaže se
+{n}: imat ćete {x} više nego uz plaćanje gotovinom.
+Uz plaćanje gotovinom imat ćete {x} više nego uz najbolji kredit.
+Uz drugi izbor gore pobjednik je isti.
+Uz drugi izbor gore pobjeđuje: {n}.
+{n} pobjeđuje gotovinu u oko {a} od 100 simuliranih ishoda.
+Prikaži dobre i loše ishode za: {n}
+Odaberite naziv da prikažete ili sakrijete njegovu crtu. Možete prikazati najviše 4.
+Prikaži pojedinosti
+# country
+Porezi
+Zemlja u kojoj plaćate porez
+Druga zemlja ili vlastita pravila
+Dobit bez poreza godišnje (0 = nema)
+Dividende se oporezuju s {a}, a kamate s {b}. To možete promijeniti kod svakog ulaganja.
+Provjereno u prosincu 2026. Pravila se mijenjaju svake godine.
+Izvor
+Stvarna pravila u ovoj zemlji su složenija, na primjer stope rastu s prihodom. Rezultat smatrajte približnim.
+U Nizozemskoj porez ovisi o ukupnoj vrijednosti imovine. Porez nije upisan jer je otprilike prvih 60.000 € po osobi oslobođeno. Iznad toga unesite vlastitu procjenu.
+# history
+Poznata ulaganja
+Pogledajte kako su poznata ulaganja stvarno prolazila, godinu po godinu.
+Prošlost nije prognoza. Prinosi su u američkim dolarima, pa bi rezultat u vašoj valuti bio drukčiji.
+Početak u
+Kako je raslo 100
+Od
+Prosjek godišnje
+Najbolja godina
+Najgora godina
+Godine s gubitkom
+Izvori
+Poznato ulaganje koje prati u povijesti
+Odaberi automatski
+U stvarnoj povijesti
+Grafikon prikazuje svaki početni mjesec. Iznad nule kredit bi pobijedio gotovinu.
+Kredit bi pobijedio gotovinu u oko {a} početnih mjeseci.
+Najbolji početak: {a} ({x}). Najgori početak: {b} ({y}).
+Ovaj plan nema ulaganje s poznatom poviješću ili je usporedba preduga.
+Velike tvrtke iz razvijenih zemalja
+500 velikih američkih tvrtki
+100 velikih tvrtki s američke burze Nasdaq, bez dividendi
+Tvrtke iz zemalja kao što su Kina, Indija i Tajvan
+Velike tvrtke iz Europe, Japana i Australije
+Američke državne i korporativne obveznice
+Kratkoročni dug američke vlade, sličan štednji
+Cijena zlata
+Cijene kuća u SAD-u, bez najma
+Cijena bitcoina, od 2014.
+# front
+Brzi odgovor
+Pretpostavlja se da imate cijelu cijenu u gotovini. Stvarni trošak uključuje naknadu za obradu i izgubljeni popust.
+Otvori cijelu usporedbu
+Sigurna štednja, kamata godišnje
+Uzmite kredit
+Kredit vas zapravo stoji {a} godišnje, a sigurna štednja nakon poreza daje samo {b}. Uz plaćanje gotovinom imat ćete {x} više, bez ikakve oklade.
+Kredit vas zapravo stoji samo {a} godišnje, a sigurna štednja nakon poreza daje {b}. Ostavite novac na štednji i imat ćete {x} više, bez ikakve oklade.
+Kredit vas zapravo stoji {a} godišnje, a sigurna štednja nakon poreza daje {b}. To je gotovo isto, pa je plaćanje gotovinom jednostavnije.
+A dionice?
+Mogli biste zaraditi više, ali biste se kladili posuđenim novcem. U stvarnoj povijesti to je završilo lošije od plaćanja gotovinom u oko {a} početnih mjeseci. Najgori početak bio je {y}: {x}.
+Što je važnije
+Sam predmet izgubit će {x} vrijednosti. To je oko {n} puta više od izbora između kredita i gotovine.
+Sam predmet izgubit će {x} vrijednosti.
+Ostavite novac sa strane za hitne slučajeve. Rate morate plaćati i ako ostanete bez prihoda.
+Ako ulaganja budu rasla kako ste unijeli:
+# why
+Kako je to izračunato?
+Korak
+Izračun
+Rezultat
+Posuđeni iznos
+Mjesečna kamatna stopa
+Rate
+Velike uplate
+Godišnji trošak je stopa pri kojoj su sve uplate, preračunate na vrijednost na dan kupnje, jednake primljenom novcu.
+Cijena za gotovinu
+Primljeni novac
+Provjera
+Vrijednost prvog dana
+Sve uplate ({n})
+Kamata se računa svaki mjesec. Tablica je zbraja za svaku godinu.
+Razlika
+Sigurna štednja nakon poreza
+Kamata se pripisuje i oporezuje svaki mjesec. Iz završne vrijednosti nalazimo stalan rast godišnje.
+Kamata na štednju pri kojoj je jednako
+Isprobavamo različite prinose dok kredit i gotovina ne završe s istom neto imovinom.
+U usporedbi s izborom između kredita i gotovine
+Prodaja za manje
+Kako je uneseno
+Prodaja za više
+To je neto imovina na kraju s kreditom minus neto imovina pri plaćanju gotovinom.
+Uloženo na početku
+Ušteđene rate
+Svaki mjesec: najveća uplata od svih mogućnosti minus uplata ove mogućnosti
+Zarada na ušteđenim ratama
+uključujući naknadu za prijevremenu otplatu od {x}
+Ulaganja
+Za svaki plan ulaganja vidite najbolji način plaćanja i razliku najboljeg kredita i gotovine.
+Neto imovina su ulaganja i ušteđevina nakon duga plus prodajna cijena predmeta.
+Mjesec po mjesec računamo što ostaje nakon rata i životnih troškova.
+nakon pada svjetskih dionica od {x}
+Na početku
+Svako ulaganje dodaje svoj udio × (rast + dividende ili kamata − naknada).
+Izradili smo nasumične budućnosti ({n}) od stvarnih mjesečnih prinosa svjetskih dionica od 1970., pa sadrže stvarne padove. Dugoročni prosjek je neizvjestan, pa svaka budućnost ima svoj. Zatim brojimo koliko često kredit završi bolje.
+Izradili smo nasumične budućnosti ({n}) od stvarnih mjesečnih prinosa svjetskih dionica od 1970., pa sadrže stvarne padove. Dugoročni prosjek je neizvjestan, pa svaka budućnost ima svoj. Zatim brojimo koliko često završite s manje nego što ste uložili.
+Kredit završi bolje
+Loš ishod (1 od 10 je gori)
+Dobar ishod (1 od 10 je bolji)
+Manje nego što ste uložili
+Prinos
+Za svaki početni mjesec ponavljamo cijeli izračun s prinosima koji su stvarno uslijedili.
+Početni mjeseci kad je kredit završio lošije
+Odvojena razdoblja koja se ne preklapaju
+Godina od
+Prinos u američkim dolarima
+Američki dolar prema {c}
+Prinos u {c}
+Najgori početak
+Najbolji početak
+Množimo prinose svih godina i nalazimo stalan godišnji rast koji daje isti rezultat.
+To je stalan godišnji rast koji vodi od vaših uplata do iste završne vrijednosti.
+Zarada prije naknada i poreza
+Prinosi dionica, zlata i bitcoina preračunati su iz američkih dolara u {c}. Obveznice i nekretnine nisu, jer ih ljudi obično kupuju u svojoj zemlji.
+Prošlost nije prognoza.
+Unesite kamatu koju vaša banka plaća na cijeli iznos. Mnoge banke daju visoku kamatu samo do određene granice.
+Uzmite kredit samo ako vaša štednja donosi više od {x} godišnje
+Kredit zapravo stoji {a} godišnje. Gornja kamata na štednju već uključuje porez na kamatu. Unesite svoju kamatu da dobijete jasan odgovor.
+Kredit bi se isplatio kad bi vaša štednja donosila više od {x} godišnje prije poreza.
+Ovisno o prodajnoj cijeni, to može biti od {a} do {b}.
+Odvojena razdoblja ove duljine od {y}: samo {n}. Zato ovo shvatite kao grubu orijentaciju.
+Niste unijeli kamatu na štednju, pa se koristi {x}. Možete je promijeniti u planovima ulaganja.
+mjeseci
+Prodajna cijena može odstupati za
+Ako se predmet proda za manje ili više
+Nitko ne zna točno buduću cijenu, zato provjerite vrijedi li odgovor i dalje.
+Najbolji izbor ostaje isti u sva tri slučaja.
+Najbolji izbor mijenja se s prodajnom cijenom, zato budite oprezni.
+Ako izgubite prihod
+Tada biste rate i životne troškove plaćali iz ulaganja i ušteđenih rata. Koliko bi dugo trajali?
+Prihod prestaje u mjesecu broj
+Na koliko dugo
+Svjetske dionice neposredno prije toga padnu za
+Životni troškovi mjesečno
+Dostupan novac
+Preostaje
+Dovoljno
+Dovoljno za {a} od {b} mjeseci
+Svako ulaganje pada prema svojoj kolebljivosti, a štednja ne pada. Porez na prodaju već je oduzet, a preostali dug nije.
+Životni troškovi
+Uz ovu štednju kredit se isplati ako mu je kamata niža od {x} godišnje.
+Uz ovu štednju kredit se ne bi isplatio ni s kamatom od 0 %, zbog naknade ili izgubljenog popusta.
+Uz koju bi se kamatu kredit isplatio
+Ispod ove kamate kredit završi bolje od plaćanja gotovinom, uz plan odabran gore.
+Kamata sada
+Isplati se ispod
+Ni uz 0 %
+Ako kredit ima više kamatnih stopa, računa se jedna stopa za cijelo vrijeme. Naknade i izgubljeni popust su uključeni. Ako plan sadrži dionice, rezultat ovisi o njihovu rastu.
+Isprobavamo različite kamate dok kredit i gotovina ne završe s istom neto imovinom.

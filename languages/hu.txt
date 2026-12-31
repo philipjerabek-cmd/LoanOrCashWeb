@@ -1,0 +1,530 @@
+# general
+Hitel vagy készpénz
+Hitelek összehasonlítása a készpénzes fizetéssel
+Nyelv
+Fájl megnyitása
+Mentés fájlba
+Összehasonlítások
+Új összehasonlítás
+Megnyitás
+Szerkesztés
+Másolat készítése
+Eltávolítás
+Kész
+Tovább
+másolat
+# home
+Tudja meg, hogy készpénzzel érdemes-e fizetni, vagy hitelt felvenni és a pénzét befektetni.
+A félkövér név a legjobb fizetési mód.
+Semmit sem mentünk el és nem küldünk el. A számai az oldal bezárásakor eltűnnek, ezért mentse őket fájlba.
+Ezek becslések, nem pénzügyi tanácsadás. Az adószabályokat és a hitelajánlatokat ellenőrizze saját maga.
+Hitelek: {n}
+Tervek: {n}
+minden terv
+{b} tervből {a}
+# tabs
+Vásárlás
+Hitelek
+Befektetési tervek
+Eredmények
+Részletek
+# purchase
+Mit vásárol
+Név
+Pénznem
+Ár
+Kedvezmény készpénzes fizetésnél
+Mennyi pénze van most
+A tárgy értéke a végén
+Az összehasonlítás hossza
+év
+Szabályok
+A törlesztőrészletek forrása
+A havi jövedelmem
+A befektetések (havonta egy rész eladásával)
+A nagy záró részletet, a lízing végi megvásárlást vagy az előtörlesztést először a befektetésekből fizetjük.
+Adó a befektetési nyereségen
+A nyereség adómentes ennyi idő után (0 = soha)
+A nyereség adómentes, ha az éves eladás legfeljebb (0 = nincs ilyen szabály)
+Éves infláció
+Eredmények mai árakon
+Az adószabályok országonként eltérnek. Adja meg az Önre vonatkozókat.
+# loans
+Hitel hozzáadása
+Hitel
+A hitel fajtája
+Egyenlő részletek
+0%-os részletfizetés
+Csökkenő részletek
+Ballonhitel (nagy záró részlet)
+Csak kamat, a tőke a végén
+Jelzáloghitel
+Operatív lízing
+első hónap
+Összesen fizetendő
+THM
+THM az elveszett kedvezménnyel
+Éves kamat
+Futamidő
+Önerő
+Záró részlet
+Rögzített kamat időtartama
+Kamat ezután
+Kamat levonása az adóból
+A kamat adóban visszakapott része
+Évente legfeljebb levonható kamat (0 = nincs korlát)
+Ár ezzel a hitellel (0 = ugyanaz)
+Teljes előtörlesztés ennyi hónap után (0 = nem)
+Előtörlesztési díj
+Nyitási díj
+Havi díj vagy biztosítás
+Havi fizetés
+Első befizetés
+Vételár a végén (0 = visszaadás)
+# plans
+Új terv
+Terv
+vagy kezdje egy példával
+Válasszon
+várható évente
+Befektetés
+Befektetés hozzáadása
+A befektetés eltávolítása
+Részesedés a pénzből
+Éves árnövekedés
+Éves osztalék vagy kamat
+Adó az osztalékon és a kamaton
+Mi történjen az osztalékkal és a kamattal
+Újrabefektetés
+Maradjon készpénzben
+Felhasználás a hitelrészletre
+Éves alapkezelési díj
+Vételi díj
+Éves ingadozás (volatilitás)
+Saját növekedés minden évre, ; jellel elválasztva
+A Vásárlás lap adómentességi szabályai érvényesek
+A részesedések összege {n}.
+Átszámítjuk 100%-ra.
+Legalább egy befektetés részesedése legyen 0% felett.
+# examples
+Példa: motorkerékpár
+Bankhitel
+Kereskedő 0%
+Ballonhitel
+Csak megtakarítás
+Kiegyensúlyozott
+Világrészvények
+Osztalék
+Világrészvény ETF
+Osztalék ETF
+Megtakarítási számla
+# results
+A legjobb választás
+Ha a megspórolt részletek a számlán maradnak
+Ha a megspórolt részleteket befekteti
+Aki készpénzzel fizet, a részleteket a számlán hagyja.
+Aki készpénzzel fizet, havonta ugyanannyit fektet be.
+Készpénz
+Fizessen készpénzzel
+{x} előny a készpénzhez képest
+{x} előny a legjobb hitelhez képest
+Minden hitel ezzel a tervvel: {p}
+Fizetési mód
+Befektetések a végén
+A tulajdonában lévő tárgy
+Jövedelemből fizetve
+Fennmaradó tartozás
+Marad a hitelköltségek után
+Készpénz, a részletek befektetve
+Hitel mínusz készpénz
+Következtetés
+A hitel mindkét esetben nyer
+A készpénz mindkét esetben nyer
+Hitel, csak ha a megspórolt részletek a számlán maradnak
+Hitel, csak ha a megspórolt részleteket befekteti
+A zöld jobb a készpénznél, a piros rosszabb. A megtakarításból már kivett pénzt nem vonjuk le még egyszer.
+Az összesen fizetett összeg kivételével minden mai árakon szerepel.
+Minden hitel minden tervvel
+Legjobb
+Ezek várható, nem garantált eredmények. Válasszon egy számot, hogy lássa, mennyire valószínű.
+PDF letöltése
+Excel letöltése
+# breakdown
+Mennyit hoztak az egyes befektetések
+Befizetve
+Kivéve
+Hozam
+Érték a végén
+Készpénzben tartott osztalék és kamat
+Adó az összes eladásakor
+Átszámítás mai árakra
+Összesen
+A „Kivéve” a hitelfizetéseket, az éves adót és a kifizetett osztalékot tartalmazza. A „Hozam” összegéből a díjakat már levontuk.
+# warnings
+A készpénzes árhoz {x} hiányzik. Az összehasonlítás feltételezi, hogy ezt a pénzt minden lehetőségnél elő tudná teremteni.
+{n}: egyik befektetés részesedése sem haladja meg a 0%-ot, ezért az eredmények nem használhatók.
+{n}: az önerő és a díjak meghaladják a rendelkezésre álló pénzét.
+{n}: a végén még {x} a tartozása. Ezt az előtörlesztési díjjal együtt levonjuk.
+{n}: a lízing tovább tart, mint az összehasonlítás, ezért a későbbi fizetések nem számítanak.
+# details
+Esély, hogy a hitel jobb a készpénznél
+A hitel győzelméhez szükséges hozam
+Az Ön által várt hozam
+Nem egyértelmű
+Bármekkora
+Soha nem nyer
+Időbeli alakulás
+Jó és rossz kimenetelek
+Befektetések és tartozás
+Évről évre
+Megspórolt részletek a számlán
+Megspórolt részletek befektetve
+A szaggatott vonal felett a hitel vezet. A hirtelen ugrás azt jelzi, hogy a befektetési nyereség adómentessé vált.
+Ha a megspórolt részletek a számlán maradnak. A színezett terület 10 szimulált kimenetelből 8-at tartalmaz. A végén: rossz {a}, középső {b}, jó {c}.
+Középső kimenetel
+10 kimenetelből 8
+Készpénz = 0
+Befektetések adózás után
+Kapott osztalék és kamat: {a}. Adó a nyereségen: {b}. Hitelkamat: {c}.
+Hónap
+Év
+Eddig befizetve
+Az Ön befektetései
+# how
+Hogyan számolunk
+A növekedést havonta írjuk jóvá az alapkezelési díjak levonása után. Az osztalék és a kamat havonta érkezik, és a megadott kulccsal adózik.
+Az adómentességhez minden vásárlásnak saját dátuma van. Először a legrégebbi befektetéseket adjuk el.
+A szimulált eredmények a világ részvényeinek 1970 óta mért valódi havi hozamaiból állnak, ezért összeomlások is vannak bennük. A hosszú távú átlag is változik, mert pontosan senki sem ismeri. Minden befektetés együtt emelkedik és esik. Ez modell, nem előrejelzés.
+A hitelhez szükséges hozam adózás előtti, és e terv összetételére vonatkozik.
+# messages
+Eltávolítja ezt: „{n}”?
+Legalább egynek maradnia kell.
+A felső határ {n}.
+Hozzáadott összehasonlítások: {n}
+Ezt a fájlt nem ez az alkalmazás mentette.
+Adjon meg egy számot {a} és {b} között.
+Adjon meg számokat ; jellel elválasztva
+A letöltés nem sikerült. Próbálja újra.
+# learn
+Hiteltípusok
+Nézze meg, hogyan számítják az egyes hiteltípusokat, és mit tartalmaznak a befizetések.
+Minden hiteltípus
+Milyen hitel ez?
+Kalkulátor
+Díjak és előtörlesztés
+P = kölcsönösszeg, D = fennmaradó tartozás, n = hátralévő részletek száma, i = havi kamat, A = részlet, B = záró részlet, S = havi megtakarítás, g = éves emelkedés, m = a tartozás törlesztett része
+A szerződések részleteikben eltérhetnek. Vesse össze az eredményt a hitelező törlesztési tervével.
+Bezárás
+E hitel használata
+Használat új összehasonlításban
+Első részlet
+Utolsó részlet
+Összes kamat
+{x} összeggel több kamat, mint egyenlő részleteknél.
+{x} összeggel kevesebb kamat, mint egyenlő részleteknél.
+Eleinte a részlet nem fedezi a kamatot, ezért a tartozás nő.
+Hová megy a pénze
+Mit tartalmaznak a befizetések
+Minden oszlop egy hónap.
+Minden oszlop egy év.
+Törlesztési terv
+Évente
+Havonta
+Befizetés
+Törlesztett tőke
+Kamat
+Díjak
+Megtakarítás
+Bérleti díj
+Kamat minden évre, ; jellel elválasztva
+Maradványérték a végén
+A végén megveszem a tárgyat
+Csak kamatot fizető hónapok száma
+A részlet éves emelkedése
+A tartozás havonta törlesztett része
+Legkisebb havi befizetés
+Havi megtakarítás
+A megtakarítás kamata
+A megtakarítási szakasz hossza
+Kamat a megtakarítási szakasz után
+# kinds
+Eleinte csak kamat
+Emelkedő részletek
+Változó kamat
+Kamat az eredeti összeg után
+Lakástakarék-hitel
+Hitelkártya vagy rulírozó hitel
+Pénzügyi lízing
+Minden hónapban ugyanannyit fizet. A legtöbb fogyasztási, autó- és lakáshitel így működik.
+A kamatot a fennmaradó tartozás után számítják. Eleinte több a kamat a részletben, később több a tőke.
+Az árat egyenlő részekre osztja kamat nélkül. Üzletek és kereskedők gyakran kínálják.
+Az árat elosztják a hónapok számával. Nézze meg a díjakat, és kérdezze meg, elveszít-e készpénzes kedvezményt.
+Minden hónapban a tőke azonos részét törleszti, ezért a részletek csökkennek.
+Állandó tőkerészt és a fennmaradó tartozás kamatát fizeti. Összesen kevesebb a kamat, de az első részletek a legmagasabbak.
+Kis részleteket fizet, a végén pedig egy nagy összeget. Autóknál és motoroknál gyakori.
+A havi részletek nem törlesztik a záró részletet, de végig kamatot fizet utána.
+Havonta csak kamatot fizet, a végén pedig visszaadja a teljes hitelt.
+A kamat minden hónapban azonos, mert a tartozás nem csökken. Az utolsó napon a teljes összegre szüksége van.
+Az első hónapokban csak kamatot fizet. Utána kezdődnek a rendes részletek.
+A hitelt ezután kevesebb hónap alatt törleszti, ezért a későbbi részletek magasabbak.
+A részletek alacsonyan indulnak, és évente emelkednek. Annak való, aki magasabb jövedelemre számít.
+A részlet évente a választott százalékkal nő. A tartozás eleinte lassan csökken, ezért több kamatot fizet.
+A kamat a piacot követi, ezért a részlet nőhet vagy csökkenhet.
+Minden változás után újraszámítják a részletet a fennmaradó tartozásból és a hátralévő hónapokból. Adja meg a várt kamatokat.
+A kamatot végig az eredeti összeg után számítják, akkor is, ha egy részét már törlesztette.
+A hirdetett kamat alacsonynak tűnik, de a valós költség gyakran majdnem a kétszerese. Mindig a THM-et hasonlítsa össze.
+Hosszú hitel, amelynek fedezete egy lakás. A kamat néhány évig rögzített, aztán újra megállapítják.
+Úgy számítják, mint az egyenlő részleteket. A rögzített időszak után az új kamattal újraszámítják a részletet.
+Főleg Csehországban, Szlovákiában, Németországban és Ausztriában ismert. Először kamatot fizet és takarékoskodik, majd a megtakarítás a hitel egy részét törleszti.
+A megtakarítási szakaszban a teljes hitel után számítanak kamatot. A többit ezután egyenlő részletekben, más kamattal törleszti.
+Egy keretig újra és újra kölcsönözhet. Havonta kamatot és a tartozás kis részét fizeti. A folyószámlahitel hasonló.
+A befizetés a tartozással együtt csökken, ezért a törlesztés sok évig tarthat. Magasabb legkisebb befizetéssel hamarabb végez.
+Az értékvesztést és a kamatot fizeti. A végén maradványértéken megveszi a tárgyat, vagy visszaadja.
+Úgy számítják, mint a ballonhitelt, ahol a záró részlet a maradványérték. Ha visszaadja a tárgyat, semmi nem marad a tulajdonában.
+Meghatározott időre bérli a tárgyat, és általában visszaadja. A szerviz vagy a biztosítás gyakran benne van.
+A bérleti díjat a szolgáltató szabja meg, ezért nincs számítandó kamat vagy tartozás. A végén semmi nem az Öné, hacsak meg nem veszi.
+# invest
+Befektetéstípusok
+Nézze meg, hogyan keres pénzt az egyes befektetéstípus, mennyibe kerül, és mennyire ingadozhat.
+A vonal a várt alakulás 10 év alatt. A színezett terület a jó és rossz kimeneteleket mutatja, a szaggatott vonal a befizetett pénzt.
+Minden befektetéstípus
+Milyen befektetés ez?
+A befektetés fajtája
+Kezdő összeg
+Havi hozzáadás
+Éves kamat
+Infláció feletti kamat
+Éves bérleti díj a költségek után
+Éves árnövekedés (a veszteséget mínusszal adja meg)
+További beállítások
+Adó és infláció
+E befektetés használata
+V = érték a végén, K = kezdő összeg, t = évek, c = kamat, j = adó a kamaton és osztalékon, g = árnövekedés, f = éves díj, d = osztalék, p = infláció, R = bérleti díj
+Az első számok óvatos becslések a hosszú távú múlt alapján, nem előrejelzések. Cserélje le őket a sajátjaira.
+Éves hozam költségek és adó után
+Érték mai árakon
+Esély, hogy kevesebb marad a befizetettnél
+Miből áll az érték
+Az Ön befizetései
+Árnövekedés
+Osztalék, kamat vagy bérleti díj
+Hová megy a nyereség
+Önnek marad
+Adó
+Érték évről évre
+Eddig díjakra elveszett
+Eddig adóra elveszett
+A színezett terület 10 szimulált kimenetelből 8-at tartalmaz. A végén: rossz {a}, középső {b}, jó {c}.
+Kockázat
+alacsony
+közepes
+magas
+nagyon magas
+# invkinds
+Megtakarítási számla
+Lekötött betét
+Állam- vagy vállalati kötvény
+Inflációkövető kötvény
+Kötvényalap
+Vegyes alap
+Világrészvény ETF
+Osztalék ETF
+Egyetlen cég részvényei
+Ingatlanalap
+Kiadó lakás
+Arany
+Kriptovaluta
+Személyek közötti kölcsön (P2P)
+A pénze a bankban van, és kamatot hoz. Általában bármikor kiveheti.
+A kamatot havonta írják jóvá, és az is tovább kamatozik. A kamat változhat, és gyakran az infláció alatt marad.
+Meghatározott időre, rögzített kamattal pénzt ad kölcsön a banknak.
+Úgy számítják, mint a rögzített kamatú megtakarítási számlát. A korábbi kivét általában kamatveszteséggel jár.
+Pénzt ad kölcsön egy államnak vagy cégnek. Kamatot kap, a végén pedig visszakapja a pénzét.
+A kamatot kifizetik Önnek, ezért magától nem kamatozik tovább. Ha a kibocsátó csődbe megy, pénzt veszíthet.
+Olyan kötvény, amelynek kamata az inflációt követi, néha kis prémiummal.
+Évente megkapja az inflációt és a prémiumot. Megőrzi a pénze értékét, de alacsony inflációnál keveset hoz.
+Egyszerre sok kötvényt tartó alap.
+Az ára csökken, ha a kamatok nőnek, ezért egy ideig veszíthet az értékéből. Az éves díjat az árból vonják le.
+Olyan alap, amely részvényeket és kötvényeket kombinál Ön helyett.
+Kevésbé ingadozik, mint a részvények önmagukban. Nézze meg az éves díjat, mert ezek az alapok gyakran 1,5% körül számolnak fel.
+Egyetlen alap, amely a világ sok cégének részvényeit tartja.
+Az osztalék az alapban marad, és növeli az árát. A részvények hosszú távon többet hoztak a kötvényeknél, de értékük több mint felét is elveszíthetik.
+Olyan cégek alapja, amelyek rendszeresen kifizetik Önnek a nyereség egy részét.
+Az áron és az osztalékon is keres. Az osztalék után általában minden alkalommal adózni kell, ami lassítja a növekedést.
+Kiválaszt egy céget, és annak kis részét birtokolja.
+A legtöbb egyedi részvény kevesebbet hozott, mint a biztonságos állampapírok, mert a nyereség nagy részét néhány nagy nyertes adja.
+Épületeket vagy ingatlancégek részesedéseit birtokló alap.
+A bérleti díjakon és az ár változásán keres. Egyes alapoknál csak bizonyos napokon lehet eladni.
+Vesz egy lakást, és a bérleti díjon keres.
+A javítások, üres hónapok és díjak utáni bérleti díjat adja meg. Ezek a költségek gyakran 1,5–2 százalékponttal csökkentik az éves hozamot.
+Fém, amelyet az emberek a pénzük védelmére vesznek.
+Az arany nem fizet kamatot, ezért csak akkor keres, ha nő az ára. A kereskedők vételkor és eladáskor is árrést számítanak fel.
+Digitális érmék, például a bitcoin.
+Csak akkor keres, ha nő az ár. A bitcoin már néhány év alatt 70%-nál többet is veszített, ezért csak annyit fektessen be, amennyit elveszíthet.
+Egy weboldalon keresztül embereknek vagy cégeknek ad kölcsön.
+A kínált kamat magasnak tűnik, de egyes kölcsönöket soha nem fizetnek vissza. A várt veszteséget negatív növekedésként adja meg.
+# net
+Nettó vagyon
+Nettó vagyon a végén
+A nettó vagyon a befektetések, a megtakarítás és a tárgy értéke, mínusz a tartozás.
+Minden lehetőség havonta ugyanannyi pénzzel számol, ezért az összehasonlítás igazságos.
+A nettó vagyon alakulása
+A részletekre nem elköltött pénz
+a számlán marad
+befektetésre kerül
+{n}: {x} összeggel jár jobban, mint készpénzes fizetésnél.
+Készpénzes fizetéssel {x} összeggel jár jobban, mint a legjobb hitellel.
+A fenti másik választásnál ugyanez nyer.
+A fenti másik választásnál a győztes: {n}.
+{n}: 100 szimulált kimenetelből körülbelül {a} esetben jobb a készpénznél.
+Jó és rossz kimenetelek mutatása: {n}
+Válasszon egy nevet a vonala megjelenítéséhez vagy elrejtéséhez. Legfeljebb 4 látható.
+Részletek mutatása
+# country
+Adók
+Ország, ahol adózik
+Más ország vagy saját szabályok
+Évente adómentes nyereség (0 = nincs)
+Az osztalék adója {a}, a kamaté {b}. Ezt minden befektetésnél módosíthatja.
+Ellenőrizve 2026 decemberében. A szabályok évente változnak.
+Forrás
+Ebben az országban a valódi szabályok összetettebbek, például a kulcsok a jövedelemmel nőnek. Az eredmény csak közelítő.
+Hollandiában az adó a teljes vagyon értékétől függ. Nincs adó megadva, mert személyenként nagyjából az első 60 000 € mentes. E felett adja meg a saját becslését.
+# history
+Ismert befektetések
+Nézze meg, hogyan teljesítettek valójában az ismert befektetések évről évre.
+A múlt nem előrejelzés. A hozamok amerikai dollárban vannak, ezért a saját pénznemében más lett volna az eredmény.
+Kezdés éve
+Hogyan nőtt 100
+Ettől
+Éves átlag
+Legjobb év
+Legrosszabb év
+Veszteséges évek
+Források
+Ismert befektetés, amelyet a múltban követ
+Automatikus választás
+A valódi múltban
+A grafikon minden kezdő hónapot mutat. Nulla felett a hitel jobb lett volna a készpénznél.
+A hitel a kezdő hónapok körülbelül {a} részében jobb lett volna a készpénznél.
+Legjobb kezdés: {a} ({x}). Legrosszabb kezdés: {b} ({y}).
+Ebben a tervben nincs ismert múltú befektetés, vagy az összehasonlítás túl hosszú.
+Nagyvállalatok a fejlett országokban
+500 nagy amerikai vállalat
+100 nagyvállalat az amerikai Nasdaq tőzsdén, osztalék nélkül
+Vállalatok például Kínából, Indiából és Tajvanról
+Európai, japán és ausztrál nagyvállalatok
+Amerikai állam- és vállalati kötvények
+Rövid lejáratú amerikai államadósság, a megtakarításhoz hasonló
+Az arany ára
+Amerikai házárak, bérleti díj nélkül
+A bitcoin ára, 2014-től
+# front
+Gyors válasz
+Feltételezzük, hogy a teljes ár megvan készpénzben. A valódi költség tartalmazza a nyitási díjat és az elveszett kedvezményt.
+Teljes összehasonlítás megnyitása
+Biztonságos megtakarítás, éves kamat
+Vegye fel a hitelt
+A hitel valójában évi {a} költséget jelent, a biztonságos megtakarítás viszont adózás után csak {b} hozamot ad. Készpénzes fizetéssel {x} összeggel jár jobban, minden fogadás nélkül.
+A hitel valójában csak évi {a} költséget jelent, a biztonságos megtakarítás pedig adózás után {b} hozamot ad. Hagyja a pénzét megtakarításban, és {x} összeggel jár jobban, minden fogadás nélkül.
+A hitel valójában évi {a} költséget jelent, a biztonságos megtakarítás pedig adózás után {b} hozamot ad. Ez majdnem ugyanannyi, ezért a készpénz egyszerűbb.
+És részvényekkel?
+Többet kereshet, de kölcsönkért pénzzel fogadna. A valódi történelemben ez a kezdő hónapok körülbelül {a} részében rosszabbul végződött, mint a készpénzes fizetés. A legrosszabb kezdés: {y}, {x}.
+Ami többet számít
+Maga a tárgy {x} összeget veszít az értékéből. Ez körülbelül {n}-szer annyi, mint a hitel és a készpénz közötti különbség.
+Maga a tárgy {x} összeget veszít az értékéből.
+Tegyen félre pénzt vészhelyzetre. A részleteket akkor is fizetni kell, ha elveszíti a jövedelmét.
+Ha a befektetések a megadott módon növekednek:
+# why
+Hogyan számoltuk ki?
+Lépés
+Számítás
+Eredmény
+Kölcsönkért összeg
+Havi kamatláb
+Törlesztőrészletek
+Nagy kifizetések
+Az éves költség az a kamatláb, amelynél az összes fizetés a vásárlás napi értékére átszámítva egyenlő a kapott pénzzel.
+Készpénzes ár
+Kapott pénz
+Ellenőrzés
+Érték az első napon
+Mind a(z) {n} fizetés
+A kamatot minden hónapban kiszámoljuk. A táblázat évenként összeadja.
+Különbség
+Biztonságos megtakarítás adózás után
+A kamatot minden hónapban jóváírják és megadóztatják. A végső értékből kiszámoljuk az egyenletes éves növekedést.
+Az a megtakarítási kamat, amelynél egyenlő
+Különböző hozamokat próbálunk ki, amíg a hitel és a készpénz ugyanakkora nettó vagyonnal végződik.
+A hitel és a készpénz közti választáshoz képest
+Olcsóbban adható el
+A megadott áron
+Drágábban adható el
+Ez a hitellel elért végső nettó vagyon mínusz a készpénzes fizetés nettó vagyona.
+Befektetve az elején
+Megspórolt részletek
+Minden hónapban: a lehetőségek legmagasabb fizetése mínusz ennek a lehetőségnek a fizetése
+A megspórolt részletek hozama
+az előtörlesztési díjjal együtt: {x}
+Befektetések
+Minden befektetési tervnél a legjobb fizetési mód látható, valamint a legjobb hitel mínusz a készpénz.
+A nettó vagyon a befektetések és megtakarítások az adósság levonása után, plusz a tárgy eladási ára.
+Hónapról hónapra számoljuk, mennyi marad a részletek és a megélhetési költségek után.
+miután a világ részvényei ennyit estek: {x}
+Az elején
+Minden befektetés hozzáadja a részarányát × (növekedés + osztalék vagy kamat − díj).
+A világ részvényeinek 1970 óta mért valódi havi hozamaiból {n} véletlen jövőt készítettünk, valódi összeomlásokkal. A hosszú távú átlag bizonytalan, ezért minden jövőnek saját átlaga van. Ezután megszámoljuk, milyen gyakran végez jobban a hitel.
+A világ részvényeinek 1970 óta mért valódi havi hozamaiból {n} véletlen jövőt készítettünk, valódi összeomlásokkal. A hosszú távú átlag bizonytalan, ezért minden jövőnek saját átlaga van. Ezután megszámoljuk, milyen gyakran marad kevesebb pénze, mint amennyit befizetett.
+A hitel végez jobban
+Rossz eredmény (10-ből 1 rosszabb)
+Jó eredmény (10-ből 1 jobb)
+Kevesebb a befizetettnél
+Hozam
+Minden kezdő hónapra megismételjük a teljes számítást azokkal a hozamokkal, amelyek valóban következtek.
+Kezdő hónapok, amikor a hitel rosszabb lett
+Különálló, egymást nem fedő időszakok
+Év kezdete
+Hozam amerikai dollárban
+Az amerikai dollár változása ehhez képest: {c}
+Hozam, {c}
+Legrosszabb kezdés
+Legjobb kezdés
+Összeszorozzuk az összes év hozamát, és megkeressük azt az egyenletes éves növekedést, amely ugyanezt az eredményt adja.
+Ez az az egyenletes éves növekedés, amely a befizetésekből ugyanehhez a végső értékhez vezet.
+Kereset díjak és adó előtt
+A részvények, az arany és a bitcoin hozamát amerikai dollárról átszámítottuk erre: {c}. A kötvényekét és a lakásokét nem, mert ezeket általában otthon vásárolják.
+A múlt nem előrejelzés.
+Azt a kamatot adja meg, amelyet a bank a teljes összegre fizet. Sok bank csak egy határig ad magas kamatot.
+Csak akkor vegye fel a hitelt, ha a megtakarítása évente többet hoz, mint {x}
+A hitel valójában évi {a} költséggel jár. A fenti megtakarítási kamat már számol a kamat adójával. Adja meg a saját kamatát az egyértelmű válaszhoz.
+A hitel akkor érné meg, ha a megtakarítása adózás előtt évente többet hozna, mint {x}.
+Az eladási ártól függően ez {a} és {b} között lehet.
+Ilyen hosszú különálló időszakok száma {y} óta: csak {n}. Ezért ez csak durva iránymutatás.
+Nem adott meg megtakarítási kamatot, ezért {x} értékkel számolunk. A befektetési terveknél módosíthatja.
+hónap
+Az eladási ár eltérése lehet
+Ha a tárgy olcsóbban vagy drágábban adható el
+A jövőbeli árat senki sem tudja pontosan, ezért nézze meg, hogy a válasz akkor is érvényes-e.
+A legjobb választás mindhárom esetben ugyanaz.
+A legjobb választás az eladási ártól függ, ezért legyen óvatos.
+Ha elveszíti a jövedelmét
+Ekkor a részleteket és a megélhetést a befektetéseiből és a megspórolt részletekből fizetné. Meddig lennének elegendők?
+A jövedelem megszűnik ebben a hónapban (sorszám)
+Mennyi időre
+Közvetlenül előtte a világ részvényei ennyit esnek
+Megélhetési költség havonta
+Elérhető pénz
+Marad
+Elég
+{b} hónapból {a} hónapra elég
+Minden befektetés az ingadozása szerint esik, a megtakarítás nem esik. Az eladás adóját már levontuk, a fennmaradó adósságot nem.
+Megélhetési költség
+Ezzel a megtakarítással a hitel akkor éri meg, ha az éves kamata alacsonyabb, mint {x}.
+Ezzel a megtakarítással a hitel 0% kamattal sem érné meg a díj vagy az elveszett kedvezmény miatt.
+Milyen kamattal érné meg a hitel
+Ez alatt a kamat alatt a hitel jobban végez a készpénzes fizetésnél a fent választott tervvel.
+Jelenlegi kamat
+Megéri ez alatt
+0%-kal sem
+Ha egy hitelnek több kamata van, a teljes időre egyetlen kamatot számolunk. A díjak és az elveszett kedvezmény benne vannak. Ha a tervben részvények vannak, az eredmény a növekedésüktől függ.
+Különböző kamatokat próbálunk ki, amíg a hitel és a készpénz ugyanakkora nettó vagyonnal végződik.

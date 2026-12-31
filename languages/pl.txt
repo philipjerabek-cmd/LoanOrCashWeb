@@ -1,0 +1,530 @@
+# general
+Kredyt czy gotówka
+Porównanie kredytów z zapłatą gotówką
+Język
+Otwórz plik
+Zapisz do pliku
+Porównania
+Nowe porównanie
+Otwórz
+Edytuj
+Duplikuj
+Usuń
+Gotowe
+Dalej
+kopia
+# home
+Sprawdź, czy zapłacić gotówką, czy wziąć kredyt i zainwestować swoje pieniądze.
+Pogrubiona nazwa to najkorzystniejszy sposób zapłaty.
+Nic nie jest zapisywane ani wysyłane. Po zamknięciu strony Twoje liczby znikną, dlatego zapisz je do pliku.
+To są szacunki, a nie porada finansowa. Samodzielnie sprawdź zasady podatkowe i oferty kredytów.
+Kredyty: {n}
+Plany: {n}
+wszystkie plany
+{a} z {b} planów
+# tabs
+Zakup
+Kredyty
+Plany inwestycyjne
+Wyniki
+Szczegóły
+# purchase
+Co kupujesz
+Nazwa
+Waluta
+Cena
+Rabat za zapłatę gotówką
+Pieniądze, które masz teraz
+Wartość rzeczy na koniec
+Długość porównania
+lata
+Zasady
+Raty płacę
+Z miesięcznych dochodów
+Z inwestycji (co miesiąc część jest sprzedawana)
+Duża ostatnia rata, wykup z leasingu lub wcześniejsza spłata są najpierw pokrywane z inwestycji.
+Podatek od zysków z inwestycji
+Zyski są wolne od podatku po (0 = nigdy)
+Zyski są wolne od podatku przy rocznej sprzedaży do (0 = brak takiej zasady)
+Inflacja w skali roku
+Pokaż wyniki w dzisiejszych cenach
+Zasady podatkowe różnią się w zależności od kraju. Wpisz te, które Cię dotyczą.
+# loans
+Dodaj kredyt
+Kredyt
+Rodzaj kredytu
+Raty równe
+Raty 0%
+Raty malejące
+Kredyt balonowy (duża ostatnia rata)
+Tylko odsetki, kapitał na końcu
+Kredyt hipoteczny
+Leasing operacyjny
+pierwszy miesiąc
+Łącznie zapłacisz
+RRSO
+RRSO z utraconym rabatem
+Oprocentowanie roczne
+Okres
+Wpłata własna
+Ostatnia rata
+Stałe oprocentowanie przez
+Oprocentowanie po tym okresie
+Odlicz odsetki od podatku
+Część odsetek zwracana w podatku
+Maksymalne odsetki do odliczenia w roku (0 = bez limitu)
+Cena z tym kredytem (0 = taka sama)
+Spłać wszystko wcześniej po miesiącu nr (0 = nie)
+Opłata za wcześniejszą spłatę
+Opłata przygotowawcza
+Miesięczna opłata lub ubezpieczenie
+Miesięczna płatność
+Pierwsza wpłata
+Cena wykupu na końcu (0 = zwrot)
+# plans
+Nowy plan
+Plan
+lub zacznij od przykładu
+Wybierz
+oczekiwane rocznie
+Inwestycja
+Dodaj inwestycję
+Usuń tę inwestycję
+Udział w pieniądzach
+Wzrost ceny w skali roku
+Dywidenda lub odsetki w skali roku
+Podatek od dywidend i odsetek
+Co z dywidendami i odsetkami
+Reinwestuj
+Zostaw w gotówce
+Przeznacz na ratę kredytu
+Roczna opłata funduszu
+Opłata za zakup
+Roczne wahania (zmienność)
+Własny wzrost dla każdego roku, oddzielony ;
+Obowiązuje zwolnienie z podatku z zakładki Zakup
+Suma udziałów wynosi {n}.
+Zostaną przeliczone na 100%.
+Ustaw udział powyżej 0% dla co najmniej jednej inwestycji.
+# examples
+Przykład: motocykl
+Kredyt bankowy
+Dealer 0%
+Kredyt balonowy
+Tylko oszczędzanie
+Zrównoważony
+Akcje światowe
+Dywidendy
+ETF na akcje światowe
+ETF dywidendowy
+Konto oszczędnościowe
+# results
+Najlepszy wybór
+Jeśli zaoszczędzone raty zostaną na koncie
+Jeśli zaoszczędzone raty zainwestujesz
+Kto płaci gotówką, zostawia raty na koncie.
+Kto płaci gotówką, inwestuje co miesiąc tę samą kwotę.
+Gotówka
+Zapłać gotówką
+o {x} lepiej niż gotówka
+o {x} lepiej niż najlepszy kredyt
+Wszystkie kredyty z planem: {p}
+Sposób zapłaty
+Inwestycje na koniec
+Rzecz, którą posiadasz
+Zapłacone z dochodów
+Pozostały dług
+Zostaje po kosztach kredytu
+Gotówka, raty zainwestowane
+Kredyt minus gotówka
+Wniosek
+Kredyt wygrywa w obu przypadkach
+Gotówka wygrywa w obu przypadkach
+Kredyt tylko, jeśli zaoszczędzone raty zostaną na koncie
+Kredyt tylko, jeśli zaoszczędzone raty zainwestujesz
+Zielony jest lepszy niż gotówka, czerwony gorszy. Pieniądze pobrane już z oszczędności nie są odejmowane drugi raz.
+Wszystko oprócz łącznie zapłaconej kwoty jest w dzisiejszych cenach.
+Każdy kredyt z każdym planem
+Najlepszy
+To wyniki oczekiwane, a nie gwarantowane. Wybierz liczbę, aby zobaczyć, jak bardzo jest prawdopodobna.
+Pobierz PDF
+Pobierz Excel
+# breakdown
+Ile zarobiła każda inwestycja
+Wpłacono
+Wypłacono
+Zysk
+Wartość na koniec
+Dywidendy i odsetki pozostawione w gotówce
+Podatek przy sprzedaży wszystkiego
+Przeliczenie na dzisiejsze ceny
+Razem
+„Wypłacono” obejmuje spłaty kredytu, roczny podatek i wypłacone dywidendy. W pozycji „Zysk” opłaty są już odjęte.
+# warnings
+Do zapłaty gotówką brakuje Ci {x}. Porównanie zakłada, że te pieniądze można zdobyć przy każdej opcji.
+{n}: żadna inwestycja nie ma udziału powyżej 0%, więc wyników nie można użyć.
+{n}: wpłata własna i opłaty są wyższe niż pieniądze, które masz.
+{n}: na koniec nadal masz do spłaty {x}. Kwota jest odejmowana razem z opłatą za wcześniejszą spłatę.
+{n}: leasing trwa dłużej niż porównanie, więc późniejsze płatności nie są liczone.
+# details
+Szansa, że kredyt pokona gotówkę
+Zwrot, którego kredyt potrzebuje, aby wygrać
+Zwrot, którego oczekujesz
+Nie da się określić
+Dowolny
+Nigdy nie wygra
+W czasie
+Dobre i złe scenariusze
+Inwestycje i dług
+Rok po roku
+Zaoszczędzone raty na koncie
+Zaoszczędzone raty zainwestowane
+Powyżej przerywanej linii prowadzi kredyt. Nagły skok oznacza, że zyski z inwestycji stały się wolne od podatku.
+Jeśli zaoszczędzone raty zostaną na koncie. Zacieniony obszar obejmuje 8 z 10 symulowanych wyników. Na koniec: zły {a}, środkowy {b}, dobry {c}.
+Środkowy wynik
+8 z 10 wyników
+Gotówka = 0
+Inwestycje po podatku
+Otrzymane dywidendy i odsetki: {a}. Podatek od zysków: {b}. Odsetki od kredytu: {c}.
+Miesiąc
+Rok
+Dotąd zapłacono
+Twoje inwestycje
+# how
+Jak to jest liczone
+Wzrost jest dopisywany co miesiąc po odjęciu opłat funduszu. Dywidendy i odsetki są wypłacane co miesiąc i opodatkowane podaną stawką.
+Każdy zakup ma własną datę dla zwolnienia z podatku. Najstarsze inwestycje są sprzedawane jako pierwsze.
+Symulowane wyniki powstają z prawdziwych miesięcznych stóp zwrotu światowych akcji od 1970 roku, więc zawierają też krachy. Zmienia się także długoterminowa średnia, bo nikt nie zna jej dokładnie. Wszystkie inwestycje rosną i spadają razem. To model, a nie prognoza.
+Zwrot, którego potrzebuje kredyt, jest przed opodatkowaniem i dotyczy składu tego planu.
+# messages
+Usunąć „{n}”?
+Co najmniej jedna pozycja musi zostać.
+Limit wynosi {n}.
+Dodane porównania: {n}
+Ten plik nie został zapisany w tej aplikacji.
+Wpisz liczbę od {a} do {b}.
+Wpisz liczby oddzielone ;
+Pobieranie się nie udało. Spróbuj ponownie.
+# learn
+Rodzaje kredytów
+Zobacz, jak oblicza się każdy rodzaj kredytu i co zawiera każda płatność.
+Wszystkie rodzaje kredytów
+Co to za kredyt?
+Kalkulator
+Opłaty i wcześniejsza spłata
+P = pożyczona kwota, D = pozostały dług, n = liczba pozostałych rat, i = odsetki miesięczne, A = rata, B = ostatnia rata, S = miesięczne oszczędzanie, g = roczny wzrost, m = spłacana część długu
+Umowy mogą różnić się szczegółami. Porównaj wynik z harmonogramem spłat od kredytodawcy.
+Zamknij
+Użyj tego kredytu
+Użyj w nowym porównaniu
+Pierwsza rata
+Ostatnia rata
+Odsetki łącznie
+O {x} więcej odsetek niż przy ratach równych.
+O {x} mniej odsetek niż przy ratach równych.
+Na początku rata nie pokrywa odsetek, więc dług rośnie.
+Na co idą Twoje pieniądze
+Co zawiera każda płatność
+Każda kolumna to jeden miesiąc.
+Każda kolumna to jeden rok.
+Harmonogram spłat
+Rocznie
+Miesięcznie
+Płatność
+Spłacony kapitał
+Odsetki
+Opłaty
+Oszczędzanie
+Czynsz
+Oprocentowanie dla każdego roku, oddzielone ;
+Wartość końcowa
+Na koniec kupię tę rzecz
+Miesiące tylko z odsetkami
+Wzrost raty w skali roku
+Część długu spłacana co miesiąc
+Najniższa miesięczna płatność
+Miesięczne oszczędzanie
+Oprocentowanie oszczędności
+Długość fazy oszczędzania
+Oprocentowanie po fazie oszczędzania
+# kinds
+Na początku tylko odsetki
+Raty rosnące
+Zmienne oprocentowanie
+Odsetki od pierwotnej kwoty
+Kredyt z oszczędzaniem budowlanym
+Karta kredytowa lub kredyt odnawialny
+Leasing finansowy
+Co miesiąc płacisz tę samą kwotę. Tak działa większość kredytów konsumenckich, samochodowych i mieszkaniowych.
+Odsetki liczy się od pozostałego długu. Na początku w racie jest więcej odsetek, później więcej kapitału.
+Dzielisz cenę na równe części bez odsetek. Często oferują to sklepy i dealerzy.
+Cenę dzieli się przez liczbę miesięcy. Sprawdź opłaty i zapytaj, czy nie tracisz rabatu za gotówkę.
+Co miesiąc spłacasz tę samą część kapitału, więc raty maleją.
+Płacisz stałą część kapitału i odsetki od pozostałego długu. Odsetek jest łącznie mniej, ale pierwsze raty są najwyższe.
+Płacisz małe raty i jedną dużą na końcu. To częste przy samochodach i motocyklach.
+Miesięczne raty nie spłacają dużej ostatniej raty, ale przez cały czas płacisz od niej odsetki.
+Co miesiąc płacisz tylko odsetki, a na końcu zwracasz cały kredyt.
+Odsetki są co miesiąc takie same, bo dług nie maleje. Ostatniego dnia musisz mieć całą kwotę.
+Przez pierwsze miesiące płacisz tylko odsetki. Potem zaczynają się zwykłe raty.
+Kredyt jest wtedy spłacany w krótszym czasie, więc późniejsze raty są wyższe.
+Raty zaczynają się nisko i rosną co roku. To pasuje osobom, które spodziewają się wyższych dochodów.
+Co roku rata rośnie o wybrany procent. Dług na początku maleje powoli, więc płacisz więcej odsetek.
+Oprocentowanie zależy od rynku, więc rata może rosnąć lub maleć.
+Po każdej zmianie ratę oblicza się od nowa z pozostałego długu i pozostałych miesięcy. Wpisz stawki, których się spodziewasz.
+Odsetki przez cały czas liczy się od pierwotnej kwoty, nawet gdy część jest już spłacona.
+Podawana stawka wygląda nisko, ale prawdziwy koszt jest często prawie dwa razy wyższy. Zawsze porównuj RRSO.
+Długi kredyt zabezpieczony nieruchomością. Oprocentowanie jest stałe przez kilka lat, a potem ustalane na nowo.
+Oblicza się go jak raty równe. Po okresie stałej stopy rata jest przeliczana z nowym oprocentowaniem.
+Znany głównie w Czechach, na Słowacji, w Niemczech i Austrii. Najpierw płacisz odsetki i oszczędzasz, potem oszczędności spłacają część kredytu.
+W fazie oszczędzania odsetki liczy się od całego kredytu. Resztę spłaca się potem w równych ratach z innym oprocentowaniem.
+Możesz pożyczać wielokrotnie do ustalonego limitu. Co miesiąc płacisz odsetki i małą część długu. Podobnie działa debet w koncie.
+Płatność maleje razem z długiem, więc spłata może trwać wiele lat. Wyższa najniższa płatność szybciej kończy dług.
+Płacisz za utratę wartości i odsetki. Na koniec kupujesz rzecz za wartość końcową albo ją zwracasz.
+Oblicza się go jak kredyt balonowy, w którym ostatnią ratą jest wartość końcowa. Jeśli zwrócisz rzecz, nie masz niczego na własność.
+Wynajmujesz rzecz na określony czas i zwykle ją zwracasz. Serwis lub ubezpieczenie są często w cenie.
+Czynsz ustala firma, więc nie ma odsetek ani długu do obliczenia. Na koniec nie masz niczego na własność, chyba że kupisz tę rzecz.
+# invest
+Rodzaje inwestycji
+Zobacz, jak zarabia każdy rodzaj inwestycji, ile kosztuje i jak bardzo może się wahać.
+Linia to oczekiwany przebieg przez 10 lat. Zacieniony obszar pokazuje dobre i złe wyniki, a przerywana linia wpłacone pieniądze.
+Wszystkie rodzaje inwestycji
+Co to za inwestycja?
+Rodzaj inwestycji
+Kwota na początku
+Dopłata co miesiąc
+Odsetki w skali roku
+Odsetki ponad inflację
+Roczny czynsz po kosztach
+Wzrost ceny w skali roku (straty wpisz z minusem)
+Więcej ustawień
+Podatek i inflacja
+Użyj tej inwestycji
+V = wartość na koniec, K = kwota na początku, t = lata, c = odsetki, j = podatek od odsetek i dywidend, g = wzrost ceny, f = roczna opłata, d = dywidenda, p = inflacja, R = czynsz
+Pierwsze liczby to ostrożne szacunki na podstawie długiej historii, a nie prognoza. Zastąp je własnymi.
+Roczny zwrot po kosztach i podatku
+Wartość w dzisiejszych cenach
+Szansa, że skończysz z mniejszą kwotą niż wpłacona
+Z czego składa się wartość
+Twoje wpłaty
+Wzrost ceny
+Dywidendy, odsetki lub czynsz
+Dokąd idzie zysk
+Zostaje Tobie
+Podatek
+Wartość rok po roku
+Dotąd stracone na opłatach
+Dotąd stracone na podatku
+Zacieniony obszar obejmuje 8 z 10 symulowanych wyników. Na koniec: zły {a}, środkowy {b}, dobry {c}.
+Ryzyko
+niskie
+średnie
+wysokie
+bardzo wysokie
+# invkinds
+Konto oszczędnościowe
+Lokata terminowa
+Obligacja państwowa lub firmowa
+Obligacja indeksowana inflacją
+Fundusz obligacji
+Fundusz mieszany
+ETF na akcje światowe
+ETF dywidendowy
+Akcje jednej firmy
+Fundusz nieruchomości
+Mieszkanie na wynajem
+Złoto
+Kryptowaluta
+Pożyczki społecznościowe (P2P)
+Pieniądze leżą w banku i zarabiają odsetki. Zwykle możesz je wypłacić w każdej chwili.
+Odsetki są dopisywane co miesiąc i same dalej zarabiają. Stawka może się zmienić i często jest niższa niż inflacja.
+Pożyczasz bankowi pieniądze na określony czas przy stałej stawce.
+Oblicza się ją jak konto oszczędnościowe ze stałą stawką. Wcześniejsza wypłata zwykle kosztuje utratę odsetek.
+Pożyczasz pieniądze państwu lub firmie. Otrzymujesz odsetki, a na końcu zwrot pieniędzy.
+Odsetki są Ci wypłacane, więc same dalej nie zarabiają. Jeśli emitent upadnie, możesz stracić pieniądze.
+Obligacja, której odsetki podążają za inflacją, czasem z małą premią.
+Co roku dostajesz inflację i premię. Chroni wartość pieniędzy, ale przy niskiej inflacji zarabia niewiele.
+Fundusz, który ma wiele obligacji naraz.
+Jego cena spada, gdy rosną stopy procentowe, więc może przez pewien czas tracić. Roczna opłata jest pobierana z ceny.
+Fundusz, który łączy dla Ciebie akcje i obligacje.
+Waha się mniej niż same akcje. Sprawdź roczną opłatę, bo takie fundusze często pobierają około 1,5%.
+Jeden fundusz z akcjami wielu firm z całego świata.
+Dywidendy zostają w funduszu i podnoszą jego cenę. Akcje zarabiały w długim okresie więcej niż obligacje, ale mogą stracić ponad połowę wartości.
+Fundusz firm, które regularnie wypłacają Ci część zysku.
+Zarabiasz na cenie i na dywidendach. Dywidendy są zwykle opodatkowane za każdym razem, co spowalnia wzrost.
+Wybierasz jedną firmę i masz jej małą część.
+Większość pojedynczych akcji zarobiła mniej niż bezpieczne bony skarbowe, bo większość zysku daje kilku wielkich zwycięzców.
+Fundusz, który ma budynki lub udziały w firmach nieruchomościowych.
+Zarabiasz na czynszach i zmianie ceny. Niektóre fundusze pozwalają sprzedać tylko w określone dni.
+Kupujesz mieszkanie i zarabiasz na czynszu.
+Wpisz czynsz po naprawach, pustych miesiącach i opłatach. Te koszty często zabierają od 1,5 do 2 punktów procentowych rocznej rentowności.
+Metal, który ludzie kupują, by chronić pieniądze.
+Złoto nie daje odsetek, więc zarabiasz tylko, gdy rośnie jego cena. Sprzedawcy pobierają marżę przy kupnie i sprzedaży.
+Cyfrowe monety, na przykład bitcoin.
+Zarabiasz tylko, gdy cena rośnie. Bitcoin już tracił ponad 70% w ciągu kilku lat, więc inwestuj tylko tyle, ile możesz stracić.
+Pożyczasz pieniądze ludziom lub firmom przez stronę internetową.
+Oferowane odsetki wyglądają wysoko, ale części pożyczek nikt nie spłaca. Wpisz oczekiwane straty jako ujemny wzrost.
+# net
+Majątek netto
+Majątek netto na koniec
+Majątek netto to Twoje inwestycje, oszczędności i wartość rzeczy minus dług.
+Każda opcja zakłada te same pieniądze co miesiąc, więc porównanie jest uczciwe.
+Majątek netto w czasie
+Pieniądze, których nie wydasz na raty,
+zostają na koncie
+są inwestowane
+{n}: będziesz mieć o {x} więcej niż przy zapłacie gotówką.
+Płacąc gotówką, będziesz mieć o {x} więcej niż z najlepszym kredytem.
+Przy drugim wyborze powyżej wygrywa to samo.
+Przy drugim wyborze powyżej wygrywa: {n}.
+{n} pokonuje gotówkę w około {a} na 100 symulowanych scenariuszy.
+Pokaż dobre i złe scenariusze dla: {n}
+Wybierz nazwę, aby pokazać lub ukryć jej linię. Możesz pokazać do 4.
+Pokaż szczegóły
+# country
+Podatki
+Kraj, w którym płacisz podatki
+Inny kraj lub własne zasady
+Zyski wolne od podatku w roku (0 = brak)
+Dywidendy są opodatkowane stawką {a}, a odsetki {b}. Możesz to zmienić przy każdej inwestycji.
+Sprawdzono w grudniu 2026. Zasady zmieniają się co roku.
+Źródło
+Prawdziwe zasady w tym kraju są bardziej złożone, na przykład stawki rosną z dochodem. Traktuj wynik jako przybliżony.
+W Holandii podatek zależy od łącznej wartości majątku. Podatek nie jest wpisany, bo około pierwszych 60 000 € na osobę jest zwolnione. Powyżej tej kwoty wpisz własny szacunek.
+# history
+Znane inwestycje
+Zobacz, jak naprawdę radziły sobie znane inwestycje rok po roku.
+Przeszłość nie jest prognozą. Zwroty są w dolarach amerykańskich, więc w Twojej walucie wynik byłby inny.
+Początek w roku
+Jak rosło 100
+Od
+Średnio w roku
+Najlepszy rok
+Najgorszy rok
+Lata ze stratą
+Źródła
+Znana inwestycja, za którą podąża w historii
+Wybierz automatycznie
+W prawdziwej historii
+Wykres pokazuje każdy miesiąc startu. Powyżej zera kredyt wygrałby z gotówką.
+Kredyt wygrałby z gotówką w około {a} miesięcy startu.
+Najlepszy początek: {a} ({x}). Najgorszy początek: {b} ({y}).
+W tym planie nie ma inwestycji o znanej historii lub porównanie jest zbyt długie.
+Duże firmy z krajów rozwiniętych
+500 dużych firm z USA
+100 dużych firm z amerykańskiej giełdy Nasdaq, bez dywidend
+Firmy z krajów takich jak Chiny, Indie i Tajwan
+Duże firmy z Europy, Japonii i Australii
+Amerykańskie obligacje państwowe i firmowe
+Krótkoterminowy dług rządu USA, podobny do oszczędzania
+Cena złota
+Ceny domów w USA, bez czynszu
+Cena bitcoina, od 2014 roku
+# front
+Szybka odpowiedź
+Zakładamy, że masz całą cenę w gotówce. Prawdziwy koszt obejmuje opłatę przygotowawczą i utracony rabat za gotówkę.
+Otwórz pełne porównanie
+Bezpieczne oszczędzanie, odsetki w skali roku
+Weź kredyt
+Kredyt naprawdę kosztuje {a} rocznie, a bezpieczne oszczędzanie daje po podatku tylko {b}. Płacąc gotówką, wyjdziesz lepiej o {x}, bez żadnego zakładu.
+Kredyt naprawdę kosztuje tylko {a} rocznie, a bezpieczne oszczędzanie daje po podatku {b}. Zostaw pieniądze na oszczędnościach, a wyjdziesz lepiej o {x}, bez żadnego zakładu.
+Kredyt naprawdę kosztuje {a} rocznie, a bezpieczne oszczędzanie daje po podatku {b}. To prawie to samo, więc zapłata gotówką jest prostsza.
+A co z akcjami?
+Możesz zarobić więcej, ale zakładasz się za pożyczone pieniądze. W prawdziwej historii skończyło się to gorzej niż płatność gotówką w około {a} miesięcy startu. Najgorszy start to {y}: {x}.
+Co jest ważniejsze
+Sama rzecz straci na wartości {x}. To około {n} razy więcej niż wybór między kredytem a gotówką.
+Sama rzecz straci na wartości {x}.
+Odłóż pieniądze na nagłe sytuacje. Raty trzeba płacić nawet po utracie dochodu.
+Jeśli inwestycje będą rosły tak, jak wpisano:
+# why
+Jak to obliczono?
+Krok
+Obliczenie
+Wynik
+Pożyczona kwota
+Miesięczna stopa procentowa
+Raty
+Duże płatności
+Roczny koszt to stopa, przy której wszystkie płatności przeliczone na wartość w dniu zakupu są równe otrzymanym pieniądzom.
+Cena przy płatności gotówką
+Otrzymane pieniądze
+Sprawdzenie
+Wartość w pierwszym dniu
+Wszystkie płatności ({n})
+Odsetki liczy się co miesiąc. Tabela sumuje je dla każdego roku.
+Różnica
+Bezpieczne oszczędności po podatku
+Odsetki są dopisywane i opodatkowane co miesiąc. Z wartości końcowej ustalamy stały wzrost w skali roku.
+Oprocentowanie oszczędności, przy którym jest remis
+Próbujemy różnych stóp zwrotu, aż kredyt i gotówka dadzą ten sam majątek netto.
+W porównaniu z wyborem między kredytem a gotówką
+Sprzedaż za mniej
+Zgodnie z wpisaną ceną
+Sprzedaż za więcej
+To majątek netto na końcu z kredytem minus majątek netto przy płatności gotówką.
+Zainwestowane na początku
+Zaoszczędzone raty
+Co miesiąc: najwyższa płatność ze wszystkich opcji minus płatność tej opcji
+Zysk z zaoszczędzonych rat
+wraz z opłatą za wcześniejszą spłatę {x}
+Inwestycje
+Dla każdego planu inwestycyjnego widzisz najlepszy sposób płatności oraz najlepszy kredyt minus gotówkę.
+Majątek netto to inwestycje i oszczędności po odjęciu długu plus cena sprzedaży rzeczy.
+Miesiąc po miesiącu liczymy, ile zostaje po ratach i kosztach życia.
+po spadku światowych akcji o {x}
+Na początku
+Każda inwestycja dodaje swój udział × (wzrost + dywidendy lub odsetki − opłata).
+Utworzyliśmy losowe przyszłości ({n}) z prawdziwych miesięcznych stóp zwrotu światowych akcji od 1970 roku, więc zawierają prawdziwe krachy. Długoterminowa średnia jest niepewna, dlatego każda przyszłość ma własną. Potem liczymy, jak często kredyt kończy lepiej.
+Utworzyliśmy losowe przyszłości ({n}) z prawdziwych miesięcznych stóp zwrotu światowych akcji od 1970 roku, więc zawierają prawdziwe krachy. Długoterminowa średnia jest niepewna, dlatego każda przyszłość ma własną. Potem liczymy, jak często kończysz z mniejszą kwotą niż wpłacona.
+Kredyt kończy lepiej
+Zły wynik (1 na 10 jest gorszy)
+Dobry wynik (1 na 10 jest lepszy)
+Mniej, niż wpłacono
+Stopa zwrotu
+Dla każdego miesiąca startu powtarzamy całe obliczenie ze stopami zwrotu, które naprawdę potem nastąpiły.
+Miesiące startu, w których kredyt wypadł gorzej
+Osobne okresy, które się nie nakładają
+Rok od
+Stopa zwrotu w dolarach amerykańskich
+Dolar amerykański wobec {c}
+Stopa zwrotu w {c}
+Najgorszy start
+Najlepszy start
+Mnożymy stopy zwrotu ze wszystkich lat i znajdujemy stały roczny wzrost, który daje ten sam wynik.
+To stały roczny wzrost, który prowadzi od Twoich wpłat do tej samej wartości końcowej.
+Zysk przed opłatami i podatkiem
+Stopy zwrotu akcji, złota i bitcoina są przeliczone z dolarów amerykańskich na {c}. Obligacje i nieruchomości nie, bo zwykle kupuje się je w swoim kraju.
+Przeszłość nie jest prognozą.
+Wpisz oprocentowanie, które bank płaci od całej kwoty. Wiele banków daje wysoką stawkę tylko do pewnego limitu.
+Weź kredyt tylko wtedy, gdy Twoje oszczędności dają więcej niż {x} rocznie
+Kredyt naprawdę kosztuje {a} rocznie. Podane wyżej oprocentowanie oszczędności uwzględnia już podatek od odsetek. Wpisz własną stawkę, aby dostać jasną odpowiedź.
+Kredyt opłaciłby się, gdyby Twoje oszczędności dawały więcej niż {x} rocznie przed podatkiem.
+Zależnie od ceny sprzedaży może to być od {a} do {b}.
+Osobne okresy tej długości od {y}: tylko {n}. Traktuj to więc jako przybliżoną wskazówkę.
+Nie wpisano oprocentowania oszczędności, więc przyjęto {x}. Możesz je zmienić w planach inwestycyjnych.
+miesięcy
+Cena sprzedaży może się różnić o
+Jeśli rzecz sprzeda się taniej lub drożej
+Nikt nie zna dokładnie przyszłej ceny, więc sprawdź, czy odpowiedź nadal jest ta sama.
+Najlepszy wybór jest taki sam we wszystkich trzech przypadkach.
+Najlepszy wybór zależy od ceny sprzedaży, więc zachowaj ostrożność.
+Jeśli stracisz dochód
+Raty i koszty życia trzeba by wtedy płacić z inwestycji i zaoszczędzonych rat. Na jak długo by wystarczyły?
+Dochód kończy się w miesiącu numer
+Na jak długo
+Światowe akcje tuż przed tym spadają o
+Koszty życia miesięcznie
+Dostępne pieniądze
+Zostaje
+Wystarczy
+Wystarczy na {a} z {b} miesięcy
+Każda inwestycja spada zgodnie ze swoją zmiennością, a oszczędności nie spadają. Podatek od sprzedaży jest już odjęty, a pozostały dług nie.
+Koszty życia
+Przy tych oszczędnościach kredyt się opłaca, jeśli jego oprocentowanie jest niższe niż {x} rocznie.
+Przy tych oszczędnościach kredyt nie opłaciłby się nawet z oprocentowaniem 0%, z powodu opłaty lub utraconego rabatu.
+Przy jakim oprocentowaniu kredyt by się opłacił
+Poniżej tego oprocentowania kredyt kończy lepiej niż płatność gotówką, przy planie wybranym powyżej.
+Oprocentowanie teraz
+Opłaca się poniżej
+Nawet nie przy 0%
+Jeśli kredyt ma kilka stawek, liczymy jedną stawkę na cały okres. Opłaty i utracony rabat są uwzględnione. Jeśli plan zawiera akcje, wynik zależy od ich wzrostu.
+Próbujemy różnego oprocentowania, aż kredyt i gotówka dadzą ten sam majątek netto.

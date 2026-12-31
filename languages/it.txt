@@ -1,0 +1,530 @@
+# general
+Prestito o contanti
+Confronta i prestiti con il pagamento in contanti
+Lingua
+Apri un file
+Salva in un file
+Confronti
+Nuovo confronto
+Apri
+Modifica
+Duplica
+Rimuovi
+Fatto
+Avanti
+copia
+# home
+Scopri se conviene pagare in contanti oppure prendere un prestito e investire i tuoi soldi.
+In grassetto c’è il modo migliore di pagare.
+Nulla viene salvato o inviato. I tuoi numeri spariscono quando chiudi la pagina, quindi salvali in un file.
+Sono stime, non consulenza finanziaria. Verifica da te le regole fiscali e le offerte di prestito.
+Prestiti: {n}
+Piani: {n}
+tutti i piani
+{a} piani su {b}
+# tabs
+Acquisto
+Prestiti
+Piani di investimento
+Risultati
+Dettagli
+# purchase
+Cosa compri
+Nome
+Valuta
+Prezzo
+Sconto per pagamento in contanti
+Soldi che hai adesso
+Valore del bene alla fine
+Durata del confronto
+anni
+Regole
+Le rate si pagano con
+Il mio reddito mensile
+Gli investimenti (ogni mese se ne vende una parte)
+Una grande rata finale, il riscatto del leasing o il rimborso anticipato si pagano prima con gli investimenti.
+Tasse sui guadagni degli investimenti
+Guadagni esenti da tasse dopo (0 = mai)
+Guadagni esenti se le vendite annue non superano (0 = nessuna regola)
+Inflazione annua
+Mostra i risultati ai prezzi di oggi
+Le regole fiscali cambiano da paese a paese. Inserisci quelle che valgono per te.
+# loans
+Aggiungi un prestito
+Prestito
+Tipo di prestito
+Rate fisse
+Rate a tasso 0%
+Rate decrescenti
+Prestito con maxi rata finale
+Solo interessi, capitale alla fine
+Mutuo
+Leasing operativo
+primo mese
+Totale pagato
+TAEG
+TAEG con lo sconto perso
+Interesse annuo
+Durata
+Anticipo
+Rata finale
+Tasso fisso per
+Tasso dopo quel periodo
+Detrai gli interessi dalle tasse
+Parte degli interessi che recuperi con le tasse
+Massimo di interessi detraibili all’anno (0 = nessun limite)
+Prezzo con questo prestito (0 = uguale)
+Rimborsa tutto in anticipo dopo il mese numero (0 = no)
+Costo del rimborso anticipato
+Spese di apertura
+Spese mensili o assicurazione
+Pagamento mensile
+Primo pagamento
+Prezzo di riscatto alla fine (0 = restituzione)
+# plans
+Nuovo piano
+Piano
+oppure parti da un esempio
+Scegli
+atteso all’anno
+Investimento
+Aggiungi un investimento
+Rimuovi questo investimento
+Quota dei soldi
+Crescita del prezzo all’anno
+Dividendo o interesse all’anno
+Tasse su dividendi e interessi
+Cosa succede a dividendi e interessi
+Reinvesti
+Tieni in contanti
+Usa per la rata del prestito
+Costo annuo del fondo
+Costo di acquisto
+Oscillazioni annue (volatilità)
+La tua crescita per ogni anno, separata da ;
+Vale l’esenzione fiscale della scheda Acquisto
+Le quote sommano a {n}.
+Saranno riportate al 100%.
+Assegna ad almeno un investimento una quota superiore allo 0%.
+# examples
+Esempio: moto
+Prestito bancario
+Concessionario 0%
+Prestito con maxi rata
+Solo risparmio
+Bilanciato
+Azioni mondiali
+Dividendi
+ETF azioni mondiali
+ETF a dividendo
+Conto di risparmio
+# results
+Scelta migliore
+Se le rate risparmiate restano sul conto
+Se investi le rate risparmiate
+Chi paga in contanti lascia le rate sul conto.
+Chi paga in contanti investe ogni mese la stessa somma.
+Contanti
+Paga in contanti
+{x} meglio dei contanti
+{x} meglio del prestito migliore
+Tutti i prestiti con il piano: {p}
+Modo di pagare
+Investimenti alla fine
+Bene che possiedi
+Pagato con il reddito
+Debito residuo
+Resta dopo i costi del prestito
+Contanti, rate investite
+Prestito meno contanti
+Conclusione
+Il prestito vince in entrambi i casi
+I contanti vincono in entrambi i casi
+Prestito solo se le rate risparmiate restano sul conto
+Prestito solo se investi le rate risparmiate
+Verde è meglio dei contanti, rosso è peggio. I soldi già presi dai tuoi risparmi non vengono sottratti una seconda volta.
+Tutto è ai prezzi di oggi, tranne il totale pagato.
+Ogni prestito con ogni piano
+Migliore
+Sono risultati attesi, non garantiti. Scegli un numero per vedere quanto è probabile.
+Scarica PDF
+Scarica Excel
+# breakdown
+Quanto ha reso ogni investimento
+Versato
+Prelevato
+Guadagnato
+Valore alla fine
+Dividendi e interessi tenuti in contanti
+Tasse sulla vendita di tutto
+Adeguamento ai prezzi di oggi
+Totale
+«Prelevato» comprende i pagamenti del prestito, le tasse annuali e i dividendi incassati. In «Guadagnato» i costi sono già sottratti.
+# warnings
+Ti mancano {x} per pagare in contanti. Il confronto suppone che tu possa trovare questi soldi con ogni opzione.
+{n}: nessun investimento ha una quota superiore allo 0%, quindi i risultati non sono utilizzabili.
+{n}: anticipo e spese superano i soldi che hai.
+{n}: alla fine devi ancora {x}. La somma viene sottratta insieme al costo del rimborso anticipato.
+{n}: il leasing dura più del confronto, quindi i pagamenti successivi non sono contati.
+# details
+Probabilità che il prestito batta i contanti
+Rendimento che serve al prestito per vincere
+Rendimento che ti aspetti
+Non chiaro
+Qualsiasi
+Non vince mai
+Nel tempo
+Esiti buoni e cattivi
+Investimenti e debito
+Anno per anno
+Rate risparmiate sul conto
+Rate risparmiate investite
+Sopra la linea tratteggiata è in vantaggio il prestito. Un salto improvviso significa che i guadagni sono diventati esenti da tasse.
+Se le rate risparmiate restano sul conto. L’area colorata contiene 8 risultati simulati su 10. Alla fine: cattivo {a}, medio {b}, buono {c}.
+Risultato medio
+8 risultati su 10
+Contanti = 0
+Investimenti dopo le tasse
+Dividendi e interessi ricevuti: {a}. Tasse sui guadagni: {b}. Interessi del prestito: {c}.
+Mese
+Anno
+Pagato finora
+I tuoi investimenti
+# how
+Come si calcola
+La crescita si aggiunge ogni mese, dopo i costi del fondo. Dividendi e interessi sono pagati ogni mese e tassati all’aliquota che inserisci.
+Ogni acquisto ha la propria data per l’esenzione fiscale. Gli investimenti più vecchi si vendono per primi.
+I risultati simulati sono composti da rendimenti mensili reali delle azioni mondiali dal 1970, quindi comprendono i crolli. Cambia anche la media di lungo periodo, perché nessuno la conosce esattamente. Tutti gli investimenti salgono e scendono insieme. È un modello, non una previsione.
+Il rendimento che serve al prestito è prima delle tasse e vale per la composizione di questo piano.
+# messages
+Rimuovere «{n}»?
+Deve restarne almeno uno.
+Il limite è {n}.
+Confronti aggiunti: {n}
+Questo file non è stato salvato da questa app.
+Inserisci un numero da {a} a {b}.
+Inserisci numeri separati da ;
+Il download non è riuscito. Riprova.
+# learn
+Tipi di prestito
+Guarda come si calcola ogni tipo di prestito e cosa contiene ogni pagamento.
+Tutti i tipi di prestito
+Che tipo di prestito è?
+Calcolatore
+Spese e rimborso anticipato
+P = somma prestata, D = debito residuo, n = numero di rate rimanenti, i = interesse mensile, A = rata, B = rata finale, S = risparmio mensile, g = aumento annuo, m = parte del debito rimborsata
+I contratti possono differire nei dettagli. Confronta il risultato con il piano di rimborso del finanziatore.
+Chiudi
+Usa questo prestito
+Usa in un nuovo confronto
+Prima rata
+Ultima rata
+Interessi totali
+{x} di interessi in più rispetto alle rate fisse.
+{x} di interessi in meno rispetto alle rate fisse.
+All’inizio la rata non copre gli interessi, quindi il debito cresce.
+Dove vanno i tuoi soldi
+Cosa contiene ogni pagamento
+Ogni colonna è un mese.
+Ogni colonna è un anno.
+Piano di rimborso
+Per anno
+Per mese
+Pagamento
+Capitale rimborsato
+Interessi
+Spese
+Risparmio
+Canone
+Interesse per ogni anno, separato da ;
+Valore residuo alla fine
+Alla fine comprerò il bene
+Mesi con soli interessi
+Aumento della rata all’anno
+Parte del debito rimborsata ogni mese
+Pagamento mensile minimo
+Risparmio mensile
+Interesse sul risparmio
+Durata della fase di risparmio
+Interesse dopo la fase di risparmio
+# kinds
+All’inizio solo interessi
+Rate crescenti
+Tasso variabile
+Interessi sulla somma iniziale
+Prestito di risparmio edilizio
+Carta di credito o credito revolving
+Leasing finanziario
+Paghi la stessa somma ogni mese. Così funziona la maggior parte dei prestiti personali, auto e mutui.
+Gli interessi si calcolano sul debito residuo. All’inizio la rata contiene più interessi, poi più capitale.
+Dividi il prezzo in parti uguali senza interessi. Lo offrono spesso negozi e concessionari.
+Il prezzo si divide per il numero di mesi. Controlla le spese e chiedi se perdi uno sconto per i contanti.
+Rimborsi la stessa parte di capitale ogni mese, quindi le rate diminuiscono.
+Paghi una parte fissa di capitale più gli interessi sul debito residuo. Gli interessi totali sono minori, ma le prime rate sono le più alte.
+Paghi rate piccole e una grande somma alla fine. È comune per auto e moto.
+Le rate mensili non rimborsano la rata finale, ma su di essa paghi interessi per tutto il tempo.
+Ogni mese paghi solo gli interessi e alla fine restituisci tutto il prestito.
+Gli interessi sono uguali ogni mese perché il debito non scende. L’ultimo giorno ti serve l’intera somma.
+Nei primi mesi paghi solo gli interessi. Poi iniziano le rate normali.
+Il prestito si rimborsa poi in meno mesi, quindi le rate successive sono più alte.
+Le rate partono basse e salgono ogni anno. Va bene per chi si aspetta un reddito più alto.
+Ogni anno la rata sale della percentuale scelta. All’inizio il debito scende lentamente, quindi paghi più interessi.
+Il tasso segue il mercato, quindi la rata può salire o scendere.
+Dopo ogni variazione la rata si ricalcola in base al debito e ai mesi rimanenti. Inserisci i tassi che ti aspetti.
+Gli interessi si calcolano sempre sulla somma iniziale, anche dopo che ne hai rimborsato una parte.
+Il tasso pubblicizzato sembra basso, ma il costo reale è spesso quasi il doppio. Confronta sempre il TAEG.
+Un prestito lungo garantito da una casa. Il tasso è fisso per alcuni anni e poi viene fissato di nuovo.
+Si calcola come le rate fisse. Dopo il periodo fisso la rata si ricalcola con il nuovo tasso.
+Noto soprattutto in Cechia, Slovacchia, Germania e Austria. Prima paghi gli interessi e risparmi, poi i risparmi rimborsano parte del prestito.
+Nella fase di risparmio gli interessi si calcolano su tutto il prestito. Il resto si rimborsa poi in rate fisse a un altro tasso.
+Puoi prendere in prestito più volte fino a un limite. Ogni mese paghi interessi e una piccola parte del debito. Lo scoperto di conto è simile.
+Il pagamento scende insieme al debito, quindi il rimborso può durare molti anni. Un minimo più alto chiude prima il debito.
+Paghi la perdita di valore e gli interessi. Alla fine compri il bene al valore residuo o lo restituisci.
+Si calcola come un prestito con maxi rata pari al valore residuo. Se restituisci il bene, non possiedi nulla.
+Noleggi il bene per un tempo fisso e di solito lo restituisci. Spesso sono inclusi manutenzione o assicurazione.
+Il canone lo decide la società, quindi non ci sono interessi o debiti da calcolare. Alla fine non possiedi nulla, a meno che non compri il bene.
+# invest
+Tipi di investimento
+Guarda come guadagna ogni tipo di investimento, quanto costa e quanto può oscillare.
+La linea è l’andamento atteso in 10 anni. L’area colorata mostra esiti buoni e cattivi, la linea tratteggiata i soldi versati.
+Tutti i tipi di investimento
+Che tipo di investimento è?
+Tipo di investimento
+Somma all’inizio
+Aggiungi ogni mese
+Interesse all’anno
+Interesse oltre l’inflazione
+Affitto all’anno dopo i costi
+Crescita del prezzo all’anno (perdite con il segno meno)
+Altre impostazioni
+Tasse e inflazione
+Usa questo investimento
+V = valore alla fine, K = somma all’inizio, t = anni, c = interesse, j = tasse su interessi e dividendi, g = crescita del prezzo, f = costo annuo, d = dividendo, p = inflazione, R = affitto
+I primi numeri sono stime prudenti basate sulla storia di lungo periodo, non una previsione. Sostituiscili con i tuoi.
+Rendimento annuo dopo costi e tasse
+Valore ai prezzi di oggi
+Probabilità di finire con meno di quanto versato
+Di cosa è fatto il valore
+I tuoi versamenti
+Crescita del prezzo
+Dividendi, interessi o affitto
+Dove vanno i guadagni
+Resta a te
+Tasse
+Valore anno per anno
+Perso in costi finora
+Perso in tasse finora
+L’area colorata contiene 8 risultati simulati su 10. Alla fine: cattivo {a}, medio {b}, buono {c}.
+Rischio
+basso
+medio
+alto
+molto alto
+# invkinds
+Conto di risparmio
+Deposito vincolato
+Obbligazione statale o aziendale
+Obbligazione legata all’inflazione
+Fondo obbligazionario
+Fondo misto
+ETF azioni mondiali
+ETF a dividendo
+Azioni di una sola azienda
+Fondo immobiliare
+Appartamento da affittare
+Oro
+Criptovaluta
+Prestiti tra privati (P2P)
+I tuoi soldi restano in banca e guadagnano interessi. Di solito puoi prelevarli in qualsiasi momento.
+Gli interessi si aggiungono ogni mese e generano altri interessi. Il tasso può cambiare e spesso resta sotto l’inflazione.
+Presti soldi alla banca per un tempo fisso a un tasso fisso.
+Si calcola come un conto di risparmio a tasso fisso. Ritirare prima i soldi di solito ti costa interessi.
+Presti soldi a uno Stato o a un’azienda. Ricevi interessi e alla fine riavi i soldi.
+Gli interessi ti vengono pagati, quindi non generano altri interessi da soli. Se l’emittente fallisce, puoi perdere soldi.
+Un’obbligazione il cui interesse segue l’inflazione, a volte con un piccolo bonus.
+Ogni anno ricevi l’inflazione più il bonus. Protegge il valore dei soldi, ma rende poco quando l’inflazione è bassa.
+Un fondo che possiede molte obbligazioni insieme.
+Il suo prezzo scende quando i tassi salgono, quindi può perdere valore per un periodo. Il costo annuo si toglie dal prezzo.
+Un fondo che combina per te azioni e obbligazioni.
+Oscilla meno delle sole azioni. Controlla il costo annuo, perché questi fondi chiedono spesso circa l’1,5%.
+Un solo fondo con azioni di molte aziende di tutto il mondo.
+I dividendi restano nel fondo e ne alzano il prezzo. Le azioni hanno reso più delle obbligazioni nel lungo periodo, ma possono perdere oltre metà del valore.
+Un fondo di aziende che ti pagano regolarmente parte degli utili.
+Guadagni dal prezzo e dai dividendi. I dividendi sono di solito tassati ogni volta, e questo rallenta la crescita.
+Scegli un’azienda e ne possiedi una piccola parte.
+La maggior parte delle singole azioni ha reso meno dei titoli di Stato sicuri, perché pochi grandi vincitori fanno quasi tutto il guadagno.
+Un fondo che possiede edifici o quote di società immobiliari.
+Guadagni dagli affitti e dalle variazioni di prezzo. Alcuni fondi permettono di vendere solo in certi giorni.
+Compri un appartamento e guadagni dall’affitto.
+Inserisci l’affitto dopo riparazioni, mesi vuoti e spese. Questi costi tolgono spesso da 1,5 a 2 punti percentuali al rendimento annuo.
+Un metallo che si compra per proteggere i propri soldi.
+L’oro non paga interessi, quindi guadagni solo se il prezzo sale. I venditori chiedono un margine quando compri e quando vendi.
+Monete digitali come il bitcoin.
+Guadagni solo se il prezzo sale. Il bitcoin ha già perso oltre il 70% in pochi anni, quindi investi solo ciò che puoi perdere.
+Presti soldi a persone o aziende tramite un sito web.
+L’interesse offerto sembra alto, ma alcuni prestiti non vengono mai rimborsati. Inserisci le perdite attese come crescita negativa.
+# net
+Patrimonio netto
+Patrimonio netto alla fine
+Il patrimonio netto è dato da investimenti, risparmi e valore del bene, meno il debito.
+Ogni opzione usa gli stessi soldi ogni mese, quindi il confronto è equo.
+Patrimonio netto nel tempo
+I soldi che non spendi in rate
+restano sul conto
+vengono investiti
+{n}: avrai {x} in più rispetto ai contanti.
+Pagando in contanti avrai {x} in più rispetto al prestito migliore.
+Con l’altra scelta qui sopra il vincitore è lo stesso.
+Con l’altra scelta qui sopra vince: {n}.
+{n} batte i contanti in circa {a} futuri simulati su 100.
+Mostra esiti buoni e cattivi per: {n}
+Scegli un nome per mostrare o nascondere la sua linea. Puoi mostrarne fino a 4.
+Mostra dettagli
+# country
+Tasse
+Paese in cui paghi le tasse
+Altro paese o regole proprie
+Guadagni esenti all’anno (0 = nessuno)
+I dividendi sono tassati al {a} e gli interessi al {b}. Puoi cambiarlo per ogni investimento.
+Controllato a dicembre 2026. Le regole cambiano ogni anno.
+Fonte
+Le regole reali di questo paese sono più complesse, per esempio con aliquote che salgono con il reddito. Considera il risultato approssimativo.
+Nei Paesi Bassi le tasse dipendono dal valore totale del patrimonio. Non è inserita nessuna tassa, perché circa i primi 60.000 € a persona sono esenti. Oltre questa somma inserisci una tua stima.
+# history
+Investimenti noti
+Guarda come sono andati davvero gli investimenti più noti, anno per anno.
+Il passato non è una previsione. I rendimenti sono in dollari, quindi nella tua valuta il risultato sarebbe stato diverso.
+Inizio nel
+Come sono cresciuti 100
+Dal
+Media all’anno
+Anno migliore
+Anno peggiore
+Anni in perdita
+Fonti
+Investimento noto che segue nella storia
+Scegli automaticamente
+Nella storia reale
+Il grafico mostra ogni mese di partenza. Sopra lo zero, il prestito avrebbe battuto i contanti.
+Il prestito avrebbe battuto i contanti in circa il {a} dei mesi di partenza.
+Inizio migliore: {a} ({x}). Inizio peggiore: {b} ({y}).
+Questo piano non ha investimenti con una storia nota, oppure il confronto è troppo lungo.
+Grandi aziende dei paesi sviluppati
+500 grandi aziende USA
+100 grandi aziende della borsa USA Nasdaq, senza dividendi
+Aziende di paesi come Cina, India e Taiwan
+Grandi aziende di Europa, Giappone e Australia
+Obbligazioni statali e aziendali USA
+Debito USA a breve termine, simile al risparmio
+Prezzo dell’oro
+Prezzi delle case negli USA, senza affitto
+Prezzo del bitcoin, dal 2014
+# front
+Risposta rapida
+Si suppone che tu abbia tutto il prezzo in contanti. Il costo reale comprende le spese di apertura e lo sconto perso.
+Apri il confronto completo
+Risparmio sicuro, interesse all’anno
+Prendi il prestito
+Il prestito costa in realtà {a} all’anno, ma un risparmio sicuro rende solo {b} dopo le tasse. Pagando in contanti avrai {x} in più, senza scommesse.
+Il prestito costa in realtà solo {a} all’anno e un risparmio sicuro rende {b} dopo le tasse. Lascia i soldi nel risparmio e avrai {x} in più, senza scommesse.
+Il prestito costa in realtà {a} all’anno e un risparmio sicuro rende {b} dopo le tasse. È quasi uguale, quindi pagare in contanti è più semplice.
+E con le azioni?
+Potresti guadagnare di più, ma scommetteresti con denaro preso in prestito. Nella storia reale è finita peggio del pagamento in contanti in circa il {a} dei mesi di partenza. La partenza peggiore è stata {y}: {x}.
+Cosa conta di più
+Il bene stesso perde {x} di valore. È circa {n} volte più della scelta tra prestito e contanti.
+Il bene stesso perde {x} di valore.
+Tieni da parte dei soldi per le emergenze. Le rate vanno pagate anche se perdi il reddito.
+Se gli investimenti crescono come hai inserito:
+# why
+Come è stato calcolato?
+Passo
+Calcolo
+Risultato
+Importo del prestito
+Tasso d’interesse mensile
+Rate
+Pagamenti grandi
+Il costo annuo è il tasso al quale tutti i pagamenti, convertiti al valore del giorno di acquisto, sono pari al denaro ricevuto.
+Prezzo in contanti
+Denaro ricevuto
+Verifica
+Valore nel primo giorno
+Tutti i {n} pagamenti
+Gli interessi si calcolano ogni mese. Questa tabella li somma per ogni anno.
+Differenza
+Risparmio sicuro dopo le tasse
+Gli interessi vengono accreditati e tassati ogni mese. Dal valore finale troviamo la crescita costante all’anno.
+Tasso di risparmio che pareggia le opzioni
+Proviamo rendimenti diversi finché prestito e contanti finiscono con lo stesso patrimonio netto.
+Rispetto alla scelta tra prestito e contanti
+Venduto a meno
+Come inserito
+Venduto a più
+È il patrimonio netto finale con il prestito meno il patrimonio netto pagando in contanti.
+Investito all’inizio
+Rate risparmiate
+Ogni mese: il pagamento più alto tra tutte le opzioni meno quello di questa opzione
+Guadagnato sulle rate risparmiate
+inclusa la penale di estinzione anticipata del {x}
+Investimenti
+Per ogni piano di investimento vedi il modo migliore di pagare e il miglior prestito meno i contanti.
+Il patrimonio netto è dato da investimenti e risparmi dopo il debito, più il prezzo di vendita del bene.
+Contiamo mese per mese quanto resta dopo le rate e le spese di vita.
+dopo un calo delle azioni mondiali del {x}
+All’inizio
+Ogni investimento aggiunge la sua quota × (crescita + dividendi o interessi − commissione).
+Abbiamo creato {n} futuri casuali con rendimenti mensili reali delle azioni mondiali dal 1970, quindi comprendono crolli reali. La media di lungo periodo è incerta, perciò ogni futuro ha la sua. Poi contiamo quante volte il prestito finisce in vantaggio.
+Abbiamo creato {n} futuri casuali con rendimenti mensili reali delle azioni mondiali dal 1970, quindi comprendono crolli reali. La media di lungo periodo è incerta, perciò ogni futuro ha la sua. Poi contiamo quante volte finisci con meno di quanto hai versato.
+Il prestito finisce in vantaggio
+Risultato cattivo (1 su 10 è peggiore)
+Risultato buono (1 su 10 è migliore)
+Meno di quanto versato
+Rendimento
+Per ogni mese di partenza ripetiamo tutto il calcolo con i rendimenti che sono davvero seguiti.
+Mesi di partenza in cui il prestito è finito peggio
+Periodi separati che non si sovrappongono
+Anno da
+Rendimento in dollari USA
+Dollaro USA rispetto a {c}
+Rendimento in {c}
+Partenza peggiore
+Partenza migliore
+Moltiplichiamo i rendimenti di tutti gli anni e troviamo la crescita annua costante che dà lo stesso risultato.
+È la crescita annua costante che porta dai tuoi versamenti allo stesso valore finale.
+Guadagnato prima di costi e tasse
+I rendimenti di azioni, oro e bitcoin sono convertiti da dollari USA a {c}. Quelli di obbligazioni e case no, perché di solito si comprano nel proprio paese.
+Il passato non è una previsione.
+Inserisci il tasso che la tua banca paga sull’intero importo. Molte banche pagano il tasso alto solo fino a un limite.
+Prendi il prestito solo se i tuoi risparmi rendono più del {x} all’anno
+Il prestito costa in realtà il {a} all’anno. Il tasso di risparmio qui sopra tiene già conto delle tasse sugli interessi. Inserisci il tuo tasso per avere una risposta chiara.
+Il prestito converrebbe se i tuoi risparmi rendessero più del {x} all’anno prima delle tasse.
+A seconda del prezzo di vendita può andare da {a} a {b}.
+Periodi separati di questa durata da {y}: solo {n}. Consideralo quindi un’indicazione approssimativa.
+Non hai inserito un tasso di risparmio, quindi si usa il {x}. Puoi cambiarlo nei piani di investimento.
+mesi
+Il prezzo di vendita può variare del
+Se il bene si vende a meno o a più
+Nessuno conosce esattamente il prezzo futuro, quindi verifica se la risposta resta valida.
+La scelta migliore resta la stessa in tutti e tre i casi.
+La scelta migliore cambia con il prezzo di vendita, quindi fai attenzione.
+Se perdi il reddito
+In quel caso pagheresti rate e spese di vita con gli investimenti e le rate risparmiate. Quanto durerebbero?
+Il reddito si ferma nel mese numero
+Per quanto tempo
+Subito prima le azioni mondiali scendono del
+Spese di vita al mese
+Denaro disponibile
+Resta
+Sufficiente
+Basta per {a} mesi su {b}
+Ogni investimento scende secondo la sua volatilità e i risparmi non scendono. Le tasse sulla vendita sono già sottratte, il debito residuo no.
+Spese di vita
+Con questi risparmi il prestito conviene se il suo interesse è inferiore al {x} all’anno.
+Con questi risparmi il prestito non converrebbe nemmeno con interesse dello 0%, a causa della commissione o dello sconto perso.
+Con quale interesse converrebbe il prestito
+Sotto questo interesse il prestito finisce meglio del pagamento in contanti, con il piano scelto sopra.
+Interesse attuale
+Conviene sotto
+Nemmeno allo 0%
+Se un prestito ha più tassi, si calcola un solo tasso per tutto il periodo. Commissioni e sconto perso sono inclusi. Se il piano contiene azioni, il risultato dipende dalla loro crescita.
+Proviamo interessi diversi finché prestito e contanti finiscono con lo stesso patrimonio netto.

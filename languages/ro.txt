@@ -1,0 +1,530 @@
+# general
+Credit sau plată integrală
+Compară creditele cu plata integrală
+Limbă
+Deschide un fișier
+Salvează într-un fișier
+Comparații
+Comparație nouă
+Deschide
+Editează
+Duplică
+Elimină
+Gata
+Înainte
+copie
+# home
+Află dacă e mai bine să plătești integral sau să iei un credit și să îți investești banii.
+Numele îngroșat este cea mai bună modalitate de plată.
+Nimic nu este salvat sau trimis. Cifrele tale dispar când închizi pagina, așa că salvează-le într-un fișier.
+Acestea sunt estimări, nu consultanță financiară. Verifică singur regulile fiscale și ofertele de credit.
+Credite: {n}
+Planuri: {n}
+toate planurile
+{a} din {b} planuri
+# tabs
+Achiziție
+Credite
+Planuri de investiții
+Rezultate
+Detalii
+# purchase
+Ce cumperi
+Nume
+Monedă
+Preț
+Reducere pentru plata integrală
+Banii pe care îi ai acum
+Valoarea bunului la final
+Durata comparației
+ani
+Reguli
+Ratele se plătesc din
+Venitul meu lunar
+Investiții (în fiecare lună se vinde o parte)
+O rată finală mare, răscumpărarea din leasing sau rambursarea anticipată se plătește mai întâi din investiții.
+Impozit pe câștigurile din investiții
+Câștigurile sunt neimpozabile după (0 = niciodată)
+Câștigurile sunt neimpozabile dacă vânzările anuale nu depășesc (0 = fără această regulă)
+Inflație pe an
+Arată rezultatele la prețurile de azi
+Regulile fiscale diferă de la o țară la alta. Introdu-le pe cele care ți se aplică.
+# loans
+Adaugă un credit
+Credit
+Tip de credit
+Rate egale
+Rate cu 0%
+Rate descrescătoare
+Credit cu rată finală mare
+Doar dobândă, principalul la final
+Credit ipotecar
+Leasing operațional
+prima lună
+Total plătit
+DAE
+DAE cu reducerea pierdută
+Dobândă pe an
+Durată
+Avans
+Rata finală
+Dobândă fixă timp de
+Dobânda după aceea
+Deduce dobânda din impozit
+Partea din dobândă recuperată prin impozit
+Dobânda maximă deductibilă pe an (0 = fără limită)
+Preț cu acest credit (0 = același)
+Rambursează tot anticipat după luna numărul (0 = nu)
+Comision de rambursare anticipată
+Comision de acordare
+Comision lunar sau asigurare
+Plată lunară
+Prima plată
+Preț de cumpărare la final (0 = returnare)
+# plans
+Plan nou
+Plan
+sau pornește de la un exemplu
+Alege
+așteptat pe an
+Investiție
+Adaugă o investiție
+Elimină această investiție
+Partea din bani
+Creșterea prețului pe an
+Dividend sau dobândă pe an
+Impozit pe dividende și dobânzi
+Ce se întâmplă cu dividendele și dobânzile
+Reinvestește
+Păstrează ca numerar
+Folosește pentru rata creditului
+Comision anual al fondului
+Comision de cumpărare
+Variații anuale (volatilitate)
+Creșterea ta pentru fiecare an, separată prin ;
+Se aplică scutirea de impozit din fila Achiziție
+Suma părților este {n}.
+Va fi ajustată la 100%.
+Dă cel puțin unei investiții o parte de peste 0%.
+# examples
+Exemplu: motocicletă
+Credit bancar
+Dealer 0%
+Credit cu rată finală
+Doar economii
+Echilibrat
+Acțiuni globale
+Dividende
+ETF acțiuni globale
+ETF dividende
+Cont de economii
+# results
+Cea mai bună alegere
+Dacă ratele economisite rămân în cont
+Dacă investești ratele economisite
+Cine plătește integral lasă ratele în cont.
+Cine plătește integral investește aceeași sumă în fiecare lună.
+Plată integrală
+Plătește integral
+cu {x} mai bine decât plata integrală
+cu {x} mai bine decât cel mai bun credit
+Toate creditele cu planul: {p}
+Mod de plată
+Investiții la final
+Bunul pe care îl deții
+Plătit din venit
+Datorie rămasă
+Rămâne după costurile creditului
+Plată integrală, rate investite
+Credit minus plată integrală
+Concluzie
+Creditul câștigă în ambele cazuri
+Plata integrală câștigă în ambele cazuri
+Credit doar dacă ratele economisite rămân în cont
+Credit doar dacă investești ratele economisite
+Verde este mai bine decât plata integrală, roșu este mai rău. Banii luați deja din economii nu se scad a doua oară.
+Totul este la prețurile de azi, cu excepția totalului plătit.
+Fiecare credit cu fiecare plan
+Cel mai bun
+Sunt rezultate așteptate, nu garantate. Alege un număr ca să vezi cât este de probabil.
+Descarcă PDF
+Descarcă Excel
+# breakdown
+Cât a câștigat fiecare investiție
+Depus
+Retras
+Câștigat
+Valoare la final
+Dividende și dobânzi păstrate ca numerar
+Impozit la vânzarea tuturor investițiilor
+Ajustare la prețurile de azi
+Total
+„Retras” include plățile creditului, impozitul anual și dividendele plătite. Din „Câștigat” comisioanele sunt deja scăzute.
+# warnings
+Îți lipsesc {x} pentru plata integrală. Comparația presupune că ai putea face rost de acești bani la fiecare opțiune.
+{n}: nicio investiție nu are o parte de peste 0%, deci rezultatele nu pot fi folosite.
+{n}: avansul și comisioanele depășesc banii pe care îi ai.
+{n}: la final mai datorezi {x}. Suma se scade împreună cu comisionul de rambursare anticipată.
+{n}: leasingul durează mai mult decât comparația, deci plățile ulterioare nu sunt incluse.
+# details
+Șansa ca un credit să bată plata integrală
+Randamentul necesar pentru ca un credit să câștige
+Randamentul pe care îl aștepți
+Neclar
+Oricare
+Nu câștigă niciodată
+În timp
+Rezultate bune și rele
+Investiții și datorie
+An de an
+Rate economisite în cont
+Rate economisite investite
+Deasupra liniei întrerupte creditul este în avantaj. Un salt brusc înseamnă că investițiile nu mai sunt impozitate pe câștig.
+Dacă ratele economisite rămân în cont. Zona colorată cuprinde 8 din 10 rezultate simulate. La final: rău {a}, mediu {b}, bun {c}.
+Rezultat mediu
+8 din 10 rezultate
+Plată integrală = 0
+Investiții după impozit
+Dividende și dobânzi primite: {a}. Impozit pe câștig: {b}. Dobânda creditului: {c}.
+Luna
+Anul
+Plătit până acum
+Investițiile tale
+# how
+Cum se calculează
+Creșterea se adaugă lunar, după comisioanele fondului. Dividendele și dobânzile se plătesc lunar și se impozitează cu cota pe care o introduci.
+Fiecare cumpărare are propria dată pentru scutirea de impozit. Cele mai vechi investiții se vând primele.
+Rezultatele simulate sunt făcute din randamente lunare reale ale acțiunilor mondiale din 1970 încoace, deci includ și prăbușiri. Se schimbă și media pe termen lung, pentru că nimeni nu o știe exact. Toate investițiile cresc și scad împreună. Este un model, nu o prognoză.
+Randamentul necesar creditului este înainte de impozit și se aplică la structura acestui plan.
+# messages
+Elimini „{n}”?
+Trebuie să rămână cel puțin unul.
+Limita este {n}.
+Comparații adăugate: {n}
+Acest fișier nu a fost salvat de această aplicație.
+Introdu un număr între {a} și {b}.
+Introdu numere separate prin ;
+Descărcarea nu a reușit. Încearcă din nou.
+# learn
+Tipuri de credite
+Vezi cum se calculează fiecare tip de credit și ce conține fiecare plată.
+Toate tipurile de credite
+Ce fel de credit este acesta?
+Calculator
+Comisioane și rambursare anticipată
+P = suma împrumutată, D = datoria rămasă, n = numărul de rate rămase, i = dobânda lunară, A = rata, B = rata finală, S = economisire lunară, g = creștere anuală, m = partea din datorie rambursată
+Contractele pot diferi în detalii. Compară rezultatul cu graficul de rambursare al creditorului.
+Închide
+Folosește acest credit
+Folosește într-o comparație nouă
+Prima rată
+Ultima rată
+Dobândă totală
+Cu {x} mai multă dobândă decât la rate egale.
+Cu {x} mai puțină dobândă decât la rate egale.
+La început rata nu acoperă dobânda, așa că datoria crește.
+Unde se duc banii tăi
+Ce conține fiecare plată
+Fiecare coloană este o lună.
+Fiecare coloană este un an.
+Grafic de rambursare
+Pe ani
+Pe luni
+Plată
+Principal rambursat
+Dobândă
+Comisioane
+Economisire
+Chirie
+Dobânda pentru fiecare an, separată prin ;
+Valoare reziduală la final
+Voi cumpăra bunul la final
+Luni doar cu dobândă
+Creșterea ratei pe an
+Partea din datorie rambursată lunar
+Cea mai mică plată lunară
+Economisire lunară
+Dobânda la economii
+Durata fazei de economisire
+Dobânda după faza de economisire
+# kinds
+La început doar dobândă
+Rate crescătoare
+Dobândă variabilă
+Dobândă la suma inițială
+Credit cu economisire locativă
+Card de credit sau credit revolving
+Leasing financiar
+Plătești aceeași sumă în fiecare lună. Așa funcționează majoritatea creditelor de consum, auto și ipotecare.
+Dobânda se calculează la datoria rămasă. La început rata conține mai multă dobândă, apoi mai mult principal.
+Împarți prețul în părți egale fără dobândă. Magazinele și dealerii oferă des această variantă.
+Prețul se împarte la numărul de luni. Verifică și comisioanele și întreabă dacă pierzi o reducere la plata integrală.
+Rambursezi aceeași parte din principal în fiecare lună, așa că ratele scad.
+Plătești o parte fixă din principal plus dobânda la datoria rămasă. Dobânda totală e mai mică, dar primele rate sunt cele mai mari.
+Plătești rate mici și o sumă mare la final. Este des întâlnit la mașini și motociclete.
+Ratele lunare nu rambursează rata finală, dar plătești dobândă pentru ea tot timpul.
+Plătești lunar doar dobânda și returnezi tot creditul la final.
+Dobânda este aceeași în fiecare lună, pentru că datoria nu scade. În ultima zi ai nevoie de toată suma.
+În primele luni plătești doar dobânda. Apoi încep ratele normale.
+Creditul se rambursează apoi în mai puține luni, deci ratele următoare sunt mai mari.
+Ratele încep mici și cresc în fiecare an. Se potrivește celor care se așteaptă la venituri mai mari.
+În fiecare an rata crește cu procentul ales. La început datoria scade încet, așa că plătești mai multă dobândă.
+Dobânda urmează piața, așa că rata poate crește sau scădea.
+După fiecare schimbare, rata se recalculează din datoria și lunile rămase. Introdu dobânzile pe care le aștepți.
+Dobânda se calculează tot timpul la suma inițială, chiar dacă ai rambursat deja o parte.
+Dobânda afișată pare mică, dar costul real este adesea aproape dublu. Compară mereu DAE.
+Un credit lung garantat cu o locuință. Dobânda este fixă câțiva ani, apoi se stabilește din nou.
+Se calculează ca ratele egale. După perioada fixă, rata se recalculează cu noua dobândă.
+Cunoscut mai ales în Cehia, Slovacia, Germania și Austria. Întâi plătești dobândă și economisești, apoi economiile rambursează o parte din credit.
+În faza de economisire, dobânda se calculează la tot creditul. Restul se rambursează apoi în rate egale cu altă dobândă.
+Poți împrumuta de mai multe ori până la o limită. Lunar plătești dobânda și o mică parte din datorie. Descoperitul de cont este similar.
+Plata scade odată cu datoria, așa că rambursarea poate dura mulți ani. O plată minimă mai mare încheie datoria mai repede.
+Plătești pierderea de valoare și dobânda. La final cumperi bunul la valoarea reziduală sau îl returnezi.
+Se calculează ca un credit cu rată finală egală cu valoarea reziduală. Dacă returnezi bunul, nu deții nimic.
+Închiriezi bunul pe o perioadă fixă și de obicei îl returnezi. Service-ul sau asigurarea sunt adesea incluse.
+Chiria o stabilește firma, deci nu există dobândă sau datorie de calculat. La final nu deții nimic, decât dacă ai cumpărat bunul.
+# invest
+Tipuri de investiții
+Vezi cum câștigă fiecare tip de investiție, cât costă și cât de mult poate varia.
+Linia este evoluția așteptată pe 10 ani. Zona colorată arată rezultatele bune și rele, iar linia întreruptă banii depuși.
+Toate tipurile de investiții
+Ce fel de investiție este aceasta?
+Tip de investiție
+Suma la început
+Adaugi în fiecare lună
+Dobândă pe an
+Dobândă peste inflație
+Chirie pe an după costuri
+Creșterea prețului pe an (pierderile cu minus)
+Mai multe setări
+Impozit și inflație
+Folosește această investiție
+V = valoarea la final, K = suma la început, t = ani, c = dobânda, j = impozit pe dobânzi și dividende, g = creșterea prețului, f = comision anual, d = dividend, p = inflație, R = chirie
+Primele cifre sunt estimări prudente bazate pe istoria pe termen lung, nu o prognoză. Înlocuiește-le cu ale tale.
+Randament anual după costuri și impozit
+Valoare la prețurile de azi
+Șansa de a termina cu mai puțin decât ai depus
+Din ce este formată valoarea
+Depunerile tale
+Creșterea prețului
+Dividende, dobânzi sau chirie
+Unde merg câștigurile
+Îți rămâne
+Impozit
+Valoarea an de an
+Pierdut pe comisioane până acum
+Pierdut pe impozit până acum
+Zona colorată cuprinde 8 din 10 rezultate simulate. La final: rău {a}, mediu {b}, bun {c}.
+Risc
+scăzut
+mediu
+ridicat
+foarte ridicat
+# invkinds
+Cont de economii
+Depozit la termen
+Obligațiune de stat sau de companie
+Obligațiune legată de inflație
+Fond de obligațiuni
+Fond mixt
+ETF acțiuni globale
+ETF dividende
+Acțiunile unei singure companii
+Fond imobiliar
+Apartament de închiriat
+Aur
+Criptomonedă
+Împrumuturi între persoane (P2P)
+Banii tăi stau la bancă și câștigă dobândă. De obicei îi poți retrage oricând.
+Dobânda se adaugă lunar și produce la rândul ei dobândă. Rata se poate schimba și adesea rămâne sub inflație.
+Împrumuți banca pentru o perioadă fixă, cu o dobândă fixă.
+Se calculează ca un cont de economii cu dobândă fixă. Retragerea mai devreme te costă de obicei dobânda.
+Împrumuți bani unui stat sau unei companii. Primești dobândă, iar la final banii înapoi.
+Dobânda îți este plătită, deci nu produce singură altă dobândă. Dacă emitentul dă faliment, poți pierde bani.
+O obligațiune a cărei dobândă urmează inflația, uneori cu un mic bonus.
+În fiecare an primești inflația plus bonusul. Protejează valoarea banilor, dar câștigă puțin când inflația este mică.
+Un fond care deține multe obligațiuni deodată.
+Prețul său scade când dobânzile cresc, așa că poate pierde valoare o vreme. Comisionul anual se ia din preț.
+Un fond care combină pentru tine acțiuni și obligațiuni.
+Variază mai puțin decât acțiunile singure. Verifică și comisionul anual, pentru că aceste fonduri cer adesea circa 1,5%.
+Un singur fond cu acțiuni ale multor companii din toată lumea.
+Dividendele rămân în fond și îi cresc prețul. Acțiunile au câștigat mai mult decât obligațiunile pe termen lung, dar pot pierde peste jumătate din valoare.
+Un fond de companii care îți plătesc regulat o parte din profit.
+Câștigi din preț și din dividende. Dividendele se impozitează de obicei de fiecare dată, ceea ce încetinește creșterea.
+Alegi o companie și deții o mică parte din ea.
+Majoritatea acțiunilor individuale au câștigat mai puțin decât titlurile de stat sigure, pentru că câțiva mari câștigători aduc cea mai mare parte a banilor.
+Un fond care deține clădiri sau părți din companii imobiliare.
+Câștigi din chirii și din schimbarea prețului. Unele fonduri permit vânzarea doar în anumite zile.
+Cumperi un apartament și câștigi din chirie.
+Introdu chiria după reparații, luni goale și taxe. Aceste costuri iau adesea între 1,5 și 2 puncte procentuale din randamentul anual.
+Un metal pe care oamenii îl cumpără ca să își protejeze banii.
+Aurul nu plătește dobândă, deci câștigi doar dacă îi crește prețul. Vânzătorii iau un adaos la cumpărare și la vânzare.
+Monede digitale, cum ar fi bitcoin.
+Câștigi doar dacă prețul crește. Bitcoin a pierdut deja peste 70% în câțiva ani, așa că investește doar cât îți permiți să pierzi.
+Împrumuți bani unor persoane sau companii printr-un site.
+Dobânda oferită pare mare, dar unele împrumuturi nu sunt rambursate niciodată. Introdu pierderile așteptate ca creștere negativă.
+# net
+Avere netă
+Avere netă la final
+Averea netă înseamnă investițiile, economiile și valoarea bunului, minus datoria.
+Fiecare opțiune folosește aceiași bani lunar, deci comparația este corectă.
+Averea netă în timp
+Banii pe care nu îi dai pe rate
+rămân în cont
+se investesc
+{n}: vei avea cu {x} mai mult decât la plata integrală.
+Plătind integral vei avea cu {x} mai mult decât cu cel mai bun credit.
+Cu cealaltă alegere de mai sus câștigătorul este același.
+Cu cealaltă alegere de mai sus câștigă: {n}.
+{n} bate plata integrală în aproximativ {a} din 100 de scenarii simulate.
+Arată rezultatele bune și rele pentru: {n}
+Alege un nume ca să îi arăți sau să îi ascunzi linia. Poți arăta cel mult 4.
+Arată detaliile
+# country
+Impozite
+Țara în care plătești impozite
+Altă țară sau reguli proprii
+Câștiguri neimpozabile pe an (0 = niciunul)
+Dividendele se impozitează cu {a}, iar dobânzile cu {b}. Poți schimba asta la fiecare investiție.
+Verificat în decembrie 2026. Regulile se schimbă în fiecare an.
+Sursă
+Regulile reale din această țară sunt mai complexe, de exemplu cote care cresc cu venitul. Consideră rezultatul aproximativ.
+În Țările de Jos impozitul depinde de valoarea totală a averii. Nu este completat niciun impozit, pentru că aproximativ primii 60.000 € de persoană sunt scutiți. Peste această sumă introdu propria estimare.
+# history
+Investiții cunoscute
+Vezi cum au mers cu adevărat investițiile cunoscute, an de an.
+Trecutul nu este o prognoză. Randamentele sunt în dolari americani, deci în moneda ta rezultatul ar fi fost altul.
+Început în
+Cum au crescut 100
+Din
+Media pe an
+Cel mai bun an
+Cel mai slab an
+Ani cu pierdere
+Surse
+Investiția cunoscută pe care o urmează în istorie
+Alege automat
+În istoria reală
+Graficul arată fiecare lună de început. Peste zero, creditul ar fi învins plata integrală.
+Creditul ar fi învins plata integrală în aproximativ {a} din lunile de început.
+Cel mai bun început: {a} ({x}). Cel mai slab început: {b} ({y}).
+Acest plan nu are investiții cu istorie cunoscută sau comparația este prea lungă.
+Companii mari din țări dezvoltate
+500 de companii mari din SUA
+100 de companii mari de la bursa americană Nasdaq, fără dividende
+Companii din țări precum China, India și Taiwan
+Companii mari din Europa, Japonia și Australia
+Obligațiuni de stat și de companii din SUA
+Datorie pe termen scurt a SUA, asemănătoare economiilor
+Prețul aurului
+Prețurile caselor din SUA, fără chirie
+Prețul bitcoin, din 2014
+# front
+Răspuns rapid
+Presupunem că ai tot prețul în numerar. Costul real include comisionul de acordare și reducerea pierdută.
+Deschide comparația completă
+Economii sigure, dobândă pe an
+Ia creditul
+Creditul costă de fapt {a} pe an, dar economiile sigure dau doar {b} după impozit. Plătind integral rămâi cu {x} mai mult, fără niciun pariu.
+Creditul costă de fapt doar {a} pe an, iar economiile sigure dau {b} după impozit. Lasă banii la economii și rămâi cu {x} mai mult, fără niciun pariu.
+Creditul costă de fapt {a} pe an, iar economiile sigure dau {b} după impozit. E aproape la fel, așa că plata integrală este mai simplă.
+Și cu acțiuni?
+Ai putea câștiga mai mult, dar ai paria cu bani împrumutați. În istoria reală, acest lucru s-a terminat mai prost decât plata integrală în aproximativ {a} din lunile de început. Cel mai slab început a fost {y}: {x}.
+Ce contează mai mult
+Bunul în sine pierde {x} din valoare. Este de circa {n} ori mai mult decât alegerea între credit și plata integrală.
+Bunul în sine pierde {x} din valoare.
+Păstrează bani pentru urgențe. Ratele trebuie plătite chiar dacă îți pierzi venitul.
+Dacă investițiile cresc așa cum ai introdus:
+# why
+Cum s-a calculat?
+Pas
+Calcul
+Rezultat
+Suma împrumutată
+Rata lunară a dobânzii
+Rate
+Plăți mari
+Costul anual este rata la care toate plățile, transformate la valoarea din ziua cumpărării, sunt egale cu banii primiți.
+Prețul la plata integrală
+Banii primiți
+Verificare
+Valoarea în prima zi
+Toate cele {n} plăți
+Dobânda se calculează în fiecare lună. Tabelul o adună pentru fiecare an.
+Diferență
+Economii sigure după impozit
+Dobânda se adaugă și se impozitează în fiecare lună. Din valoarea finală aflăm creșterea constantă pe an.
+Dobânda la economii la care variantele sunt egale
+Încercăm randamente diferite până când creditul și plata integrală ajung la aceeași avere netă.
+Comparat cu alegerea între credit și plata integrală
+Se vinde mai ieftin
+Cum s-a introdus
+Se vinde mai scump
+Este averea netă de la final cu creditul minus averea netă la plata integrală.
+Investit la început
+Rate economisite
+În fiecare lună: cea mai mare plată dintre toate variantele minus plata acestei variante
+Câștigat din ratele economisite
+inclusiv comisionul de rambursare anticipată de {x}
+Investiții
+Pentru fiecare plan de investiții vezi cel mai bun mod de plată și cel mai bun credit minus plata integrală.
+Averea netă înseamnă investițiile și economiile după scăderea datoriei plus prețul de vânzare al bunului.
+Calculăm lună de lună ce rămâne după rate și cheltuieli de trai.
+după o scădere a acțiunilor mondiale de {x}
+La început
+Fiecare investiție adaugă partea ei × (creștere + dividende sau dobândă − comision).
+Am creat {n} viitoruri aleatorii din randamente lunare reale ale acțiunilor mondiale din 1970 încoace, deci includ prăbușiri reale. Media pe termen lung este nesigură, așa că fiecare viitor o are pe a lui. Apoi numărăm cât de des creditul termină mai bine.
+Am creat {n} viitoruri aleatorii din randamente lunare reale ale acțiunilor mondiale din 1970 încoace, deci includ prăbușiri reale. Media pe termen lung este nesigură, așa că fiecare viitor o are pe a lui. Apoi numărăm cât de des rămâi cu mai puțin decât ai depus.
+Creditul termină mai bine
+Rezultat slab (1 din 10 este mai slab)
+Rezultat bun (1 din 10 este mai bun)
+Mai puțin decât ai depus
+Randament
+Pentru fiecare lună de început repetăm tot calculul cu randamentele care au urmat cu adevărat.
+Luni de început în care creditul a ieșit mai prost
+Perioade separate care nu se suprapun
+Anul de la
+Randament în dolari americani
+Dolarul american față de {c}
+Randament în {c}
+Cel mai slab început
+Cel mai bun început
+Înmulțim randamentele tuturor anilor și aflăm creșterea anuală constantă care dă același rezultat.
+Este creșterea anuală constantă care duce de la depunerile tale la aceeași valoare finală.
+Câștigat înainte de comisioane și impozit
+Randamentele acțiunilor, aurului și bitcoinului sunt transformate din dolari americani în {c}. Cele ale obligațiunilor și locuințelor nu, pentru că de obicei se cumpără în propria țară.
+Trecutul nu este o prognoză.
+Introdu dobânda plătită de bancă pentru toată suma. Multe bănci plătesc dobânda mare doar până la o limită.
+Ia creditul doar dacă economiile tale aduc peste {x} pe an
+Creditul costă în realitate {a} pe an. Dobânda la economii de mai sus ține deja cont de impozit. Introdu dobânda ta pentru un răspuns clar.
+Creditul ar merita dacă economiile tale ar aduce peste {x} pe an înainte de impozit.
+În funcție de prețul de vânzare, poate fi de la {a} la {b}.
+Perioade separate de această durată din {y}: doar {n}. Așadar, este doar un reper aproximativ.
+Nu ai introdus o dobândă la economii, așa că se folosește {x}. O poți schimba în planurile de investiții.
+luni
+Prețul de vânzare poate varia cu
+Dacă bunul se vinde mai ieftin sau mai scump
+Nimeni nu știe exact prețul viitor, așa că verifică dacă răspunsul rămâne valabil.
+Cea mai bună alegere rămâne aceeași în toate cele trei cazuri.
+Cea mai bună alegere se schimbă cu prețul de vânzare, așa că ai grijă.
+Dacă îți pierzi venitul
+Atunci ai plăti ratele și cheltuielile de trai din investiții și din ratele economisite. Cât timp ar ajunge?
+Venitul se oprește în luna numărul
+Pentru cât timp
+Chiar înainte, acțiunile mondiale scad cu
+Cheltuieli de trai pe lună
+Bani disponibili
+Rămâne
+Suficient
+Ajunge pentru {a} din {b} luni
+Fiecare investiție scade după volatilitatea ei, iar economiile nu scad. Impozitul pe vânzare este deja scăzut, dar datoria rămasă nu.
+Cheltuieli de trai
+Cu aceste economii, creditul merită dacă dobânda lui este sub {x} pe an.
+Cu aceste economii, creditul nu ar merita nici cu dobândă de 0%, din cauza comisionului sau a reducerii pierdute.
+La ce dobândă ar merita creditul
+Sub această dobândă, creditul iese mai bine decât plata integrală, cu planul ales mai sus.
+Dobânda acum
+Merită sub
+Nici la 0%
+Dacă un credit are mai multe dobânzi, se calculează una singură pentru toată perioada. Comisioanele și reducerea pierdută sunt incluse. Dacă planul conține acțiuni, rezultatul depinde de creșterea lor.
+Încercăm dobânzi diferite până când creditul și plata integrală ajung la aceeași avere netă.

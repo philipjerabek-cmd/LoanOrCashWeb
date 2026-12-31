@@ -1,0 +1,530 @@
+# general
+Lån eller kontant
+Jämför lån med att betala kontant
+Språk
+Öppna en fil
+Spara till en fil
+Jämförelser
+Ny jämförelse
+Öppna
+Redigera
+Duplicera
+Ta bort
+Klar
+Nästa
+kopia
+# home
+Ta reda på om du ska betala kontant eller ta ett lån och investera dina pengar.
+Namnet i fetstil är det bästa sättet att betala.
+Ingenting sparas eller skickas. Dina siffror försvinner när du stänger sidan, så spara dem i en fil.
+Detta är uppskattningar, inte finansiell rådgivning. Kontrollera själv skatteregler och låneerbjudanden.
+Lån: {n}
+Planer: {n}
+alla planer
+{a} av {b} planer
+# tabs
+Köp
+Lån
+Investeringsplaner
+Resultat
+Detaljer
+# purchase
+Vad du köper
+Namn
+Valuta
+Pris
+Rabatt vid kontant betalning
+Pengar du har nu
+Sakens värde i slutet
+Jämförelsens längd
+år
+Regler
+Avbetalningarna betalas med
+Min månadsinkomst
+Investeringarna (en del säljs varje månad)
+En stor slutbetalning, köp efter leasing eller förtida återbetalning tas först från investeringarna.
+Skatt på investeringsvinster
+Vinster är skattefria efter (0 = aldrig)
+Vinster är skattefria om årets försäljning är högst (0 = ingen sådan regel)
+Inflation per år
+Visa resultaten i dagens priser
+Skattereglerna skiljer sig mellan länder. Ange de som gäller dig.
+# loans
+Lägg till ett lån
+Lån
+Typ av lån
+Fasta avbetalningar
+Avbetalning med 0 %
+Fallande avbetalningar
+Ballonglån (stor slutbetalning)
+Bara ränta, lånebeloppet i slutet
+Bolån
+Operationell leasing
+första månaden
+Totalt betalt
+Effektiv ränta
+Effektiv ränta med förlorad rabatt
+Ränta per år
+Löptid
+Kontantinsats
+Slutbetalning
+Räntan bunden i
+Ränta därefter
+Dra av räntan på skatten
+Del av räntan du får tillbaka på skatten
+Högsta avdragsgilla ränta per år (0 = ingen gräns)
+Pris med detta lån (0 = samma)
+Betala tillbaka allt i förtid efter månad nummer (0 = nej)
+Avgift för förtida återbetalning
+Uppläggningsavgift
+Månadsavgift eller försäkring
+Månadsbetalning
+Första betalning
+Köppris i slutet (0 = lämna tillbaka)
+# plans
+Ny plan
+Plan
+eller börja med ett exempel
+Välj
+förväntat per år
+Investering
+Lägg till en investering
+Ta bort denna investering
+Andel av pengarna
+Kurstillväxt per år
+Utdelning eller ränta per år
+Skatt på utdelning och ränta
+Vad som händer med utdelning och ränta
+Återinvestera
+Behåll som kontanter
+Använd till lånets avbetalning
+Årlig fondavgift
+Köpavgift
+Årliga svängningar (volatilitet)
+Din egen tillväxt för varje år, åtskild med ;
+Skattefriheten från fliken Köp gäller
+Andelarna blir tillsammans {n}.
+De räknas om till 100 %.
+Ge minst en investering en andel över 0 %.
+# examples
+Exempel: motorcykel
+Banklån
+Handlare 0 %
+Ballonglån
+Bara sparande
+Balanserad
+Globala aktier
+Utdelningar
+Global aktie-ETF
+Utdelnings-ETF
+Sparkonto
+# results
+Bästa valet
+Om de sparade avbetalningarna stannar på kontot
+Om du investerar de sparade avbetalningarna
+Den som betalar kontant låter avbetalningarna stanna på kontot.
+Den som betalar kontant investerar samma belopp varje månad.
+Kontant
+Betala kontant
+{x} bättre än kontant
+{x} bättre än det bästa lånet
+Alla lån med planen: {p}
+Betalningssätt
+Investeringar i slutet
+Sak du äger
+Betalt från inkomst
+Återstående skuld
+Kvar efter lånekostnader
+Kontant, avbetalningar investerade
+Lån minus kontant
+Slutsats
+Lånet vinner i båda fallen
+Kontant vinner i båda fallen
+Lån bara om de sparade avbetalningarna stannar på kontot
+Lån bara om du investerar de sparade avbetalningarna
+Grönt är bättre än kontant, rött är sämre. Pengar som redan tagits från ditt sparande dras inte av en andra gång.
+Allt utom det totalt betalda beloppet är i dagens priser.
+Varje lån med varje plan
+Bäst
+Detta är förväntade resultat, inte garanterade. Välj en siffra för att se hur sannolik den är.
+Ladda ner PDF
+Ladda ner Excel
+# breakdown
+Vad varje investering har gett
+Insatt
+Uttaget
+Intjänat
+Värde i slutet
+Utdelning och ränta behållen som kontanter
+Skatt när allt säljs
+Omräkning till dagens priser
+Totalt
+”Uttaget” omfattar lånebetalningar, årlig skatt och utbetald utdelning. I ”Intjänat” är avgifterna redan avdragna.
+# warnings
+Du saknar {x} för att betala kontant. Jämförelsen antar att du kan få fram pengarna i alla alternativ.
+{n}: ingen investering har en andel över 0 %, så resultaten går inte att använda.
+{n}: kontantinsatsen och avgifterna är högre än pengarna du har.
+{n}: du är fortfarande skyldig {x} i slutet. Beloppet dras av med avgiften för förtida återbetalning.
+{n}: leasingen är längre än jämförelsen, så senare betalningar räknas inte.
+# details
+Chans att lånet slår kontant betalning
+Avkastning som lånet behöver för att vinna
+Avkastning du förväntar dig
+Oklart
+Vilken som helst
+Vinner aldrig
+Över tid
+Bra och dåliga utfall
+Investeringar och skuld
+År för år
+Sparade avbetalningar på kontot
+Sparade avbetalningar investerade
+Ovanför den streckade linjen leder lånet. Ett plötsligt hopp betyder att investeringsvinsterna blev skattefria.
+Om de sparade avbetalningarna stannar på kontot. Det färgade området rymmer 8 av 10 simulerade utfall. I slutet: dåligt {a}, mitten {b}, bra {c}.
+Mittenutfall
+8 av 10 utfall
+Kontant = 0
+Investeringar efter skatt
+Mottagen utdelning och ränta: {a}. Skatt på vinster: {b}. Låneränta: {c}.
+Månad
+År
+Betalt hittills
+Dina investeringar
+# how
+Så räknas det
+Tillväxten läggs till varje månad, efter fondavgifter. Utdelning och ränta betalas varje månad och beskattas med den skattesats du anger.
+Varje köp har sitt eget datum för skattefriheten. De äldsta investeringarna säljs först.
+De simulerade utfallen är byggda av verkliga månadsavkastningar för världsaktier sedan 1970, så de innehåller krascher. Även det långsiktiga genomsnittet ändras, eftersom ingen vet det exakt. Alla investeringar stiger och faller tillsammans. Det är en modell, inte en prognos.
+Avkastningen som lånet behöver är före skatt och gäller för fördelningen i denna plan.
+# messages
+Ta bort ”{n}”?
+Minst en måste finnas kvar.
+Gränsen är {n}.
+Tillagda jämförelser: {n}
+Filen har inte sparats av den här appen.
+Ange ett tal från {a} till {b}.
+Ange tal åtskilda med ;
+Nedladdningen fungerade inte. Försök igen.
+# learn
+Typer av lån
+Se hur varje typ av lån räknas ut och vad varje betalning innehåller.
+Alla typer av lån
+Vad är det här för lån?
+Räknare
+Avgifter och förtida återbetalning
+P = lånat belopp, D = återstående skuld, n = antal avbetalningar kvar, i = månadsränta, A = avbetalning, B = slutbetalning, S = månadssparande, g = årlig ökning, m = del av skulden som betalas
+Avtal kan skilja sig i detaljer. Jämför resultatet med långivarens betalningsplan.
+Stäng
+Använd detta lån
+Använd i en ny jämförelse
+Första avbetalningen
+Sista avbetalningen
+Ränta totalt
+{x} mer i ränta än med fasta avbetalningar.
+{x} mindre i ränta än med fasta avbetalningar.
+I början täcker avbetalningen inte räntan, så skulden växer.
+Vart dina pengar går
+Vad varje betalning innehåller
+Varje stapel är en månad.
+Varje stapel är ett år.
+Betalningsplan
+Per år
+Per månad
+Betalning
+Amortering
+Ränta
+Avgifter
+Sparande
+Hyra
+Ränta för varje år, åtskild med ;
+Restvärde i slutet
+Jag köper saken i slutet
+Månader med bara ränta
+Avbetalningens ökning per år
+Del av skulden som betalas varje månad
+Lägsta månadsbetalning
+Månadssparande
+Ränta på sparandet
+Sparfasens längd
+Ränta efter sparfasen
+# kinds
+Bara ränta i början
+Stigande avbetalningar
+Rörlig ränta
+Ränta på ursprungsbeloppet
+Bosparlån
+Kreditkort eller kontokredit
+Finansiell leasing
+Du betalar samma belopp varje månad. Så fungerar de flesta konsumentlån, billån och bolån.
+Räntan räknas på återstående skuld. I början är mer av avbetalningen ränta, senare mer amortering.
+Du delar upp priset i lika delar utan ränta. Butiker och handlare erbjuder det ofta.
+Priset delas med antalet månader. Kontrollera avgifterna och fråga om du går miste om en kontantrabatt.
+Du amorterar lika mycket varje månad, så avbetalningarna blir mindre.
+Du betalar en fast amortering plus ränta på återstående skuld. Den totala räntan blir lägre, men de första avbetalningarna är högst.
+Du betalar små avbetalningar och ett stort belopp i slutet. Det är vanligt för bilar och motorcyklar.
+Månadsbetalningarna minskar inte slutbetalningen, men du betalar ränta på den hela tiden.
+Du betalar bara ränta varje månad och hela lånet i slutet.
+Räntan är lika stor varje månad, eftersom skulden inte minskar. Sista dagen behöver du hela beloppet.
+De första månaderna betalar du bara ränta. Sedan börjar vanliga avbetalningar.
+Lånet betalas då av på färre månader, så de senare avbetalningarna är högre.
+Avbetalningarna börjar lågt och stiger varje år. Det passar den som väntar sig högre inkomst.
+Varje år stiger avbetalningen med vald procent. Skulden minskar långsamt i början, så du betalar mer ränta.
+Räntan följer marknaden, så din avbetalning kan stiga eller sjunka.
+Efter varje ändring räknas avbetalningen om utifrån återstående skuld och månader. Ange de räntor du förväntar dig.
+Räntan räknas hela tiden på ursprungsbeloppet, även när du har betalat av en del.
+Den angivna räntan ser låg ut, men den verkliga kostnaden är ofta nästan dubbelt så hög. Jämför alltid effektiv ränta.
+Ett långt lån med en bostad som säkerhet. Räntan är bunden några år och bestäms sedan på nytt.
+Det räknas som fasta avbetalningar. Efter bindningstiden räknas avbetalningen om med den nya räntan.
+Känt främst i Tjeckien, Slovakien, Tyskland och Österrike. Först betalar du ränta och sparar, sedan betalar sparandet av en del av lånet.
+I sparfasen räknas ränta på hela lånet. Resten betalas sedan med fasta avbetalningar till en annan ränta.
+Du kan låna om och om igen upp till en gräns. Varje månad betalar du ränta och en liten del av skulden. En övertrassering liknar detta.
+Betalningen sjunker med skulden, så det kan ta många år att betala av. En högre lägsta betalning avslutar skulden tidigare.
+Du betalar för värdeminskningen och räntan. I slutet köper du saken för restvärdet eller lämnar tillbaka den.
+Det räknas som ett ballonglån där slutbetalningen är restvärdet. Om du lämnar tillbaka saken äger du ingenting.
+Du hyr saken under en bestämd tid och lämnar oftast tillbaka den. Service eller försäkring ingår ofta.
+Företaget bestämmer hyran, så det finns ingen ränta eller skuld att räkna på. I slutet äger du ingenting, om du inte köper saken.
+# invest
+Typer av investeringar
+Se hur varje typ av investering tjänar pengar, vad den kostar och hur mycket den kan svänga.
+Linjen är den förväntade utvecklingen under 10 år. Det färgade området visar bra och dåliga utfall, den streckade linjen insatta pengar.
+Alla typer av investeringar
+Vad är det här för investering?
+Typ av investering
+Belopp i början
+Läggs till varje månad
+Ränta per år
+Ränta över inflationen
+Hyra per år efter kostnader
+Kurstillväxt per år (förluster med minustecken)
+Fler inställningar
+Skatt och inflation
+Använd denna investering
+V = värde i slutet, K = belopp i början, t = år, c = ränta, j = skatt på ränta och utdelning, g = kurstillväxt, f = årlig avgift, d = utdelning, p = inflation, R = hyra
+De första siffrorna är försiktiga uppskattningar utifrån lång historik, inte en prognos. Byt ut dem mot dina egna.
+Avkastning per år efter kostnader och skatt
+Värde i dagens priser
+Risk att sluta med mindre än du satte in
+Vad värdet består av
+Dina insättningar
+Kurstillväxt
+Utdelning, ränta eller hyra
+Vart intäkterna går
+Du behåller
+Skatt
+Värde år för år
+Förlorat på avgifter hittills
+Förlorat på skatt hittills
+Det färgade området rymmer 8 av 10 simulerade utfall. I slutet: dåligt {a}, mitten {b}, bra {c}.
+Risk
+låg
+medel
+hög
+mycket hög
+# invkinds
+Sparkonto
+Bundet sparkonto
+Stats- eller företagsobligation
+Inflationsskyddad obligation
+Obligationsfond
+Blandfond
+Global aktie-ETF
+Utdelnings-ETF
+Aktier i ett enda företag
+Fastighetsfond
+Lägenhet att hyra ut
+Guld
+Kryptovaluta
+Lån mellan privatpersoner (P2P)
+Pengarna ligger på banken och ger ränta. Du kan oftast ta ut dem när som helst.
+Räntan läggs till varje månad och ger i sin tur ränta. Räntesatsen kan ändras och är ofta lägre än inflationen.
+Du lånar ut pengar till banken under en bestämd tid till fast ränta.
+Det räknas som ett sparkonto med fast ränta. Att ta ut pengarna i förtid kostar oftast ränta.
+Du lånar ut pengar till en stat eller ett företag. Du får ränta och pengarna tillbaka i slutet.
+Räntan betalas ut till dig och ger därför ingen egen ränta. Om utgivaren går i konkurs kan du förlora pengar.
+En obligation vars ränta följer inflationen, ibland med en liten bonus.
+Varje år får du inflationen plus bonusen. Det skyddar pengarnas värde men ger lite när inflationen är låg.
+En fond som äger många obligationer samtidigt.
+Kursen sjunker när räntorna stiger, så den kan tappa i värde en tid. Den årliga avgiften dras från kursen.
+En fond som kombinerar aktier och obligationer åt dig.
+Den svänger mindre än bara aktier. Kontrollera den årliga avgiften, för sådana fonder tar ofta omkring 1,5 %.
+En enda fond med aktier i många företag från hela världen.
+Utdelningen stannar i fonden och höjer kursen. Aktier har gett mer än obligationer på lång sikt men kan förlora mer än halva värdet.
+En fond med företag som regelbundet betalar ut en del av vinsten till dig.
+Du tjänar på kursen och på utdelningen. Utdelning beskattas oftast varje gång, vilket bromsar tillväxten.
+Du väljer ett företag och äger en liten del av det.
+De flesta enskilda aktier har gett mindre än säkra statspapper, eftersom några få stora vinnare står för det mesta av pengarna.
+En fond som äger byggnader eller andelar i fastighetsbolag.
+Du tjänar på hyror och på kursförändringar. Vissa fonder låter dig bara sälja på vissa dagar.
+Du köper en lägenhet och tjänar på hyran.
+Ange hyran efter reparationer, tomma månader och avgifter. Kostnaderna tar ofta 1,5 till 2 procentenheter av årsavkastningen.
+En metall som människor köper för att skydda sina pengar.
+Guld ger ingen ränta, så du tjänar bara om priset stiger. Handlare tar en marginal när du köper och säljer.
+Digitala mynt som bitcoin.
+Du tjänar bara om priset stiger. Bitcoin har redan förlorat mer än 70 % på några få år, så investera bara det du har råd att förlora.
+Du lånar ut pengar till personer eller företag via en webbplats.
+Den erbjudna räntan ser hög ut, men vissa lån betalas aldrig tillbaka. Ange de förluster du väntar dig som negativ tillväxt.
+# net
+Nettoförmögenhet
+Nettoförmögenhet i slutet
+Nettoförmögenheten är dina investeringar, ditt sparande och sakens värde, minus skuld.
+Varje alternativ använder lika mycket pengar varje månad, så jämförelsen är rättvis.
+Nettoförmögenhet över tid
+Pengar du inte lägger på avbetalningar
+stannar på kontot
+investeras
+{n}: du får {x} mer än med kontant betalning.
+Med kontant betalning får du {x} mer än med det bästa lånet.
+Med det andra valet ovan vinner samma alternativ.
+Med det andra valet ovan vinner: {n}.
+{n} slår kontant betalning i ungefär {a} av 100 simulerade utfall.
+Visa bra och dåliga utfall för: {n}
+Välj ett namn för att visa eller dölja dess linje. Du kan visa högst 4.
+Visa detaljer
+# country
+Skatter
+Land där du betalar skatt
+Annat land eller egna regler
+Skattefria vinster per år (0 = inga)
+Utdelning beskattas med {a} och ränta med {b}. Du kan ändra det för varje investering.
+Kontrollerat i december 2026. Reglerna ändras varje år.
+Källa
+De verkliga reglerna i landet är mer komplicerade, till exempel skattesatser som stiger med inkomsten. Se resultatet som ungefärligt.
+I Nederländerna beror skatten på tillgångarnas totala värde. Ingen skatt är ifylld, eftersom ungefär de första 60 000 € per person är undantagna. Ange en egen uppskattning över det.
+# history
+Kända investeringar
+Se hur kända investeringar verkligen har gått, år för år.
+Det förflutna är ingen prognos. Avkastningen är i amerikanska dollar, så i din valuta hade resultatet blivit annorlunda.
+Start år
+Så växte 100
+Från
+Genomsnitt per år
+Bästa år
+Sämsta år
+År med förlust
+Källor
+Känd investering som den följer i historien
+Välj automatiskt
+I verklig historia
+Diagrammet visar varje startmånad. Över noll hade lånet slagit kontant betalning.
+Lånet hade slagit kontant betalning i ungefär {a} av startmånaderna.
+Bästa start: {a} ({x}). Sämsta start: {b} ({y}).
+Planen har ingen investering med känd historia, eller så är jämförelsen för lång.
+Stora företag i utvecklade länder
+500 stora företag i USA
+100 stora företag på den amerikanska börsen Nasdaq, utan utdelning
+Företag i länder som Kina, Indien och Taiwan
+Stora företag i Europa, Japan och Australien
+Amerikanska stats- och företagsobligationer
+Kortfristig amerikansk statsskuld, liknar sparande
+Guldpris
+Huspriser i USA, utan hyra
+Pris på bitcoin, från 2014
+# front
+Snabbt svar
+Vi antar att du har hela priset kontant. Den verkliga kostnaden inkluderar uppläggningsavgiften och den förlorade kontantrabatten.
+Öppna hela jämförelsen
+Säkert sparande, ränta per år
+Ta lånet
+Lånet kostar i verkligheten {a} per år, men säkert sparande ger bara {b} efter skatt. Med kontant betalning får du {x} mer, utan att satsa på tur.
+Lånet kostar i verkligheten bara {a} per år, och säkert sparande ger {b} efter skatt. Låt pengarna stå på sparkontot så får du {x} mer, utan att satsa på tur.
+Lånet kostar i verkligheten {a} per år, och säkert sparande ger {b} efter skatt. Det är nästan lika, så det är enklare att betala kontant.
+Och med aktier?
+Du kan tjäna mer, men du satsar med lånade pengar. I verklig historia slutade detta sämre än att betala kontant i ungefär {a} av startmånaderna. Den sämsta starten var {y}: {x}.
+Det som betyder mer
+Saken själv tappar {x} i värde. Det är ungefär {n} gånger mer än valet mellan lån och kontant.
+Saken själv tappar {x} i värde.
+Behåll pengar för nödsituationer. Avbetalningarna måste betalas även om du förlorar din inkomst.
+Om investeringarna växer som du har angett:
+# why
+Hur räknades detta ut?
+Steg
+Beräkning
+Resultat
+Lånat belopp
+Månadsränta
+Avbetalningar
+Stora betalningar
+Den årliga kostnaden är räntan där alla betalningar, omräknade till värdet på köpdagen, är lika stora som pengarna du fick.
+Pris vid kontant betalning
+Pengar du fick
+Kontroll
+Värde första dagen
+Alla {n} betalningar
+Räntan räknas varje månad. Tabellen lägger ihop den för varje år.
+Skillnad
+Säkert sparande efter skatt
+Räntan läggs till och beskattas varje månad. Från slutvärdet räknar vi ut den jämna tillväxten per år.
+Sparränta där det blir lika
+Vi provar olika avkastningar tills lånet och kontant betalning ger samma nettoförmögenhet.
+Jämfört med valet mellan lån och kontant betalning
+Säljs för mindre
+Som angivet
+Säljs för mer
+Det är nettoförmögenheten i slutet med lånet minus nettoförmögenheten vid kontant betalning.
+Investerat från början
+Sparade avbetalningar
+Varje månad: den högsta betalningen av alla alternativ minus betalningen för detta alternativ
+Avkastning på sparade avbetalningar
+inklusive avgiften för förtida återbetalning på {x}
+Investeringar
+För varje investeringsplan ser du bästa sättet att betala och det bästa lånet minus kontant betalning.
+Nettoförmögenheten är investeringar och sparande efter skulder plus försäljningspriset på saken.
+Vi räknar månad för månad vad som är kvar efter avbetalningar och levnadskostnader.
+efter att världsaktier fallit med {x}
+I början
+Varje investering bidrar med sin andel × (tillväxt + utdelning eller ränta − avgift).
+Vi skapade {n} slumpmässiga framtider av verkliga månadsavkastningar för världsaktier sedan 1970, så de innehåller verkliga krascher. Det långsiktiga genomsnittet är osäkert, så varje framtid har sitt eget. Sedan räknar vi hur ofta lånet slutar bäst.
+Vi skapade {n} slumpmässiga framtider av verkliga månadsavkastningar för världsaktier sedan 1970, så de innehåller verkliga krascher. Det långsiktiga genomsnittet är osäkert, så varje framtid har sitt eget. Sedan räknar vi hur ofta du slutar med mindre än du satte in.
+Lånet slutar bäst
+Dåligt utfall (1 av 10 är sämre)
+Bra utfall (1 av 10 är bättre)
+Mindre än du satte in
+Avkastning
+För varje startmånad upprepar vi hela beräkningen med den avkastning som verkligen följde.
+Startmånader då lånet slutade sämre
+Separata perioder som inte överlappar
+År från
+Avkastning i amerikanska dollar
+Amerikanska dollarn mot {c}
+Avkastning i {c}
+Sämsta start
+Bästa start
+Vi multiplicerar alla års avkastning och räknar ut den jämna årliga tillväxt som ger samma resultat.
+Det är den jämna årliga tillväxt som leder från dina insättningar till samma slutvärde.
+Tjänat före avgifter och skatt
+Avkastningen på aktier, guld och bitcoin är omräknad från amerikanska dollar till {c}. Obligationer och bostäder är det inte, eftersom man oftast köper dem i sitt eget land.
+Det förflutna är ingen prognos.
+Ange räntan som din bank betalar på hela beloppet. Många banker betalar den höga räntan bara upp till en gräns.
+Ta lånet bara om ditt sparande ger mer än {x} per år
+Lånet kostar egentligen {a} per år. Sparräntan ovan räknar redan med skatt på räntan. Ange din egen ränta för att få ett tydligt svar.
+Lånet skulle löna sig om ditt sparande gav mer än {x} per år före skatt.
+Beroende på försäljningspriset kan det bli {a} till {b}.
+Separata perioder av denna längd sedan {y}: bara {n}. Se det därför som en grov vägledning.
+Du har inte angett någon sparränta, så {x} används. Du kan ändra den i investeringsplanerna.
+månader
+Försäljningspriset kan avvika med
+Om saken säljs för mindre eller mer
+Ingen vet exakt vad priset blir, så kontrollera om svaret fortfarande gäller.
+Det bästa valet är detsamma i alla tre fallen.
+Det bästa valet ändras med försäljningspriset, så var försiktig.
+Om du förlorar din inkomst
+Då skulle du betala avbetalningar och levnadskostnader med dina investeringar och sparade avbetalningar. Hur länge skulle de räcka?
+Inkomsten upphör i månad nummer
+Hur länge
+Världsaktier faller strax innan med
+Levnadskostnader per månad
+Tillgängliga pengar
+Kvar
+Räcker
+Räcker i {a} av {b} månader
+Varje investering faller efter sin volatilitet och sparandet faller inte. Skatten på försäljningen är redan avdragen, men inte skulden som är kvar.
+Levnadskostnader
+Med det här sparandet lönar sig lånet om räntan är lägre än {x} per år.
+Med det här sparandet skulle lånet inte löna sig ens med 0 % ränta, på grund av avgiften eller den förlorade rabatten.
+Vilken ränta skulle göra lånet lönsamt
+Under den här räntan slutar lånet bättre än kontant betalning, med planen du valde ovan.
+Ränta nu
+Lönar sig under
+Inte ens vid 0 %
+Om ett lån har flera räntor beräknas en enda ränta för hela tiden. Avgifter och den förlorade rabatten är medräknade. Om planen innehåller aktier beror resultatet på deras tillväxt.
+Vi provar olika räntor tills lånet och kontant betalning ger samma nettoförmögenhet.

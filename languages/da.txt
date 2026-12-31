@@ -1,0 +1,530 @@
+# general
+Lån eller kontant
+Sammenlign lån med at betale kontant
+Sprog
+Åbn en fil
+Gem i en fil
+Sammenligninger
+Ny sammenligning
+Åbn
+Rediger
+Dupliker
+Fjern
+Færdig
+Næste
+kopi
+# home
+Find ud af, om du skal betale kontant eller tage et lån og investere dine penge.
+Navnet med fed er den bedste måde at betale på.
+Intet gemmes eller sendes. Dine tal forsvinder, når du lukker siden, så gem dem i en fil.
+Dette er skøn, ikke økonomisk rådgivning. Kontrollér selv skatteregler og lånetilbud.
+Lån: {n}
+Planer: {n}
+alle planer
+{a} af {b} planer
+# tabs
+Køb
+Lån
+Investeringsplaner
+Resultater
+Detaljer
+# purchase
+Hvad du køber
+Navn
+Valuta
+Pris
+Rabat ved kontant betaling
+Penge, du har nu
+Tingens værdi til sidst
+Sammenligningens længde
+år
+Regler
+Ydelserne betales med
+Min månedlige indkomst
+Investeringerne (en del sælges hver måned)
+En stor slutbetaling, køb efter leasing eller førtidig indfrielse tages først fra investeringerne.
+Skat af investeringsgevinster
+Gevinster er skattefri efter (0 = aldrig)
+Gevinster er skattefri, hvis årets salg højst er (0 = ingen sådan regel)
+Inflation pr. år
+Vis resultater i dagens priser
+Skatteregler er forskellige fra land til land. Angiv dem, der gælder for dig.
+# loans
+Tilføj et lån
+Lån
+Lånetype
+Faste ydelser
+Afdrag med 0 %
+Faldende ydelser
+Ballonlån (stor slutbetaling)
+Kun renter, hovedstol til sidst
+Boliglån
+Operationel leasing
+første måned
+Betalt i alt
+ÅOP
+ÅOP med mistet rabat
+Rente pr. år
+Løbetid
+Udbetaling
+Slutbetaling
+Fast rente i
+Rente derefter
+Træk renterne fra i skat
+Del af renterne, du får tilbage i skat
+Højeste rentefradrag pr. år (0 = ingen grænse)
+Pris med dette lån (0 = samme)
+Indfri alt før tid efter måned nummer (0 = nej)
+Gebyr for førtidig indfrielse
+Oprettelsesgebyr
+Månedligt gebyr eller forsikring
+Månedlig betaling
+Første betaling
+Købspris til sidst (0 = returnér)
+# plans
+Ny plan
+Plan
+eller start med et eksempel
+Vælg
+forventet pr. år
+Investering
+Tilføj en investering
+Fjern denne investering
+Andel af pengene
+Kursstigning pr. år
+Udbytte eller rente pr. år
+Skat af udbytte og renter
+Hvad der sker med udbytte og renter
+Geninvester
+Behold som kontanter
+Brug til lånets ydelse
+Årligt fondsgebyr
+Købsgebyr
+Årlige udsving (volatilitet)
+Din egen vækst for hvert år, adskilt med ;
+Skattefritagelsen fra fanen Køb gælder
+Andelene giver i alt {n}.
+De omregnes til 100 %.
+Giv mindst én investering en andel over 0 %.
+# examples
+Eksempel: motorcykel
+Banklån
+Forhandler 0 %
+Ballonlån
+Kun opsparing
+Balanceret
+Globale aktier
+Udbytte
+Global aktie-ETF
+Udbytte-ETF
+Opsparingskonto
+# results
+Bedste valg
+Hvis de sparede ydelser bliver på kontoen
+Hvis du investerer de sparede ydelser
+Den, der betaler kontant, lader ydelserne blive på kontoen.
+Den, der betaler kontant, investerer samme beløb hver måned.
+Kontant
+Betal kontant
+{x} bedre end kontant
+{x} bedre end det bedste lån
+Alle lån med planen: {p}
+Betalingsmåde
+Investeringer til sidst
+Ting, du ejer
+Betalt af indkomst
+Restgæld
+Tilbage efter låneomkostninger
+Kontant, ydelser investeret
+Lån minus kontant
+Konklusion
+Lånet vinder i begge tilfælde
+Kontant vinder i begge tilfælde
+Lån kun, hvis de sparede ydelser bliver på kontoen
+Lån kun, hvis du investerer de sparede ydelser
+Grøn er bedre end kontant, rød er dårligere. Penge, der allerede er taget fra din opsparing, trækkes ikke fra igen.
+Alt undtagen det samlede betalte beløb er i dagens priser.
+Hvert lån med hver plan
+Bedst
+Det er forventede resultater, ikke garanterede. Vælg et tal for at se, hvor sandsynligt det er.
+Hent PDF
+Hent Excel
+# breakdown
+Hvad hver investering har tjent
+Indsat
+Udtaget
+Tjent
+Værdi til sidst
+Udbytte og renter beholdt som kontanter
+Skat, når alt sælges
+Omregning til dagens priser
+I alt
+»Udtaget« omfatter lånebetalinger, årlig skat og udbetalt udbytte. I »Tjent« er gebyrerne allerede trukket fra.
+# warnings
+Du mangler {x} for at kunne betale kontant. Sammenligningen antager, at du kan skaffe pengene i alle muligheder.
+{n}: ingen investering har en andel over 0 %, så resultaterne kan ikke bruges.
+{n}: udbetalingen og gebyrerne er højere end de penge, du har.
+{n}: du skylder stadig {x} til sidst. Beløbet trækkes fra sammen med gebyret for førtidig indfrielse.
+{n}: leasingen varer længere end sammenligningen, så senere betalinger tælles ikke med.
+# details
+Chance for, at lånet slår kontant betaling
+Afkast, som lånet skal bruge for at vinde
+Afkast, du forventer
+Uklart
+Ethvert
+Vinder aldrig
+Over tid
+Gode og dårlige udfald
+Investeringer og gæld
+År for år
+Sparede ydelser på kontoen
+Sparede ydelser investeret
+Over den stiplede linje er lånet foran. Et pludseligt spring betyder, at investeringsgevinsterne blev skattefri.
+Hvis de sparede ydelser bliver på kontoen. Det farvede område rummer 8 ud af 10 simulerede udfald. Til sidst: dårligt {a}, midt {b}, godt {c}.
+Midterste udfald
+8 ud af 10 udfald
+Kontant = 0
+Investeringer efter skat
+Modtaget udbytte og renter: {a}. Skat af gevinster: {b}. Lånerenter: {c}.
+Måned
+År
+Betalt indtil nu
+Dine investeringer
+# how
+Sådan beregnes det
+Væksten lægges til hver måned efter fondsgebyrer. Udbytte og renter betales hver måned og beskattes med den sats, du angiver.
+Hvert køb har sin egen dato for skattefritagelsen. De ældste investeringer sælges først.
+De simulerede udfald er lavet af virkelige månedlige afkast på verdensaktier siden 1970, så de indeholder også krak. Det langsigtede gennemsnit ændrer sig også, fordi ingen kender det præcist. Alle investeringer stiger og falder sammen. Det er en model, ikke en prognose.
+Det afkast, lånet skal bruge, er før skat og gælder for sammensætningen i denne plan.
+# messages
+Fjern »{n}«?
+Mindst én skal blive.
+Grænsen er {n}.
+Tilføjede sammenligninger: {n}
+Filen er ikke gemt af denne app.
+Angiv et tal fra {a} til {b}.
+Angiv tal adskilt med ;
+Hentningen virkede ikke. Prøv igen.
+# learn
+Lånetyper
+Se, hvordan hver lånetype beregnes, og hvad hver betaling indeholder.
+Alle lånetyper
+Hvad er det for et lån?
+Beregner
+Gebyrer og førtidig indfrielse
+P = lånt beløb, D = restgæld, n = antal resterende ydelser, i = månedlig rente, A = ydelse, B = slutbetaling, S = månedlig opsparing, g = årlig stigning, m = del af gælden, der betales
+Aftaler kan afvige i detaljer. Sammenlign resultatet med långiverens betalingsplan.
+Luk
+Brug dette lån
+Brug i en ny sammenligning
+Første ydelse
+Sidste ydelse
+Renter i alt
+{x} mere i renter end med faste ydelser.
+{x} mindre i renter end med faste ydelser.
+I starten dækker ydelsen ikke renterne, så gælden vokser.
+Hvor dine penge går hen
+Hvad hver betaling indeholder
+Hver søjle er en måned.
+Hver søjle er et år.
+Betalingsplan
+Pr. år
+Pr. måned
+Betaling
+Afdrag
+Renter
+Gebyrer
+Opsparing
+Leje
+Rente for hvert år, adskilt med ;
+Restværdi til sidst
+Jeg køber tingen til sidst
+Måneder kun med renter
+Ydelsens stigning pr. år
+Del af gælden, der betales hver måned
+Laveste månedlige betaling
+Månedlig opsparing
+Rente på opsparingen
+Opsparingsfasens længde
+Rente efter opsparingsfasen
+# kinds
+Kun renter i starten
+Stigende ydelser
+Variabel rente
+Rente af det oprindelige beløb
+Boligopsparingslån
+Kreditkort eller revolverende kredit
+Finansiel leasing
+Du betaler det samme beløb hver måned. Sådan fungerer de fleste forbrugslån, billån og boliglån.
+Renten beregnes af restgælden. I starten er mere af ydelsen renter, senere mere afdrag.
+Du deler prisen i lige store dele uden renter. Butikker og forhandlere tilbyder det ofte.
+Prisen deles med antallet af måneder. Tjek gebyrerne, og spørg, om du mister en kontantrabat.
+Du afdrager lige meget hver måned, så ydelserne bliver mindre.
+Du betaler et fast afdrag plus renter af restgælden. De samlede renter er lavere, men de første ydelser er højest.
+Du betaler små ydelser og ét stort beløb til sidst. Det er almindeligt for biler og motorcykler.
+De månedlige ydelser nedbringer ikke slutbetalingen, men du betaler renter af den hele tiden.
+Du betaler kun renter hver måned og hele lånet tilbage til sidst.
+Renterne er ens hver måned, fordi gælden ikke falder. På den sidste dag skal du have hele beløbet.
+De første måneder betaler du kun renter. Derefter begynder de normale ydelser.
+Lånet betales så tilbage på færre måneder, så de senere ydelser er højere.
+Ydelserne starter lavt og stiger hvert år. Det passer til dem, der venter højere indkomst.
+Hvert år stiger ydelsen med den valgte procent. Gælden falder langsomt i starten, så du betaler flere renter.
+Renten følger markedet, så din ydelse kan stige eller falde.
+Efter hver ændring beregnes ydelsen igen ud fra restgælden og de resterende måneder. Angiv de renter, du forventer.
+Renten beregnes hele tiden af det oprindelige beløb, også når du har betalt en del tilbage.
+Den annoncerede rente ser lav ud, men den reelle omkostning er ofte næsten dobbelt så høj. Sammenlign altid ÅOP.
+Et langt lån med sikkerhed i en bolig. Renten er fast i nogle år og fastsættes derefter igen.
+Det beregnes som faste ydelser. Efter perioden med fast rente beregnes ydelsen igen med den nye rente.
+Kendes især i Tjekkiet, Slovakiet, Tyskland og Østrig. Først betaler du renter og sparer op, derefter betaler opsparingen en del af lånet.
+I opsparingsfasen beregnes renter af hele lånet. Resten betales derefter med faste ydelser til en anden rente.
+Du kan låne igen og igen op til en grænse. Hver måned betaler du renter og en lille del af gælden. En kassekredit minder om det.
+Betalingen falder sammen med gælden, så tilbagebetalingen kan tage mange år. En højere laveste betaling afslutter gælden før.
+Du betaler for værditabet og renterne. Til sidst køber du tingen til restværdien eller afleverer den.
+Det beregnes som et ballonlån, hvor slutbetalingen er restværdien. Hvis du afleverer tingen, ejer du intet.
+Du lejer tingen i en fast periode og afleverer den som regel. Service eller forsikring er ofte inkluderet.
+Udbyderen fastsætter lejen, så der er ingen renter eller gæld at beregne. Til sidst ejer du intet, medmindre du køber tingen.
+# invest
+Investeringstyper
+Se, hvordan hver investeringstype tjener penge, hvad den koster, og hvor meget den kan svinge.
+Linjen er den forventede udvikling over 10 år. Det farvede område viser gode og dårlige udfald, den stiplede linje de indsatte penge.
+Alle investeringstyper
+Hvad er det for en investering?
+Investeringstype
+Beløb i starten
+Tilføjes hver måned
+Rente pr. år
+Rente over inflationen
+Leje pr. år efter omkostninger
+Kursstigning pr. år (tab angives med minus)
+Flere indstillinger
+Skat og inflation
+Brug denne investering
+V = værdi til sidst, K = beløb i starten, t = år, c = rente, j = skat af renter og udbytte, g = kursstigning, f = årligt gebyr, d = udbytte, p = inflation, R = leje
+De første tal er forsigtige skøn ud fra lang historik, ikke en prognose. Erstat dem med dine egne.
+Afkast pr. år efter omkostninger og skat
+Værdi i dagens priser
+Risiko for at ende med mindre, end du satte ind
+Hvad værdien består af
+Dine indskud
+Kursstigning
+Udbytte, renter eller leje
+Hvor indtjeningen går hen
+Du beholder
+Skat
+Værdi år for år
+Tabt på gebyrer indtil nu
+Tabt på skat indtil nu
+Det farvede område rummer 8 ud af 10 simulerede udfald. Til sidst: dårligt {a}, midt {b}, godt {c}.
+Risiko
+lav
+mellem
+høj
+meget høj
+# invkinds
+Opsparingskonto
+Aftaleindskud
+Stats- eller virksomhedsobligation
+Inflationssikret obligation
+Obligationsfond
+Blandet fond
+Global aktie-ETF
+Udbytte-ETF
+Aktier i én virksomhed
+Ejendomsfond
+Lejlighed til udlejning
+Guld
+Kryptovaluta
+Lån mellem private (P2P)
+Dine penge står i banken og giver renter. Du kan som regel hæve dem når som helst.
+Renterne lægges til hver måned og giver selv renter. Satsen kan ændre sig og ligger ofte under inflationen.
+Du låner banken penge i en fast periode til en fast rente.
+Det beregnes som en opsparingskonto med fast rente. Det koster som regel renter at hæve pengene før tid.
+Du låner penge til en stat eller en virksomhed. Du får renter og til sidst pengene tilbage.
+Renterne udbetales til dig og giver derfor ikke selv renter. Hvis udstederen går konkurs, kan du tabe penge.
+En obligation, hvis rente følger inflationen, nogle gange med en lille bonus.
+Hvert år får du inflationen plus bonussen. Det beskytter pengenes værdi, men giver lidt, når inflationen er lav.
+En fond, der ejer mange obligationer på én gang.
+Kursen falder, når renterne stiger, så den kan tabe værdi i en periode. Det årlige gebyr trækkes fra kursen.
+En fond, der kombinerer aktier og obligationer for dig.
+Den svinger mindre end aktier alene. Tjek det årlige gebyr, for den slags fonde tager ofte omkring 1,5 %.
+Én fond med aktier i mange virksomheder fra hele verden.
+Udbyttet bliver i fonden og hæver kursen. Aktier har givet mere end obligationer på lang sigt, men kan tabe over halvdelen af værdien.
+En fond med virksomheder, der jævnligt udbetaler en del af overskuddet til dig.
+Du tjener på kursen og på udbyttet. Udbytte beskattes som regel hver gang, og det bremser væksten.
+Du vælger én virksomhed og ejer en lille del af den.
+De fleste enkeltaktier har givet mindre end sikre statspapirer, fordi få store vindere tjener de fleste af pengene.
+En fond, der ejer bygninger eller andele i ejendomsselskaber.
+Du tjener på leje og på kursændringer. Nogle fonde lader dig kun sælge på bestemte dage.
+Du køber en lejlighed og tjener på lejen.
+Angiv lejen efter reparationer, tomme måneder og gebyrer. Udgifterne tager ofte 1,5 til 2 procentpoint af det årlige afkast.
+Et metal, som folk køber for at beskytte deres penge.
+Guld giver ingen renter, så du tjener kun, hvis prisen stiger. Forhandlere tager en avance, når du køber og sælger.
+Digitale mønter som bitcoin.
+Du tjener kun, hvis prisen stiger. Bitcoin har allerede tabt over 70 % på få år, så invester kun det, du har råd til at tabe.
+Du låner penge til personer eller virksomheder via en hjemmeside.
+Den tilbudte rente ser høj ud, men nogle lån bliver aldrig betalt tilbage. Angiv de tab, du forventer, som negativ vækst.
+# net
+Nettoformue
+Nettoformue til sidst
+Nettoformuen er dine investeringer, din opsparing og tingens værdi minus gæld.
+Alle muligheder bruger de samme penge hver måned, så sammenligningen er fair.
+Nettoformue over tid
+Penge, du ikke bruger på ydelser,
+bliver på kontoen
+investeres
+{n}: du får {x} mere end ved kontant betaling.
+Ved kontant betaling får du {x} mere end med det bedste lån.
+Med det andet valg ovenfor vinder det samme.
+Med det andet valg ovenfor vinder: {n}.
+{n} slår kontant betaling i cirka {a} af 100 simulerede udfald.
+Vis gode og dårlige udfald for: {n}
+Vælg et navn for at vise eller skjule linjen. Du kan vise op til 4.
+Vis detaljer
+# country
+Skatter
+Land, hvor du betaler skat
+Andet land eller egne regler
+Skattefri gevinst pr. år (0 = ingen)
+Udbytte beskattes med {a} og renter med {b}. Du kan ændre det for hver investering.
+Kontrolleret i december 2026. Reglerne ændrer sig hvert år.
+Kilde
+De rigtige regler i landet er mere komplicerede, for eksempel satser, der stiger med indkomsten. Se resultatet som omtrentligt.
+I Nederlandene afhænger skatten af formuens samlede værdi. Der er ikke udfyldt nogen skat, fordi cirka de første 60.000 € pr. person er fritaget. Angiv dit eget skøn over det.
+# history
+Kendte investeringer
+Se, hvordan kendte investeringer virkelig har klaret sig år for år.
+Fortiden er ikke en prognose. Afkastene er i amerikanske dollar, så i din valuta ville resultatet have været anderledes.
+Start i
+Sådan voksede 100
+Fra
+Gennemsnit pr. år
+Bedste år
+Værste år
+År med tab
+Kilder
+Kendt investering, den følger i historien
+Vælg automatisk
+I den virkelige historie
+Diagrammet viser hver startmåned. Over nul ville lånet have slået kontant betaling.
+Lånet ville have slået kontant betaling i omkring {a} af startmånederne.
+Bedste start: {a} ({x}). Værste start: {b} ({y}).
+Planen har ingen investering med kendt historie, eller sammenligningen er for lang.
+Store virksomheder i udviklede lande
+500 store amerikanske virksomheder
+100 store virksomheder på den amerikanske børs Nasdaq, uden udbytte
+Virksomheder i lande som Kina, Indien og Taiwan
+Store virksomheder i Europa, Japan og Australien
+Amerikanske stats- og virksomhedsobligationer
+Kortfristet amerikansk statsgæld, minder om opsparing
+Guldpris
+Huspriser i USA, uden leje
+Pris på bitcoin, fra 2014
+# front
+Hurtigt svar
+Vi antager, at du har hele prisen kontant. Den reelle omkostning omfatter oprettelsesgebyret og den mistede kontantrabat.
+Åbn hele sammenligningen
+Sikker opsparing, rente pr. år
+Tag lånet
+Lånet koster i virkeligheden {a} pr. år, men sikker opsparing giver kun {b} efter skat. Ved kontant betaling får du {x} mere, uden at satse på held.
+Lånet koster i virkeligheden kun {a} pr. år, og sikker opsparing giver {b} efter skat. Lad pengene stå på opsparingen, så får du {x} mere, uden at satse på held.
+Lånet koster i virkeligheden {a} pr. år, og sikker opsparing giver {b} efter skat. Det er næsten det samme, så kontant betaling er enklere.
+Og med aktier?
+Du kan tjene mere, men du ville satse med lånte penge. I den virkelige historie endte det dårligere end kontant betaling i omkring {a} af startmånederne. Den værste start var {y}: {x}.
+Det, der betyder mere
+Selve tingen taber {x} i værdi. Det er cirka {n} gange mere end valget mellem lån og kontant.
+Selve tingen taber {x} i værdi.
+Hold penge tilbage til nødsituationer. Ydelserne skal betales, også hvis du mister din indkomst.
+Hvis investeringerne vokser, som du har angivet:
+# why
+Hvordan er det beregnet?
+Trin
+Beregning
+Resultat
+Lånt beløb
+Månedlig rente
+Ydelser
+Store betalinger
+Den årlige omkostning er den rente, hvor alle betalinger, omregnet til værdien på købsdagen, svarer til de penge, du fik.
+Pris ved kontant betaling
+Penge, du fik
+Kontrol
+Værdi den første dag
+Alle {n} betalinger
+Renten beregnes hver måned. Tabellen lægger den sammen for hvert år.
+Forskel
+Sikker opsparing efter skat
+Renten tilskrives og beskattes hver måned. Ud fra slutværdien finder vi den jævne vækst pr. år.
+Opsparingsrente, hvor det går lige op
+Vi prøver forskellige afkast, indtil lånet og kontant betaling ender med samme nettoformue.
+Sammenlignet med valget mellem lån og kontant betaling
+Sælges for mindre
+Som angivet
+Sælges for mere
+Det er nettoformuen til sidst med lånet minus nettoformuen ved kontant betaling.
+Investeret fra starten
+Sparede ydelser
+Hver måned: den højeste betaling af alle muligheder minus betalingen for denne mulighed
+Tjent på de sparede ydelser
+inklusive gebyret for førtidig indfrielse på {x}
+Investeringer
+For hver investeringsplan ser du den bedste måde at betale på og det bedste lån minus kontant betaling.
+Nettoformuen er investeringer og opsparing efter gæld plus salgsprisen for tingen.
+Vi tæller måned for måned, hvad der er tilbage efter ydelser og leveomkostninger.
+efter at verdensaktier er faldet med {x}
+Ved starten
+Hver investering bidrager med sin andel × (vækst + udbytte eller rente − gebyr).
+Vi lavede {n} tilfældige fremtider ud fra virkelige månedlige afkast på verdensaktier siden 1970, så de indeholder virkelige krak. Det langsigtede gennemsnit er usikkert, så hver fremtid har sit eget. Derefter tæller vi, hvor ofte lånet ender foran.
+Vi lavede {n} tilfældige fremtider ud fra virkelige månedlige afkast på verdensaktier siden 1970, så de indeholder virkelige krak. Det langsigtede gennemsnit er usikkert, så hver fremtid har sit eget. Derefter tæller vi, hvor ofte du ender med mindre, end du satte ind.
+Lånet ender foran
+Dårligt udfald (1 ud af 10 er værre)
+Godt udfald (1 ud af 10 er bedre)
+Mindre end du satte ind
+Afkast
+For hver startmåned gentager vi hele beregningen med de afkast, der virkelig fulgte.
+Startmåneder, hvor lånet endte dårligere
+Adskilte perioder uden overlap
+År fra
+Afkast i amerikanske dollar
+Amerikanske dollar over for {c}
+Afkast i {c}
+Værste start
+Bedste start
+Vi ganger afkastene for alle år og finder den jævne årlige vækst, der giver samme resultat.
+Det er den jævne årlige vækst, der fører fra dine indbetalinger til samme slutværdi.
+Tjent før gebyrer og skat
+Afkast på aktier, guld og bitcoin er omregnet fra amerikanske dollar til {c}. Obligationer og boliger er ikke, fordi man normalt køber dem i sit eget land.
+Fortiden er ikke en prognose.
+Angiv den rente, din bank betaler af hele beløbet. Mange banker giver kun den høje rente op til en grænse.
+Tag kun lånet, hvis din opsparing giver mere end {x} om året
+Lånet koster i virkeligheden {a} om året. Opsparingsrenten ovenfor tager allerede højde for skat af renten. Angiv din egen rente for at få et klart svar.
+Lånet ville betale sig, hvis din opsparing gav mere end {x} om året før skat.
+Afhængigt af salgsprisen kan det være {a} til {b}.
+Adskilte perioder af denne længde siden {y}: kun {n}. Se det derfor som en grov rettesnor.
+Du har ikke angivet en opsparingsrente, så der bruges {x}. Du kan ændre den i investeringsplanerne.
+måneder
+Salgsprisen kan afvige med
+Hvis tingen sælges for mindre eller mere
+Ingen kender den fremtidige pris præcist, så tjek, om svaret stadig holder.
+Det bedste valg er det samme i alle tre tilfælde.
+Det bedste valg ændrer sig med salgsprisen, så vær forsigtig.
+Hvis du mister din indkomst
+Så ville du betale ydelser og leveomkostninger med dine investeringer og sparede ydelser. Hvor længe ville de række?
+Indkomsten stopper i måned nummer
+Hvor længe
+Verdensaktier falder lige inden med
+Leveomkostninger pr. måned
+Penge til rådighed
+Tilbage
+Nok
+Rækker til {a} af {b} måneder
+Hver investering falder efter sin volatilitet, og opsparing falder ikke. Skat af salget er allerede trukket fra, men den resterende gæld er ikke.
+Leveomkostninger
+Med denne opsparing kan lånet betale sig, hvis renten er under {x} om året.
+Med denne opsparing ville lånet ikke kunne betale sig selv ved 0 % i rente, på grund af gebyret eller den tabte rabat.
+Hvilken rente ville gøre lånet fordelagtigt
+Under denne rente ender lånet bedre end kontant betaling med den plan, du valgte ovenfor.
+Rente nu
+Kan betale sig under
+Ikke engang ved 0 %
+Hvis et lån har flere renter, beregnes én rente for hele perioden. Gebyrer og den tabte rabat er medregnet. Hvis planen indeholder aktier, afhænger resultatet af deres vækst.
+Vi prøver forskellige renter, indtil lånet og kontant betaling ender med samme nettoformue.

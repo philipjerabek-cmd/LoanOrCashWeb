@@ -1,0 +1,530 @@
+# general
+app|Loan or Cash
+tagline|Compare loans with paying cash
+language|Language
+open|Open a file
+save|Save to a file
+comparisons|Comparisons
+newComp|New comparison
+openC|Open
+edit|Edit
+copy|Duplicate
+remove|Remove
+done|Done
+next|Next
+copySuffix|copy
+# home
+lead|Find out whether to pay cash or take a loan and invest your money.
+bestHint|The name in bold is the best way to pay.
+privacy|Nothing is stored or sent anywhere. Your numbers disappear when you close this page, so save them to a file.
+notAdvice|These are estimates, not financial advice. Check tax rules and loan offers yourself.
+loansN|Loans: {n}
+plansN|Plans: {n}
+allPlans|all plans
+ofPlans|{a} of {b} plans
+# tabs
+tPurchase|Purchase
+tLoans|Loans
+tPlans|Investment plans
+tResults|Results
+tDetails|Details
+# purchase
+buying|What you are buying
+name|Name
+currency|Currency
+price|Price
+discount|Discount for paying cash
+money|Money you have now
+endValue|Value of the item at the end
+horizon|Length of the comparison
+yearsU|years
+rules|Rules
+paidFrom|Instalments are paid from
+fromIncome|My monthly income
+fromPot|The investments (a part is sold each month)
+bigFirst|A large final payment, lease buyout or early repayment is taken from the investments first.
+taxGain|Tax on investment gains
+taxYears|Gains are tax-free after (0 = never)
+taxLimit|Gains are tax-free if yearly sales are at most (0 = no such rule)
+inflation|Inflation per year
+today|Show results in today's prices
+taxNote|Tax rules differ by country. Enter the ones that apply to you.
+# loans
+addLoan|Add a loan
+loan|Loan
+kind|Kind of loan
+k_annuity|Fixed instalments
+k_zero|0% instalments
+k_linear|Falling instalments
+k_balloon|Balloon loan (large final payment)
+k_bullet|Interest only, principal at the end
+k_mortgage|Mortgage
+k_lease|Operating lease
+firstMonth|first month
+totalPaid|Total paid
+apr|APR
+aprLost|APR including the lost discount
+rate|Interest per year
+length|Length
+down|Down payment
+finalPay|Final payment
+fixedFor|Interest rate fixed for
+rateAfter|Interest rate after that
+deduct|Deduct the interest from tax
+deductRate|Part of the interest you get back from tax
+deductCap|Most interest you can deduct per year (0 = no limit)
+ownPrice|Price with this loan (0 = same)
+payoff|Repay everything early after month number (0 = no)
+earlyFee|Early repayment fee
+openFee|Opening fee
+monthlyFee|Monthly fee or insurance
+rent|Monthly payment
+firstPay|First payment
+buyout|Price to buy it at the end (0 = return it)
+# plans
+addPlan|New plan
+plan|Plan
+orExample|or start from an example
+choose|Choose
+perYear|expected per year
+invest1|Investment
+addInv|Add an investment
+removeInv|Remove this investment
+share|Share of the money
+growth|Price growth per year
+div|Dividend or interest per year
+divTax|Tax on dividends and interest
+divWhat|What happens to dividends and interest
+d_reinvest|Reinvest
+d_aside|Keep as cash
+d_loan|Use for the loan instalment
+ter|Yearly fund fee
+entry|Buying fee
+vol|Yearly ups and downs (volatility)
+ownProj|Your own growth for each year, separated by ;
+exempt|The tax-free rules from the Purchase tab apply
+shareSum|The shares add up to {n}.
+shareScale|They will be scaled to 100%.
+shareZero|Give at least one investment a share above 0%.
+# examples
+x_comp|Example: motorcycle
+x_bank|Bank loan
+x_dealer|Dealer 0%
+x_balloon|Balloon loan
+x_savings|Savings only
+x_balanced|Balanced
+x_stocks|World stocks
+x_div|Dividends
+x_aStocks|World stock ETF
+x_aDiv|Dividend ETF
+x_aSave|Savings account
+# results
+best|Best choice
+spend|If the saved instalments stay in the account
+invest|If you invest the saved instalments
+spendSub|Someone paying cash keeps the instalments in the account.
+investSub|Someone paying cash invests the same amount each month.
+cash|Cash
+payCash|Pay cash
+betterCash|{x} better than cash
+betterLoan|{x} better than the best loan
+withPlan|All loans with the plan: {p}
+way|Way to pay
+invEnd|Investments at the end
+item|Item you own
+fromInc|Paid from income
+debt|Debt left
+left|Left after loan costs
+cashInv|Cash, with instalments invested
+minus|Loan minus cash
+verdict|Verdict
+v_loan|Loan wins both ways
+v_cash|Cash wins both ways
+v_spend|Loan only if the saved instalments stay in the account
+v_invest|Loan only if you invest the saved instalments
+tableNote|Green is better than cash, red is worse. Money already taken from your savings is not subtracted a second time.
+todayNote|Everything except the total paid is in today's prices.
+matrix|Every loan with every plan
+bestMark|Best
+matrixNote|These are expected results, not guaranteed ones. Select a number to see how likely it is.
+pdf|Download PDF
+excel|Download Excel
+# breakdown
+b_title|What each investment earned
+b_put|Put in
+b_out|Taken out
+b_earned|Earned
+b_end|Worth at the end
+b_cash|Dividends and interest kept as cash
+b_tax|Tax when everything is sold
+b_infl|Adjustment to today's prices
+b_total|Total
+b_note|“Taken out” covers loan payments, yearly tax and dividends that were paid out. Fees are already subtracted in “Earned”.
+# warnings
+w_cash|You are {x} short of the cash price. The comparison assumes you could get this money in every option.
+w_share|{n}: no investment has a share above 0%, so the results cannot be used.
+w_up|{n}: the down payment and fees are more than the money you have.
+w_owed|{n}: you still owe {x} at the end. It is subtracted, including the early repayment fee.
+w_lease|{n}: the lease is longer than the comparison, so later payments are not counted.
+# details
+chance|Chance that the loan beats cash
+need|Return the loan needs to win
+expect|Return you expect
+unclear|Unclear
+any|Any
+never|Never wins
+c_time|Over time
+c_fan|Good and bad outcomes
+c_debt|Investments and debt
+c_years|Year by year
+spent|Saved instalments in the account
+invested|Saved instalments invested
+timeNote|Above the dashed line the loan is ahead. A sudden jump means that investment gains became tax-free.
+fanNote|If the saved instalments stay in the account. The shaded area holds 8 of 10 simulated outcomes. At the end: bad {a}, middle {b}, good {c}.
+middle|Middle outcome
+shaded|8 of 10 outcomes
+cashZero|Cash = 0
+invAfter|Investments after tax
+sumNote|Dividends and interest received: {a}. Tax on gains: {b}. Loan interest: {c}.
+month|Month
+year|Year
+paidSoFar|Paid so far
+yourInv|Your investments
+# how
+how|How it is calculated
+h1|Growth is added monthly, after fund fees. Dividends and interest are paid monthly and taxed at the rate you enter.
+h2|Every purchase has its own date for the tax-free rule. The oldest investments are sold first.
+h3|The simulated outcomes are made from real monthly returns of world shares since 1970, so they include crashes. The long-term average changes too, because nobody knows it exactly. All investments rise and fall together. It is a model, not a forecast.
+h4|The return the loan needs is before tax and applies to the mix in this plan.
+# messages
+m_remove|Remove “{n}”?
+m_keep|At least one must stay.
+m_max|The limit is {n}.
+m_added|Comparisons added: {n}
+m_bad|This file was not saved by this app.
+m_number|Enter a number from {a} to {b}.
+m_numbers|Enter numbers separated by ;
+m_fail|The download did not work. Try again.
+# learn
+learn|Loan types explained
+learnLead|See how each kind of loan is calculated and what every payment contains.
+learnAll|All loan types
+whatIs|What is this kind of loan?
+calcT|Calculator
+moreF|Fees and early repayment
+symbols|P = amount borrowed, D = debt left, n = number of instalments left, i = monthly interest, A = instalment, B = final payment, S = monthly saving, g = yearly increase, m = share of the debt repaid
+learnNote|Contracts can differ in details. Compare the result with the payment plan from the lender.
+close|Close
+useLoan|Use this loan
+useNew|Use in a new comparison
+firstInst|First instalment
+lastInst|Last instalment
+interestAll|Interest in total
+moreInt|{x} more interest than with fixed instalments.
+lessInt|{x} less interest than with fixed instalments.
+debtGrows|At first the instalment does not cover the interest, so the debt grows.
+whereGoes|Where your money goes
+inPay|What each payment contains
+perMonth|Each column is one month.
+perYearBar|Each column is one year.
+planT|Payment plan
+byYear|By year
+byMonth|By month
+payment|Payment
+principal|Loan repaid
+interest|Interest
+fees|Fees
+savingP|Saving
+rentP|Rent
+ratesY|Interest for each year, separated by ;
+residual|Residual value at the end
+keep|I will buy the item at the end
+graceM|Months with interest only
+stepY|Instalment increase per year
+minPct|Share of the debt repaid each month
+minAmt|Lowest monthly payment
+saveM|Monthly saving
+saveRate|Interest on the savings
+alloc|Length of the savings phase
+rateLoan|Interest after the savings phase
+# kinds
+k_grace|Interest only at first
+k_growing|Rising instalments
+k_variable|Variable interest rate
+k_flat|Flat-rate interest
+k_bridge|Building savings loan
+k_card|Credit card or revolving loan
+k_finlease|Finance lease or PCP
+e_annuity|You pay the same amount every month. Most consumer, car and home loans work this way.
+c_annuity|Interest is counted from the debt left. At first more of the instalment is interest, later more goes to the loan.
+e_zero|You split the price into equal parts with no interest. Shops and dealers often offer it.
+c_zero|The price is divided by the number of months. Check the fees and ask whether you lose a cash discount.
+e_linear|You repay the same part of the loan each month, so the instalments get smaller.
+c_linear|You pay a fixed part of the loan plus interest on the debt left. Total interest is lower, but the first instalments are the highest.
+e_balloon|You pay small instalments and one large payment at the end. It is common for cars and motorcycles.
+c_balloon|The monthly instalments do not repay the final payment, but you pay interest on it the whole time.
+e_bullet|You pay only interest each month and return the whole loan at the end.
+c_bullet|The interest is the same every month, because the debt does not fall. You need the full amount ready on the last day.
+e_grace|For the first months you pay only interest. Then normal instalments begin.
+c_grace|The loan is then repaid in fewer months, so the later instalments are higher.
+e_growing|Instalments start low and rise every year. It suits people who expect a higher income.
+c_growing|Each year the instalment rises by the chosen percentage. The debt falls slowly at first, so you pay more interest.
+e_variable|The interest follows the market, so your instalment can go up or down.
+c_variable|After each change the instalment is calculated again from the debt left and the months left. Enter the rates you expect.
+e_flat|Interest is counted from the original amount the whole time, even after you have repaid part of it.
+c_flat|The advertised rate looks low, but the real cost is often almost double. Always compare the APR.
+e_mortgage|A long loan secured by a home. The interest is fixed for a few years and then set again.
+c_mortgage|It is calculated like fixed instalments. After the fixed period the instalment is calculated again with the new rate.
+e_bridge|Known mainly in Czechia, Slovakia, Germany and Austria. First you pay interest and save, then the savings repay part of the loan.
+c_bridge|In the savings phase interest is counted from the whole loan. The rest is then repaid in fixed instalments at another rate.
+e_card|You can borrow again and again up to a limit. Each month you pay interest and a small part of the debt. An overdraft is similar.
+c_card|The payment falls together with the debt, so repaying can take many years. A higher lowest payment ends the debt sooner.
+e_finlease|You pay for the loss in value and the interest. At the end you buy the item for its residual value or return it.
+c_finlease|It is calculated like a balloon loan whose final payment is the residual value. If you return the item, you own nothing.
+e_lease|You rent the item for a fixed time and usually return it. Service or insurance is often included.
+c_lease|The provider sets the rent, so there is no interest or debt to calculate. You own nothing at the end unless you buy the item.
+# invest
+inv|Investment types explained
+invLead|See how each kind of investment earns money, what it costs and how much it can swing.
+invPic|The line is the expected path over 10 years. The shaded area shows good and bad outcomes, and the dashed line is the money put in.
+invAll|All investment types
+whatInv|What is this kind of investment?
+ikind|Kind of investment
+startAmt|Amount at the start
+monthlyAmt|Added every month
+interestY|Interest per year
+aboveInfl|Interest above inflation
+rentNet|Rent per year after costs
+growthLoss|Price growth per year (enter losses with a minus)
+moreS|More settings
+taxInfl|Tax and inflation
+useInv|Use this investment
+isymbols|V = value at the end, K = amount at the start, t = years, c = interest, j = tax on interest and dividends, g = price growth, f = yearly fee, d = dividend, p = inflation, R = rent
+invNote|The first numbers are cautious estimates based on long-term history, not a forecast. Replace them with your own.
+yearRet|Return per year after costs and tax
+todayVal|Value in today's prices
+lossCh|Chance of ending with less than you put in
+invMade|What the value is made of
+p_put|Your deposits
+p_growth|Price growth
+p_div|Dividends, interest or rent
+whereEarn|Where the earnings go
+keepYou|You keep
+taxCost|Tax
+yearTable|Value year by year
+feesSoFar|Lost to fees so far
+taxSoFar|Lost to tax so far
+fanInv|The shaded area holds 8 of 10 simulated outcomes. At the end: bad {a}, middle {b}, good {c}.
+risk|Risk
+r_1|low
+r_2|medium
+r_3|high
+r_4|very high
+# invkinds
+i_savings|Savings account
+i_deposit|Term deposit
+i_bond|Government or company bond
+i_linker|Inflation-linked bond
+i_bondfund|Bond fund
+i_mixed|Mixed fund
+i_stock|World stock ETF
+i_dividend|Dividend ETF
+i_single|Shares of one company
+i_reit|Property fund
+i_rental|Flat to rent out
+i_gold|Gold
+i_crypto|Cryptocurrency
+i_p2p|Peer-to-peer loans
+ie_savings|Your money stays in the bank and earns interest. You can usually take it out at any time.
+ic_savings|Interest is added every month and then earns more interest. The rate can change and often stays below inflation.
+ie_deposit|You lend the bank money for a fixed time at a fixed rate.
+ic_deposit|It is calculated like a savings account with a fixed rate. Taking the money out early usually costs you interest.
+ie_bond|You lend money to a state or a company. It pays you interest and returns the money at the end.
+ic_bond|The interest is paid out to you, so it does not earn more interest by itself. If the issuer fails, you can lose money.
+ie_linker|A bond whose interest follows inflation, sometimes with a small bonus.
+ic_linker|Each year you get inflation plus the bonus. It protects the value of your money, but earns little when inflation is low.
+ie_bondfund|A fund that holds many bonds at once.
+ic_bondfund|Its price falls when interest rates rise, so it can lose value for a time. The yearly fee is taken from the price.
+ie_mixed|A fund that combines shares and bonds for you.
+ic_mixed|It swings less than shares alone. Check the yearly fee, because funds of this kind often charge around 1.5%.
+ie_stock|One fund that holds shares of many companies around the world.
+ic_stock|Dividends stay in the fund and raise its price. Shares have earned more than bonds in the long run, but they can lose more than half of their value.
+ie_dividend|A fund of companies that regularly pay you part of their profit.
+ic_dividend|You earn from the price and from dividends. Dividends are usually taxed every time, which slows the growth.
+ie_single|You choose one company and own a small part of it.
+ic_single|Most single shares have earned less than safe government bills, because a few big winners earn most of the money.
+ie_reit|A fund that owns buildings or shares in property companies.
+ic_reit|You earn from rent and from changes in price. Some funds let you sell only on certain days.
+ie_rental|You buy a flat and earn rent from it.
+ic_rental|Enter the rent after repairs, empty months and fees. These costs often take 1.5 to 2 percentage points of the yearly yield.
+ie_gold|A metal that people buy to protect their money.
+ic_gold|Gold pays no interest, so you earn only if its price rises. Dealers charge a margin when you buy and sell.
+ie_crypto|Digital coins such as Bitcoin.
+ic_crypto|You earn only if the price rises. Bitcoin has already lost more than 70% within a few years, so invest only what you can afford to lose.
+ie_p2p|You lend money to people or companies through a website.
+ic_p2p|The offered interest looks high, but some loans are never repaid. Enter the losses you expect as negative growth.
+# net
+nw|Net worth
+nwEnd|Net worth at the end
+nwIs|Net worth is your investments, savings and the value of the item, minus debt.
+sameMoney|Every option uses the same money each month, so the comparison is fair.
+nwTime|Net worth over time
+ruleQ|Money you do not spend on instalments
+ruleA|stays in the account
+ruleB|is invested
+bestLoan|With {n} you end up {x} better off than paying cash.
+bestCash|Paying cash leaves you {x} better off than the best loan.
+otherSame|The other choice above gives the same winner.
+otherDiff|With the other choice above, the winner is {n}.
+odds|{n} beats cash in about {a} of 100 simulated futures.
+showBand|Show good and bad outcomes for: {n}
+tapLine|Select a name to show or hide its line. You can show up to 4.
+showDet|Show details
+# country
+taxH|Taxes
+country|Country where you pay tax
+ownRules|Other country or own rules
+taxAllow|Tax-free gains per year (0 = none)
+taxRest|Dividends are taxed at {a} and interest at {b}. You can change this for each investment.
+checked|Checked in December 2026. Rules change every year.
+source|Source
+rough|The real rules in this country are more complex, for example rates that rise with income. Treat the result as approximate.
+taxNL|In the Netherlands, tax depends on the total value of your assets. No tax is filled in, because about the first €60,000 per person is exempt. Above that, enter your own estimate.
+# history
+hist|Known investments
+histLead|See how well-known investments really did, year by year.
+histWarn|The past is not a forecast. The returns are in US dollars, so results in your currency would have been different.
+startYear|Start in
+grew|How 100 grew
+fromYear|From
+avgYear|Average per year
+bestYear|Best year
+worstYear|Worst year
+lossYears|Years with a loss
+sources|Sources
+follow|Known investment it follows in history
+auto|Choose automatically
+c_hist|In real history
+replayNote|The chart shows every start month. Above zero, the loan would have beaten cash.
+replaySum|The loan would have beaten cash in about {a} of start months.
+replayBest|Best start: {a} ({x}). Worst start: {b} ({y}).
+replayNone|This plan has no investment with a known history, or the comparison is too long.
+hi_world|Large companies in developed countries
+hi_sp|500 large US companies
+hi_nasdaq|100 large companies on the US Nasdaq exchange, without dividends
+hi_em|Companies in countries such as China, India and Taiwan
+hi_eafe|Large companies in Europe, Japan and Australia
+hi_agg|US government and company bonds
+hi_bill|Short-term US government debt, similar to savings
+hi_gold|Price of gold
+hi_homes|US house prices, without rent
+hi_btc|Price of bitcoin, from 2014
+# front
+quickT|Quick answer
+quickNote|This assumes you have the full price in cash. The real cost includes the opening fee and the lost cash discount.
+fullC|Open the full comparison
+safeRate|Safe savings, interest per year
+takeLoan|Take the loan
+whyCash|The loan really costs {a} a year, but safe savings give only {b} after tax. Paying cash leaves you {x} better off, without any bet.
+whyLoan|The loan really costs only {a} a year, and safe savings give {b} after tax. Leave your money in savings and you end up {x} better off, without any bet.
+whySame|The loan really costs {a} a year and safe savings give {b} after tax. That is almost the same, so paying cash is simpler.
+betH|And with shares?
+bet|You could earn more, but you would be betting with borrowed money. In real history, this ended worse than paying cash in about {a} of start months. The worst start was {y}: {x}.
+loseH|What matters more
+lose|The item itself loses {x} in value. That is about {n} times more than the choice between loan and cash.
+loseOnly|The item itself loses {x} in value.
+careful|Keep money aside for emergencies. You must pay the instalments even if you lose your income.
+ifPlan|If the investments grow as you entered:
+# why
+ask|How was this calculated?
+w_step|Step
+w_calc|Calculation
+w_res|Result
+w_borrow|Amount borrowed
+w_mrate|Monthly interest rate
+w_insts|Instalments
+w_big|Large payments
+w_apr|The yearly cost is the rate at which all payments, converted to their value on the day you buy, equal the money you received.
+w_cashPrice|Price for cash
+w_got|Money you received
+w_check|Check
+w_day0|Value on the first day
+w_all|All {n} payments
+w_interest|Interest is counted every month. This table adds it up for each year.
+w_diff|Difference
+w_safeT|Safe savings after tax
+w_safe|Interest is added and taxed every month. From the end value we find the steady growth per year.
+w_needT|Break-even savings rate
+w_need|We try different returns until the loan and cash end with the same net worth.
+w_times|Compared with the choice between loan and cash
+w_less|Sells for less
+w_asSet|As entered
+w_more|Sells for more
+w_gain|This is the net worth at the end with the loan, minus the net worth when paying cash.
+w_start|Invested at the start
+w_saved|Saved instalments
+w_savedHow|Each month: the highest payment of any option minus the payment of this one
+w_savedEarn|Earned on the saved instalments
+w_withFee|including the early repayment fee of {x}
+w_inv|Investments
+w_over|For each investment plan you see the best way to pay, and the best loan minus cash.
+w_sell|Net worth is investments and savings after debt, plus the selling price of the item.
+w_bad|We count month by month what is left after the instalments and living costs.
+w_fell|after world shares fall by {x}
+w_from|At the start
+w_expect|Each investment adds its share × (growth + dividends or interest − fee).
+w_odds|We made {n} random futures from real monthly returns of world shares since 1970, so they include real crashes. The long-term average is uncertain, so each future has its own. Then we count how often the loan ends ahead.
+w_odds2|We made {n} random futures from real monthly returns of world shares since 1970, so they include real crashes. The long-term average is uncertain, so each future has its own. Then we count how often you end with less than you put in.
+w_ahead|Loan ends ahead
+w_bad10|Bad outcome (1 in 10 is worse)
+w_good10|Good outcome (1 in 10 is better)
+w_belowPut|Less than you put in
+w_ret|Return
+w_hist|For each start month we repeat the whole calculation with the returns that really followed.
+w_behind|Start months when the loan ended worse
+w_periods|Separate periods that do not overlap
+w_yearFrom|Year from
+w_inUsd|Return in US dollars
+w_usdCur|US dollar against {c}
+w_inCur|Return in {c}
+w_worst|Worst start
+w_best|Best start
+w_avg|We multiply the returns of all years and find the steady growth per year that gives the same result.
+w_ret2|This is the steady yearly growth that leads from your deposits to the same end value.
+w_before|Earned before fees and tax
+histOwn|Returns of shares, gold and bitcoin are converted from US dollars to {c}. Bonds and homes are not, because people usually buy them at home.
+past|The past is not a forecast.
+safeHint|Enter the rate your bank pays on the whole amount. Many banks pay the high rate only up to a limit.
+takeIf|Take the loan only if your savings earn more than {x} a year
+whyIf|The loan really costs {a} a year. The savings rate above already counts tax on the interest. Enter your own rate to get a clear answer.
+beLine|The loan would pay off if your savings earned more than {x} a year before tax.
+loseRange|It could be {a} to {b}, depending on the selling price.
+thin|Separate periods of this length since {y}: only {n}. So treat this as a rough guide.
+safeUsed|You have not entered a savings rate, so {x} is used. You can change it in Investment plans.
+monthsU|months
+endSpread|The selling price can differ by
+sellT|If the item sells for less or more
+sellLead|Nobody knows the future price exactly, so check whether the answer still holds.
+sellSame|The best choice stays the same in all three cases.
+sellDiff|The best choice changes with the selling price, so be careful.
+badT|If you lose your income
+badLead|You would then pay the instalments and living costs from your investments and saved instalments. How long would they last?
+badMonth|Income stops in month number
+badLen|For how long
+badFall|World shares fall just before that by
+living|Living costs per month
+badHave|Money available
+badLeft|Left
+badOk|Enough
+badOut|Lasts {a} of {b} months
+badNote|Each investment falls according to its volatility, and savings do not fall. Tax on the sale is already subtracted. The debt that remains is not.
+livingAll|Living costs
+rateLine|With these savings, the loan pays off if its interest is below {x} a year.
+rateNever|With these savings, the loan would not pay off even at 0% interest, because of the fee or the lost discount.
+rateT|What interest would make the loan pay off
+rateLead|Below this interest rate, the loan ends better than paying cash with the plan you selected above.
+rateYour|Interest now
+rateMax|Pays off below
+rateNot|Not even at 0%
+rateOne|If a loan has several rates, one rate for the whole time is calculated. Fees and the lost discount are included. If the plan contains shares, the result depends on their growth.
+w_rate|We try different interest rates until the loan and cash end with the same net worth.

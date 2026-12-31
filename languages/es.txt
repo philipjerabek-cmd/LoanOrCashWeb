@@ -1,0 +1,530 @@
+# general
+Préstamo o contado
+Compara préstamos con el pago al contado
+Idioma
+Abrir un archivo
+Guardar en un archivo
+Comparaciones
+Nueva comparación
+Abrir
+Editar
+Duplicar
+Quitar
+Listo
+Siguiente
+copia
+# home
+Descubre si te conviene pagar al contado o pedir un préstamo e invertir tu dinero.
+En negrita aparece la mejor forma de pagar.
+No se guarda ni se envía nada. Tus números desaparecen al cerrar la página, así que guárdalos en un archivo.
+Son estimaciones, no asesoramiento financiero. Comprueba tú mismo las normas fiscales y las ofertas de préstamo.
+Préstamos: {n}
+Planes: {n}
+todos los planes
+{a} de {b} planes
+# tabs
+Compra
+Préstamos
+Planes de inversión
+Resultados
+Detalles
+# purchase
+Qué vas a comprar
+Nombre
+Moneda
+Precio
+Descuento por pagar al contado
+Dinero que tienes ahora
+Valor del artículo al final
+Duración de la comparación
+años
+Reglas
+Las cuotas se pagan con
+Mis ingresos mensuales
+Las inversiones (cada mes se vende una parte)
+Un pago final grande, la compra al final del renting o una amortización anticipada se pagan primero con las inversiones.
+Impuesto sobre las ganancias de inversión
+Ganancias libres de impuestos después de (0 = nunca)
+Ganancias libres de impuestos si las ventas anuales no superan (0 = sin esta regla)
+Inflación anual
+Mostrar los resultados a precios de hoy
+Las normas fiscales cambian según el país. Introduce las que te correspondan.
+# loans
+Añadir un préstamo
+Préstamo
+Tipo de préstamo
+Cuotas fijas
+Cuotas al 0 %
+Cuotas decrecientes
+Préstamo con pago final grande
+Solo intereses, capital al final
+Hipoteca
+Renting
+primer mes
+Total pagado
+TAE
+TAE con el descuento perdido
+Interés anual
+Duración
+Entrada
+Pago final
+Tipo de interés fijo durante
+Tipo de interés después
+Deducir los intereses de los impuestos
+Parte de los intereses que recuperas en impuestos
+Máximo de intereses deducibles al año (0 = sin límite)
+Precio con este préstamo (0 = el mismo)
+Devolver todo antes, tras el mes número (0 = no)
+Comisión por amortización anticipada
+Comisión de apertura
+Comisión mensual o seguro
+Pago mensual
+Primer pago
+Precio de compra al final (0 = devolverlo)
+# plans
+Nuevo plan
+Plan
+o empezar con un ejemplo
+Elegir
+esperado al año
+Inversión
+Añadir una inversión
+Quitar esta inversión
+Parte del dinero
+Crecimiento del precio al año
+Dividendo o interés al año
+Impuesto sobre dividendos e intereses
+Qué pasa con los dividendos e intereses
+Reinvertir
+Guardar en efectivo
+Usar para la cuota del préstamo
+Comisión anual del fondo
+Comisión de compra
+Oscilaciones anuales (volatilidad)
+Tu propio crecimiento para cada año, separado por ;
+Se aplica la exención fiscal de la pestaña Compra
+Las partes suman {n}.
+Se ajustarán al 100 %.
+Asigna a al menos una inversión una parte superior al 0 %.
+# examples
+Ejemplo: moto
+Préstamo bancario
+Concesionario 0 %
+Préstamo con pago final
+Solo ahorro
+Equilibrado
+Acciones mundiales
+Dividendos
+ETF de acciones mundiales
+ETF de dividendos
+Cuenta de ahorro
+# results
+Mejor opción
+Si las cuotas ahorradas se quedan en la cuenta
+Si inviertes las cuotas ahorradas
+Quien paga al contado deja las cuotas en la cuenta.
+Quien paga al contado invierte la misma cantidad cada mes.
+Al contado
+Pagar al contado
+{x} mejor que al contado
+{x} mejor que el mejor préstamo
+Todos los préstamos con el plan: {p}
+Forma de pago
+Inversiones al final
+Artículo que posees
+Pagado con ingresos
+Deuda pendiente
+Queda tras los costes del préstamo
+Al contado, cuotas invertidas
+Préstamo menos contado
+Conclusión
+El préstamo gana en ambos casos
+El contado gana en ambos casos
+Préstamo solo si las cuotas ahorradas se quedan en la cuenta
+Préstamo solo si inviertes las cuotas ahorradas
+Verde es mejor que al contado, rojo es peor. El dinero que ya salió de tus ahorros no se resta por segunda vez.
+Todo está a precios de hoy, excepto el total pagado.
+Cada préstamo con cada plan
+Mejor
+Son resultados esperados, no garantizados. Selecciona un número para ver su probabilidad.
+Descargar PDF
+Descargar Excel
+# breakdown
+Lo que ganó cada inversión
+Aportado
+Retirado
+Ganado
+Valor al final
+Dividendos e intereses guardados en efectivo
+Impuesto al venderlo todo
+Ajuste a precios de hoy
+Total
+«Retirado» incluye pagos del préstamo, impuestos anuales y dividendos cobrados. En «Ganado» ya están restadas las comisiones.
+# warnings
+Te faltan {x} para pagar al contado. La comparación supone que podrías conseguir ese dinero en cualquier opción.
+{n}: ninguna inversión tiene una parte superior al 0 %, por lo que los resultados no sirven.
+{n}: la entrada y las comisiones superan el dinero que tienes.
+{n}: al final todavía debes {x}. Se resta junto con la comisión por amortización anticipada.
+{n}: el renting dura más que la comparación, por lo que los pagos posteriores no se cuentan.
+# details
+Probabilidad de que el préstamo gane al contado
+Rentabilidad que necesita el préstamo para ganar
+Rentabilidad que esperas
+No está claro
+Cualquiera
+Nunca gana
+A lo largo del tiempo
+Buenos y malos resultados
+Inversiones y deuda
+Año a año
+Cuotas ahorradas en la cuenta
+Cuotas ahorradas invertidas
+Por encima de la línea discontinua gana el préstamo. Un salto brusco significa que las ganancias quedaron libres de impuestos.
+Si las cuotas ahorradas se quedan en la cuenta. La zona sombreada contiene 8 de cada 10 resultados simulados. Al final: malo {a}, medio {b}, bueno {c}.
+Resultado medio
+8 de cada 10 resultados
+Al contado = 0
+Inversiones después de impuestos
+Dividendos e intereses recibidos: {a}. Impuesto sobre las ganancias: {b}. Intereses del préstamo: {c}.
+Mes
+Año
+Pagado hasta ahora
+Tus inversiones
+# how
+Cómo se calcula
+El crecimiento se añade cada mes, después de las comisiones del fondo. Los dividendos e intereses se pagan cada mes y tributan al tipo que indiques.
+Cada compra tiene su propia fecha para la exención fiscal. Las inversiones más antiguas se venden primero.
+Los resultados simulados se crean con rentabilidades mensuales reales de acciones mundiales desde 1970, así que incluyen caídas fuertes. También cambia la media a largo plazo, porque nadie la conoce con exactitud. Todas las inversiones suben y bajan juntas. Es un modelo, no una previsión.
+La rentabilidad que necesita el préstamo es antes de impuestos y corresponde a la mezcla de este plan.
+# messages
+¿Quitar «{n}»?
+Debe quedar al menos uno.
+El límite es {n}.
+Comparaciones añadidas: {n}
+Este archivo no se guardó con esta aplicación.
+Introduce un número entre {a} y {b}.
+Introduce números separados por ;
+La descarga no funcionó. Inténtalo de nuevo.
+# learn
+Tipos de préstamo
+Mira cómo se calcula cada tipo de préstamo y qué contiene cada pago.
+Todos los tipos de préstamo
+¿Qué tipo de préstamo es este?
+Calculadora
+Comisiones y amortización anticipada
+P = importe prestado, D = deuda pendiente, n = número de cuotas restantes, i = interés mensual, A = cuota, B = pago final, S = ahorro mensual, g = aumento anual, m = parte de la deuda que se devuelve
+Los contratos pueden variar en los detalles. Compara el resultado con el plan de pagos del prestamista.
+Cerrar
+Usar este préstamo
+Usar en una nueva comparación
+Primera cuota
+Última cuota
+Intereses en total
+{x} más de intereses que con cuotas fijas.
+{x} menos de intereses que con cuotas fijas.
+Al principio la cuota no cubre los intereses, así que la deuda crece.
+Adónde va tu dinero
+Qué contiene cada pago
+Cada columna es un mes.
+Cada columna es un año.
+Plan de pagos
+Por año
+Por mes
+Pago
+Capital devuelto
+Intereses
+Comisiones
+Ahorro
+Alquiler
+Interés de cada año, separado por ;
+Valor residual al final
+Compraré el artículo al final
+Meses solo con intereses
+Aumento de la cuota al año
+Parte de la deuda devuelta cada mes
+Pago mensual mínimo
+Ahorro mensual
+Interés del ahorro
+Duración de la fase de ahorro
+Interés después de la fase de ahorro
+# kinds
+Solo intereses al principio
+Cuotas crecientes
+Interés variable
+Interés sobre el importe inicial
+Préstamo de ahorro vivienda
+Tarjeta de crédito o crédito revolving
+Leasing financiero
+Pagas la misma cantidad cada mes. Así funciona la mayoría de los préstamos personales, de coche e hipotecas.
+Los intereses se calculan sobre la deuda pendiente. Al principio la cuota tiene más intereses y después más capital.
+Divides el precio en partes iguales sin intereses. Lo ofrecen a menudo tiendas y concesionarios.
+El precio se divide entre el número de meses. Revisa las comisiones y pregunta si pierdes un descuento por pagar al contado.
+Devuelves la misma parte del capital cada mes, por lo que las cuotas bajan.
+Pagas una parte fija del capital más los intereses de la deuda pendiente. Hay menos intereses en total, pero las primeras cuotas son las más altas.
+Pagas cuotas pequeñas y un pago grande al final. Es habitual en coches y motos.
+Las cuotas mensuales no devuelven el pago final, pero pagas intereses por él todo el tiempo.
+Cada mes pagas solo intereses y devuelves todo el préstamo al final.
+Los intereses son iguales cada mes porque la deuda no baja. El último día necesitas todo el importe.
+Los primeros meses pagas solo intereses. Después empiezan las cuotas normales.
+El préstamo se devuelve entonces en menos meses, así que las cuotas posteriores son más altas.
+Las cuotas empiezan bajas y suben cada año. Conviene a quien espera tener más ingresos.
+Cada año la cuota sube el porcentaje elegido. La deuda baja despacio al principio, así que pagas más intereses.
+El interés sigue al mercado, por lo que tu cuota puede subir o bajar.
+Tras cada cambio, la cuota se calcula de nuevo con la deuda y los meses que quedan. Introduce los tipos que esperas.
+Los intereses se calculan siempre sobre el importe inicial, aunque ya hayas devuelto una parte.
+El tipo anunciado parece bajo, pero el coste real suele ser casi el doble. Compara siempre la TAE.
+Un préstamo largo garantizado con una vivienda. El interés es fijo unos años y después se fija de nuevo.
+Se calcula como las cuotas fijas. Tras el periodo fijo, la cuota se calcula de nuevo con el nuevo tipo.
+Conocido sobre todo en Chequia, Eslovaquia, Alemania y Austria. Primero pagas intereses y ahorras; después el ahorro devuelve parte del préstamo.
+En la fase de ahorro los intereses se calculan sobre todo el préstamo. El resto se devuelve después en cuotas fijas con otro tipo.
+Puedes pedir dinero una y otra vez hasta un límite. Cada mes pagas intereses y una pequeña parte de la deuda. Un descubierto es parecido.
+El pago baja junto con la deuda, así que devolverla puede llevar muchos años. Un pago mínimo más alto acaba antes con la deuda.
+Pagas la pérdida de valor y los intereses. Al final compras el artículo por su valor residual o lo devuelves.
+Se calcula como un préstamo con pago final igual al valor residual. Si devuelves el artículo, no te queda nada en propiedad.
+Alquilas el artículo durante un tiempo fijo y normalmente lo devuelves. Suele incluir mantenimiento o seguro.
+La empresa fija el alquiler, así que no hay intereses ni deuda que calcular. Al final no tienes nada en propiedad, salvo que compres el artículo.
+# invest
+Tipos de inversión
+Mira cómo gana dinero cada tipo de inversión, qué cuesta y cuánto puede oscilar.
+La línea es la evolución esperada en 10 años. La zona sombreada muestra buenos y malos resultados, y la línea discontinua el dinero aportado.
+Todos los tipos de inversión
+¿Qué tipo de inversión es esta?
+Tipo de inversión
+Cantidad al inicio
+Añades cada mes
+Interés al año
+Interés por encima de la inflación
+Alquiler al año después de costes
+Crecimiento del precio al año (pérdidas con signo menos)
+Más ajustes
+Impuestos e inflación
+Usar esta inversión
+V = valor al final, K = cantidad al inicio, t = años, c = interés, j = impuesto sobre intereses y dividendos, g = crecimiento del precio, f = comisión anual, d = dividendo, p = inflación, R = alquiler
+Los primeros números son estimaciones prudentes basadas en la historia a largo plazo, no una previsión. Cámbialos por los tuyos.
+Rentabilidad anual tras costes e impuestos
+Valor a precios de hoy
+Probabilidad de acabar con menos de lo aportado
+De qué se compone el valor
+Tus aportaciones
+Crecimiento del precio
+Dividendos, intereses o alquiler
+Adónde van las ganancias
+Te quedas con
+Impuestos
+Valor año a año
+Perdido en comisiones hasta ahora
+Perdido en impuestos hasta ahora
+La zona sombreada contiene 8 de cada 10 resultados simulados. Al final: malo {a}, medio {b}, bueno {c}.
+Riesgo
+bajo
+medio
+alto
+muy alto
+# invkinds
+Cuenta de ahorro
+Depósito a plazo
+Bono del Estado o de empresa
+Bono ligado a la inflación
+Fondo de bonos
+Fondo mixto
+ETF de acciones mundiales
+ETF de dividendos
+Acciones de una empresa
+Fondo inmobiliario
+Piso para alquilar
+Oro
+Criptomoneda
+Préstamos entre particulares (P2P)
+Tu dinero está en el banco y gana intereses. Normalmente puedes sacarlo cuando quieras.
+Los intereses se suman cada mes y generan más intereses. El tipo puede cambiar y a menudo es inferior a la inflación.
+Prestas dinero al banco durante un tiempo fijo a un tipo fijo.
+Se calcula como una cuenta de ahorro con tipo fijo. Sacar el dinero antes suele costarte intereses.
+Prestas dinero a un Estado o a una empresa. Te paga intereses y te devuelve el dinero al final.
+Los intereses se te pagan, así que no generan más intereses por sí solos. Si el emisor quiebra, puedes perder dinero.
+Un bono cuyo interés sigue a la inflación, a veces con un pequeño extra.
+Cada año recibes la inflación más el extra. Protege el valor de tu dinero, pero gana poco cuando la inflación es baja.
+Un fondo que tiene muchos bonos a la vez.
+Su precio baja cuando suben los tipos de interés, así que puede perder valor durante un tiempo. La comisión anual se descuenta del precio.
+Un fondo que combina acciones y bonos por ti.
+Oscila menos que las acciones solas. Revisa la comisión anual, porque estos fondos suelen cobrar alrededor del 1,5 %.
+Un solo fondo con acciones de muchas empresas de todo el mundo.
+Los dividendos se quedan en el fondo y suben su precio. Las acciones han ganado más que los bonos a largo plazo, pero pueden perder más de la mitad de su valor.
+Un fondo de empresas que te pagan con regularidad parte de sus beneficios.
+Ganas con el precio y con los dividendos. Los dividendos suelen tributar cada vez, lo que frena el crecimiento.
+Eliges una empresa y posees una pequeña parte de ella.
+La mayoría de las acciones individuales ha ganado menos que las letras del Estado, porque unas pocas grandes ganadoras generan casi todo el dinero.
+Un fondo que posee edificios o acciones de empresas inmobiliarias.
+Ganas con los alquileres y con los cambios de precio. Algunos fondos solo permiten vender en ciertos días.
+Compras un piso y ganas con el alquiler.
+Introduce el alquiler después de reparaciones, meses vacíos y gastos. Estos costes suelen restar entre 1,5 y 2 puntos porcentuales al rendimiento anual.
+Un metal que la gente compra para proteger su dinero.
+El oro no paga intereses, así que solo ganas si sube su precio. Los vendedores cobran un margen al comprar y al vender.
+Monedas digitales como el bitcoin.
+Solo ganas si sube el precio. El bitcoin ya ha perdido más del 70 % en pocos años, así que invierte solo lo que puedas perder.
+Prestas dinero a personas o empresas a través de una web.
+El interés ofrecido parece alto, pero algunos préstamos nunca se devuelven. Introduce las pérdidas que esperas como crecimiento negativo.
+# net
+Patrimonio neto
+Patrimonio neto al final
+El patrimonio neto son tus inversiones, ahorros y el valor del artículo, menos la deuda.
+Todas las opciones usan el mismo dinero cada mes, así que la comparación es justa.
+Patrimonio neto a lo largo del tiempo
+El dinero que no gastas en cuotas
+se queda en la cuenta
+se invierte
+{n}: tendrás {x} más que pagando al contado.
+Pagando al contado tendrás {x} más que con el mejor préstamo.
+Con la otra opción de arriba gana lo mismo.
+Con la otra opción de arriba gana: {n}.
+{n} gana al contado en unos {a} de cada 100 futuros simulados.
+Mostrar buenos y malos resultados de: {n}
+Selecciona un nombre para mostrar u ocultar su línea. Puedes mostrar hasta 4.
+Mostrar detalles
+# country
+Impuestos
+País donde pagas impuestos
+Otro país o reglas propias
+Ganancias libres de impuestos al año (0 = ninguna)
+Los dividendos tributan al {a} y los intereses al {b}. Puedes cambiarlo en cada inversión.
+Comprobado en diciembre de 2026. Las normas cambian cada año.
+Fuente
+Las normas reales de este país son más complejas, por ejemplo con tipos que suben según los ingresos. Toma el resultado como aproximado.
+En los Países Bajos el impuesto depende del valor total de tu patrimonio. No se ha rellenado ningún impuesto porque unos 60.000 € por persona están exentos. Por encima, introduce tu propia estimación.
+# history
+Inversiones conocidas
+Mira cómo les fue de verdad a inversiones conocidas, año a año.
+El pasado no es una previsión. Las rentabilidades están en dólares, así que en tu moneda el resultado habría sido distinto.
+Empezar en
+Cómo crecieron 100
+Desde
+Media al año
+Mejor año
+Peor año
+Años con pérdidas
+Fuentes
+Inversión conocida a la que sigue en la historia
+Elegir automáticamente
+En la historia real
+El gráfico muestra cada mes de inicio. Por encima de cero, el préstamo habría superado al pago al contado.
+El préstamo habría superado al pago al contado en cerca del {a} de los meses de inicio.
+Mejor inicio: {a} ({x}). Peor inicio: {b} ({y}).
+Este plan no tiene inversiones con historia conocida o la comparación es demasiado larga.
+Grandes empresas de países desarrollados
+500 grandes empresas de EE. UU.
+100 grandes empresas de la bolsa Nasdaq de EE. UU., sin dividendos
+Empresas de países como China, India y Taiwán
+Grandes empresas de Europa, Japón y Australia
+Bonos del Estado y de empresas de EE. UU.
+Deuda a corto plazo de EE. UU., parecida al ahorro
+Precio del oro
+Precios de la vivienda en EE. UU., sin alquiler
+Precio del bitcoin, desde 2014
+# front
+Respuesta rápida
+Se supone que tienes todo el precio en efectivo. El coste real incluye la comisión de apertura y el descuento perdido.
+Abrir la comparación completa
+Ahorro seguro, interés al año
+Pide el préstamo
+El préstamo cuesta en realidad un {a} al año, pero el ahorro seguro solo da un {b} después de impuestos. Pagando al contado acabas con {x} más, sin apostar nada.
+El préstamo cuesta en realidad solo un {a} al año y el ahorro seguro da un {b} después de impuestos. Deja tu dinero ahorrado y acabas con {x} más, sin apostar nada.
+El préstamo cuesta en realidad un {a} al año y el ahorro seguro da un {b} después de impuestos. Es casi lo mismo, así que pagar al contado es más sencillo.
+¿Y con acciones?
+Podrías ganar más, pero apostarías con dinero prestado. En la historia real, esto acabó peor que pagar al contado en cerca del {a} de los meses de inicio. El peor inicio fue {y}: {x}.
+Lo que importa más
+El propio artículo pierde {x} de valor. Es unas {n} veces más que la elección entre préstamo y contado.
+El propio artículo pierde {x} de valor.
+Guarda dinero para emergencias. Tendrás que pagar las cuotas aunque pierdas tus ingresos.
+Si las inversiones crecen como has indicado:
+# why
+¿Cómo se ha calculado?
+Paso
+Cálculo
+Resultado
+Importe prestado
+Tipo de interés mensual
+Cuotas
+Pagos grandes
+El coste anual es el tipo con el que todos los pagos, convertidos a su valor el día de la compra, igualan el dinero recibido.
+Precio al contado
+Dinero recibido
+Comprobación
+Valor el primer día
+Los {n} pagos
+Los intereses se calculan cada mes. Esta tabla los suma por año.
+Diferencia
+Ahorro seguro después de impuestos
+Los intereses se abonan y tributan cada mes. A partir del valor final hallamos el crecimiento constante por año.
+Interés del ahorro que iguala las opciones
+Probamos distintas rentabilidades hasta que el préstamo y el contado acaban con el mismo patrimonio neto.
+En comparación con elegir entre préstamo y contado
+Se vende por menos
+Según lo indicado
+Se vende por más
+Es el patrimonio neto final con el préstamo menos el patrimonio neto al pagar al contado.
+Invertido al principio
+Cuotas ahorradas
+Cada mes: el pago más alto de todas las opciones menos el pago de esta
+Ganado con las cuotas ahorradas
+incluida la comisión por amortización anticipada del {x}
+Inversiones
+Para cada plan de inversión verás la mejor forma de pagar y el mejor préstamo menos el contado.
+El patrimonio neto son las inversiones y ahorros tras restar la deuda, más el precio de venta del artículo.
+Contamos mes a mes lo que queda después de las cuotas y los gastos de vida.
+tras una caída de las acciones mundiales del {x}
+Al principio
+Cada inversión aporta su parte × (crecimiento + dividendos o intereses − comisión).
+Creamos {n} futuros aleatorios con rentabilidades mensuales reales de acciones mundiales desde 1970, así que incluyen caídas reales. La media a largo plazo es incierta, por eso cada futuro tiene la suya. Después contamos cuántas veces el préstamo acaba por delante.
+Creamos {n} futuros aleatorios con rentabilidades mensuales reales de acciones mundiales desde 1970, así que incluyen caídas reales. La media a largo plazo es incierta, por eso cada futuro tiene la suya. Después contamos cuántas veces acabas con menos de lo que aportaste.
+El préstamo acaba por delante
+Mal resultado (1 de cada 10 es peor)
+Buen resultado (1 de cada 10 es mejor)
+Menos de lo aportado
+Rentabilidad
+Para cada mes de inicio repetimos todo el cálculo con las rentabilidades que realmente vinieron después.
+Meses de inicio en que el préstamo acabó peor
+Periodos separados que no se solapan
+Año desde
+Rentabilidad en dólares
+Dólar frente a {c}
+Rentabilidad en {c}
+Peor inicio
+Mejor inicio
+Multiplicamos las rentabilidades de todos los años y hallamos el crecimiento anual constante que da el mismo resultado.
+Es el crecimiento anual constante que lleva de tus aportaciones al mismo valor final.
+Ganado antes de comisiones e impuestos
+Las rentabilidades de acciones, oro y bitcoin están convertidas de dólares a {c}. Las de bonos y viviendas no, porque se suelen comprar en el propio país.
+El pasado no es una previsión.
+Indica el interés que tu banco paga por todo el importe. Muchos bancos pagan el tipo alto solo hasta un límite.
+Pide el préstamo solo si tus ahorros rinden más del {x} al año
+El préstamo cuesta en realidad un {a} al año. El interés del ahorro de arriba ya tiene en cuenta el impuesto. Indica tu propio tipo para obtener una respuesta clara.
+El préstamo compensaría si tus ahorros rindieran más del {x} al año antes de impuestos.
+Según el precio de venta, podría ser de {a} a {b}.
+Periodos separados de esta duración desde {y}: solo {n}. Tómalo como una orientación aproximada.
+No has indicado el interés de tus ahorros, así que se usa un {x}. Puedes cambiarlo en los planes de inversión.
+meses
+El precio de venta puede variar un
+Si el artículo se vende por menos o por más
+Nadie conoce con exactitud el precio futuro, así que comprueba si la respuesta sigue siendo válida.
+La mejor opción es la misma en los tres casos.
+La mejor opción cambia según el precio de venta, así que ten cuidado.
+Si pierdes tus ingresos
+Entonces pagarías las cuotas y los gastos de vida con tus inversiones y cuotas ahorradas. ¿Cuánto durarían?
+Los ingresos terminan en el mes número
+Durante cuánto tiempo
+Justo antes, las acciones mundiales caen un
+Gastos de vida al mes
+Dinero disponible
+Queda
+Suficiente
+Alcanza para {a} de {b} meses
+Cada inversión cae según su volatilidad y los ahorros no caen. El impuesto por la venta ya está restado, pero la deuda pendiente no.
+Gastos de vida
+Con estos ahorros, el préstamo compensa si su interés es inferior al {x} al año.
+Con estos ahorros, el préstamo no compensaría ni con un interés del 0 %, por la comisión o el descuento perdido.
+Con qué interés compensaría el préstamo
+Por debajo de este interés, el préstamo acaba mejor que pagar al contado con el plan elegido arriba.
+Interés actual
+Compensa por debajo de
+Ni siquiera al 0 %
+Si un préstamo tiene varios tipos, se calcula un solo tipo para todo el periodo. Las comisiones y el descuento perdido están incluidos. Si el plan contiene acciones, el resultado depende de su crecimiento.
+Probamos distintos tipos de interés hasta que el préstamo y el contado acaban con el mismo patrimonio neto.
